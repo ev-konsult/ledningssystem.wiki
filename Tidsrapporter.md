@@ -1,0 +1,10 @@
+Här samlas rapporter över arbetad tid per iteration
+
+# Iteration 0 (uppstart) v. 3
+
+| Task           | Spenderad tid i timmar | Datum |
+| -------------:| ------------:|-------:|
+| Kick off-möte  | 1.5 |  20/1 2015 |
+| Skriva projektplan | 1.5 |  21/1 2015 |
+| Git | 1 |  21/1 2015 |
+| **Totalt** | **4**          |        |
