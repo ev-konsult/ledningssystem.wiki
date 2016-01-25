@@ -9,6 +9,7 @@ Här skrivs alla uppgifter Rebecca varit med på under iteration 1
 |Möte|Kundmöte|Ej påbörjat|1 timme|timme|
 |Skriva|Egen tidsrapport|Klart|0.5 timme|0.5 timme|
 |Skriva|Risklista|Ej påbörjat|2 timmar| timmar|
+|Skriva|Vision|Ej påbörjat|1 timme| timmar|
 |Skriva|Kravlista|Ej påbörjat|1 timme| timmar|
 |Implementation|Inloggningssystem|Ej påbörjat|9 timme| timmar|
 |Sammanlagt|||20 timmar| timmar|
