@@ -12,5 +12,5 @@ Här skrivs alla uppgifter Rebecca varit med på under iteration 1
 |Dokumentation|Vision|Ej påbörjat|1 timme| timmar|
 |Dokumentation|Kravlista|Påbörjat|1 timme|0.5 timmar|
 |Implementation|Inloggningssystem|Ej påbörjat|9 timme| timmar|
-|Sammanlagt|||20 timmar| timmar|
+|**Sammanlagt**|||**20 timmar**|** timmar**|
 |…|…|…|…|…|
