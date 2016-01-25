@@ -13,6 +13,7 @@ Här samlas rapporter över arbetad tid per iteration
 
 | Task           | Spenderad tid i timmar | Datum |
 | -------------:| ------------:|-------:|
-| Handledning | 1 |  20/1 2015 |
+| Handledning | 1 |  25/1 2015 |
+| Research om ledningssystem | 1 |  25/1 2015 |
 | Bla bla bla | bla | bla |
 | **Totalt** | **4**          |        |
