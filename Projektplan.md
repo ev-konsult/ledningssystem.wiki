@@ -6,54 +6,19 @@ Ledningssystem ISO 9000 och ISO 14000
 
 **Kontaktuppgifter**
 
-Eva Vinrot, EV konsult 
-E­post: eva.vinrot@ev­konsult.se
-Mobil: 0703 36 56 38
-
+|Eva Vinrot, EV konsult |eva.vinrot@ev­konsult.se|0703 36 56 38|
+|----:|:-------|------|
 
 **Uppdragstagare**
 
-_Scrummaster_
-
-Rebecca Fransson
-
-0766167501
-
-rf222cz@student.lnu.se
-
-_Kund­/kravansvarig_
-
-Mattias Johansson
-
-0738145681
-
-mj223dg@student.lnu.se
-
-Martin Carlsson
-
-0702747338
-
-mc22dg@student.lnu.se
-
-_Testansvariga, tekniskt ansvariga ­ backend_
-
-Alex Driaguine, back­end
-
-0769426341
-
-ad222kr@student.lnu.se
-
-Kristoffer Karlsson
-
-0721884658
-
-kk222hk@student.lnu.se
-
-_Tekniskt ansvarig ­ frontend_
-
-Joakim Holmevi
-0704947240
-jh222qr@student.lnu.se
+|Roll|Namn|Telefon|Email|
+|----:|:-------|------|----------|
+|_Scrummaster_|Rebecca Fransson|0766167501|rf222cz@student.lnu.se|
+|_Kund­/kravansvarig_|Mattias Johansson|0738145681|mj223dg@student.lnu.se|
+|_Kund­/kravansvarig_|Martin Carlsson|0702747338|mc22dg@student.lnu.se|
+|_Testansvariga, tekniskt ansvariga ­ backend_|Alex Driaguine|0769426341|ad222kr@student.lnu.se|
+|_Testansvariga, tekniskt ansvariga ­ backend_|Kristoffer Karlsson|0721884658|kk222hk@student.lnu.se|
+|_Tekniskt ansvarig ­ frontend_|Joakim Holmevi|0704947240|jh222qr@student.lnu.se|
 
 ###Bakgrund till projektets uppkomst
 
