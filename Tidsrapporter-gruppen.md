@@ -1,4 +1,4 @@
-Här samlas rapporter över arbetad tid per iteration
+Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 
 # Iteration 0 (uppstart) v. 3
 
@@ -10,10 +10,12 @@ Här samlas rapporter över arbetad tid per iteration
 | **Totalt** | **4**          |        |
 
 # Iteration 1 v. 4
-
-| Task           | Spenderad tid i timmar | Datum |
-| -------------:| ------------:|-------:|
-| Handledning | 1 |  25/1 2015 |
-| Research om ledningssystem | 1 |  25/1 2015 |
-| Bla bla bla | bla | bla |
-| **Totalt** | **4**          |        |
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|----|-------|------|----------:|----------:|
+|Möte|Handledning|Klart|0.5 timme|1 timme|
+|Studera|Ledningssystem|Klart|1 timme|1 timme|
+|Möte|Kundmöte|Ej påbörjat|1 timme|timme|
+|Skriva|Risklista|Ej påbörjat|2 timmar| timmar|
+|Skriva|Kravlista|Ej påbörjat|1 timme| timmar|
+|Sammanlagt|||5.5 timmar| timmar|
+|…|…|…|…|…|
