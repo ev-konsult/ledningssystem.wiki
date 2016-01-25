@@ -2,7 +2,7 @@ Här samlas iterationsplaner för varje iteration.
 
 Tabellen och fokus ska fyllas i varje vecka.
 
-Iteration 1 
+##Iteration 1 
 
 |Uppgift|Krav|Status|
 | -------------:| ------------:|-------:|
@@ -15,6 +15,8 @@ Iteration 1
 | Påbörja implementation utav inloggingssystem| 1 |Ej påbörjat|
 
 ###Fokus
+Fokus denna veckan ligger på kundmötet. Github-organizationen måste också upp och alla måste vara bekanta med github och pålästa om hur vi skall arbeta med detta.
+Dokumentationen om visionen och projektplanen måste vara klara. Risklistan skall vara påbörjad.
 
 ###Uppdragstagande uppgifter
 
