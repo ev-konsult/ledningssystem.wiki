@@ -17,7 +17,7 @@ Iteration 1
 ###Uppdragstagande uppgifter
 
 ||Uppgift|Krav|
-| -------------:| ------------:|-------:|
+| -------------| ------------|-------|
 |Rebecca| Dela ut krav |-|
 || Påbörja implementation utav inloggning |1|
 |Kristoffer| Påbörja implementation utav inloggning |1|
