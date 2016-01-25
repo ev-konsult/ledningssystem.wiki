@@ -2,6 +2,7 @@
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |----|-------|------|----------:|----------:|
 |Möte|Handledning|Klart|0.5 timme|1 timme|
+|Studera|Ledningssystem|Klart|1 timme|1 timme|
 |Skriva|Dela ut krav|Påbörjat|2 timmar| timmar|
 |Skriva|Skapa mallar för tidsrapporter|Påbörjat|2 timmar|timmar|
 |Möte|Kundmöte|Ej påbörjat|1 timme|timme|
