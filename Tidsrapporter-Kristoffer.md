@@ -11,4 +11,3 @@
 |Testning|Inloggningssystem|Ej påbörjat|4 timmar| timmar|
 |Teknik|Publicering av första iterationen (heroku)|Ej påbörjat|4 timmar| timmar|
 |Sammanlagt|||20 timmar| timmar|
-|…|…|…|…|…|
