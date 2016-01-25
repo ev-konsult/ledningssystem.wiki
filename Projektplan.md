@@ -72,13 +72,7 @@ jh222qr@student.lnu.se
 * Projektorganisation
 
 ###Ansvarsfördelning
-
-Martin Carlsson har fått rollen som projektledare. Hans ansvar kommer 
-
-att vara att koordinera gruppen, och se till så att allting fungerar.
-
-
-Vi valde att ge rollen projektledare till alla i gruppen. På så sätt kan kan alla i gruppen bli lika hörda. 
+Vi valde att ge rollen projektledare till alla i gruppen. På så sätt kan kan alla i gruppen ha en lika röst. 
 Istället för en projektledare valde vi att tilldela rollen som Scrum-master till Rebecca. Hennes uppgift kommer vara att se till att alla får uppgifter att göra under veckans gång. Hon skall också se till att dokumentationen i gruppen inte försummas och arbetstimmarna fördelas lika.
 
 Det tekniska ansvaret har delats upp mellan frontend och backend. Frontend ansvaras av Joakim Holmewi, på grund av hans tidigare erfarenhet av interaktionsdesign. Backend hanteras av Alex Driaguine och Kristoffer Karlsson. Backendansvariga har också ansvar över projektets testning.
