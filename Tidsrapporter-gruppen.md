@@ -8,3 +8,11 @@ Här samlas rapporter över arbetad tid per iteration
 | Skriva projektplan | 1.5 |  21/1 2015 |
 | Git | 1 |  21/1 2015 |
 | **Totalt** | **4**          |        |
+
+# Iteration 1 v. 4
+
+| Task           | Spenderad tid i timmar | Datum |
+| -------------:| ------------:|-------:|
+| Handledning | 1 |  20/1 2015 |
+| Bla bla bla | bla | bla |
+| **Totalt** | **4**          |        |
