@@ -23,7 +23,7 @@
 | 1.1 - Skapa inloggningssystem | ✓ | create user | Testar att användare skapas, att redirecten blir rätt, och att flashmeddelandet stämmer |
 | 1.1 - Skapa inloggningssystem | ✓ | non admins should not be able to create users | Testar att ickeadmins inte kan skapa användare |
 
-## Användarcontrollern
+## Sessionscontrollern
 
 - Finns i filen app/test/controllers/sessions_controllers_test.rb  
 - Körs med "rake test:controllers"  
