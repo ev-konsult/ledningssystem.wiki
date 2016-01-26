@@ -13,6 +13,16 @@ Körs med "rake test:models"
 | 1.1 - Skapa inloggningssystem | ✓ | duplicatedename | Namn måste vara unika |
 | 1.1 - Skapa inloggningssystem | ✓ | minimumpassword | Lösenord måste vara minst 6 tecken |
 
+## Användarcontrollern
+
+Dessa tester finns i filen app/test/controllers/users_controllers_test.rb  
+Körs med "rake test:controllers"  
+
+| Krav | Resultat | Metodnamn | Testar |
+|----|-------|---------|-----|
+| 1.1 - Skapa inloggningssystem | ✓ | create user | Testar att användare skapas, att redirecten blir rätt, och att flashmeddelandet stämmer |
+| 1.1 - Skapa inloggningssystem | ✓ | non admins should not be able to create users | Testar att ickeadmins inte kan skapa användare |
+
 # Integrationstester
 
 Bla bla bla
