@@ -2,8 +2,8 @@
 
 ## Användarmodellen
 
-Dessa tester finns i filen app/test/models/user_test.rb  
-Körs med "rake test:models"  
+- Finns i app/test/models/user_test.rb  
+- Körs med "rake test:models"  
   
 
 | Krav | Resultat | Metodnamn | Testar |
@@ -15,13 +15,23 @@ Körs med "rake test:models"
 
 ## Användarcontrollern
 
-Dessa tester finns i filen app/test/controllers/users_controllers_test.rb  
-Körs med "rake test:controllers"  
+- Finns i filen app/test/controllers/users_controllers_test.rb  
+- Körs med "rake test:controllers"  
 
 | Krav | Resultat | Metodnamn | Testar |
 |----|-------|---------|-----|
 | 1.1 - Skapa inloggningssystem | ✓ | create user | Testar att användare skapas, att redirecten blir rätt, och att flashmeddelandet stämmer |
 | 1.1 - Skapa inloggningssystem | ✓ | non admins should not be able to create users | Testar att ickeadmins inte kan skapa användare |
+
+## Användarcontrollern
+
+- Finns i filen app/test/controllers/sessions_controllers_test.rb  
+- Körs med "rake test:controllers"  
+
+| Krav | Resultat | Metodnamn | Testar |
+|----|-------|---------|-----|
+| 1.1 - Skapa inloggningssystem | ✓ | should successfully log in | Testar att användaren är inloggad efter inloggningsförsök med rätt uppgifter |
+| 1.1 - Skapa inloggningssystem | ✓ | non admins should not be able to create users | Testar att användare inte är inloggade efter inloggningsförsök med fel uppgifter |
 
 # Integrationstester
 
