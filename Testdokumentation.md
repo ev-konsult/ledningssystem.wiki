@@ -2,7 +2,7 @@
 
 ## Användarmodellen
 
-- Finns i app/test/models/user_test.rb  
+- Finns i filen app/test/models/user_test.rb  
 - Körs med "rake test:models"  
   
 
