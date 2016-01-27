@@ -6,7 +6,7 @@ Här skrivs alla uppgifter Rebecca varit med på under iteration 1
 |Studera|Ledningssystem|Klart|1 timme|1 timme|
 |Dokumentation|Dela ut krav|Påbörjat|2 timmar|1 timme|
 |Dokumentation|Skapa mallar för tidsrapporter|Klart|2 timmar|1 timme|
-|Möte|Kundmöte|Ej påbörjat|1 timme|timme|
+|Möte|Kundmöte|Klart|1 timme|2,5 timmar|
 |Dokumentation|Egen tidsrapport|Klart|0.5 timme|1 timme|
 |Dokumentation|Risklista|Ej påbörjat|2 timmar| timmar|
 |Dokumentation|Vision|Ej påbörjat|1 timme| timmar|
