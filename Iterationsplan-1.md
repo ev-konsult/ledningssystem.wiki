@@ -23,10 +23,10 @@ Dokumentationen om visionen och projektplanen måste vara klara. Risklistan skal
 ||Uppgift|Krav|
 | -------------| ------------|-------|
 |Rebecca| Dela ut krav |-|
-|| Påbörja implementation utav inloggning |1|
-|Kristoffer| Påbörja implementation utav inloggning |1|
-|Alex| Påbörja implementation utav inloggning |1|
-|Mattias| Dela ut krav |-|
+|| Påbörja implementation ||
+|Kristoffer| Påbörja implementation||
+|Alex| Påbörja implementation||
+|Mattias| Påbörja implementation |-|
 |Joakim| Studera om RoR |-|
 || Skissa gränssnittsprototyp |-|
 |Martin| Studera om RoR |-|
