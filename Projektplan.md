@@ -22,24 +22,32 @@ Ledningssystem ISO 9000 och ISO 14000
 
 ###Bakgrund till projektets uppkomst
 
-* Skriva om kursen
-* Skriva om kunden vi blivit tilldelad
-* Skriva om fösta mötet med kunden
-* Syfte till projektet
-* Projektets mål
-* Resurspaln
-* Tidsplan för projektet
-* Här länkas tidsplanen in
-* Kommunikationsplan
-*  skriver om att vi träffas i skolan, skype
-* kontakten med kunden
-* kontaktn med handledaren
-* Projektorganisation
+Ledningsystem har alltid skötts med papper i tjocka pärmar. I nutiden strävar man alltid efter ett så effektivt system som möjligt, därför har fler ledningsystem blivit webbaserade. Dock finns det ändå några små företag som fortfarande använder sig utav det traditionella sättet.
+Eva Vinrot har i många år sökt efter ett ledningssystem som möter hennes krav. Det fanns många liknande system hon kunde köpa online, dock blev kostnaderna för höga för de små företagen hon konsulterar för. Hon lade sedan ner jakten för detta system för cirka två år sedan. Eva jobbade förr på linneuniversitetet och på så sätt fick hon möjlighet att ta hjälp utav oss som studenter. 
 
-###Ansvarsfördelning
+Syftet med projektet är att Eva vill ha ett webbaserat ledningssystem som hon kan visa upp för sina kunder så att dem får en visuellt bild hur effektivt det är jämfört med ledningssystem i pärm-form.
+
+Projektets mål är att skapa ett webbaserat ledningssystem där användaren skall få en inblick i verksamheten.
+
+Vi har valt att använda oss utav programmeringsspråket Ruby och ramverket On Rails.
+För att publicera vår applikation skall vi använda oss utav hostning-tjänsten Heroku.
+All dokumentation kommer skrivas här på github.
+
+|Vecka|3|4|5|6|7|8|9|10|11|12|
+|----:|:-------|------|----------|------|----------|-------|------|----------|------|----------|
+||Uppstart|Inception|Inception|Elaboration|Elaboration|Construction|Construction|Construction|Transistion|Avsut|
+
+Varje vecka kommer en release utav applikationen ut på Heroku för att kunna visa kunden på nästa möte. 
+I slutet utav arbetsveckan tilldelar Rebecca resten utav gruppen arbetsuppgifter bestående utav olika krav till nästa vecka. Dessa uppgifter skall alla i gruppen bryta ner i mindre, detaljerade uppgifter till sin tidsrapport. Alla i gruppen skriver sedan sina tidsrapporter med uppskattad tid för varje uppgift till nästa iteration.
+
+Ett möte med kunden sker varje vecka för att diskutera vad som hänt under veckan och för att planera näst kommande vecka. Allt arbete visas upp för kunden så att inga missförstånd sker och att kunden får precis det hon önskar.
+Gruppen kommunicerar med varandra med hjälp utav en slack-grupp. För att bestämma träffar och mindre meddelande har vi en sms-grupp så att folk blir notifierade direkt.
+Gruppen träffas också på campus minst fyra dagar i veckan för att hålla alla uppdaterade och diskutera svårigheter.
+Ett handledarmöte sker varje måndag för att guida oss och se till att projektet går i rätt riktning.
+
 Vi valde att ge rollen projektledare till alla i gruppen. På så sätt kan kan alla i gruppen ha en lika röst. 
-Istället för en projektledare valde vi att tilldela rollen som Scrum-master till Rebecca. Hennes uppgift kommer vara att se till att alla får uppgifter att göra under veckans gång. Hon skall också se till att dokumentationen i gruppen inte försummas och arbetstimmarna fördelas lika.
+Istället för en projektledare valde vi att tilldela rollen som Scrum-master till Rebecca. Hennes uppgift kommer vara att se till att alla får uppgifter att göra under veckans gång, och att dessa blir utförda. Hon skall också se till att dokumentationen i gruppen inte försummas och arbetstimmarna fördelas lika.
 
-Det tekniska ansvaret har delats upp mellan frontend och backend. Frontend ansvaras av Joakim Holmewi, på grund av hans tidigare erfarenhet av interaktionsdesign. Backend hanteras av Alex Driaguine och Kristoffer Karlsson. Backendansvariga har också ansvar över projektets testning.
+Det tekniska ansvaret har delats upp mellan frontend och backend. Frontend ansvaras av Joakim Holmewi Martin Carlsson, på grund av Joakims tidigare erfarenhet av interaktionsdesign. Fontend ansvarar för att utseendet utav applikationen, så som mobilanpassning och andra design-krav. Backend hanteras av Alex Driaguine och Kristoffer Karlsson. Backendansvariga har också ansvar över projektets testning, arbetsflöde för versionhantering och publicering på github. Det kommer ske en publicering utav applikationen på github varje vecka, på sätt kan detta visas för kunden på dess möte. 
 
-Mattias och Martin har ansvar över att sätta upp möten med kunden och förmedla kundens krav till resten utav gruppen.
+Mattias Johansson och Martin Carlsson har ansvar över att sätta upp möten med kunden och förmedla kundens krav till resten utav gruppen.
