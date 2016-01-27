@@ -10,10 +10,12 @@ Min främsta uppgift i gruppen är att se till att all dokumentation utförs kor
 |Dokumentation|Dela ut krav|Påbörjat|2 timmar|1 timme||
 |Dokumentation|Skapa mallar för tidsrapporter|Klart|2 timmar|1 timme||
 |Möte|Kundmöte|Klart|1 timme|2,5 timmar||
-|Dokumentation|Egen tidsrapport|Klart|0.5 timme|1 timme||
+|Dokumentation|Egen tidsrapport|Påbörjat|0.5 timme|1 timme||
 |Dokumentation|Risklista|Ej påbörjat|2 timmar| timmar||
-|Dokumentation|Vision|Ej påbörjat|1 timme| timmar||
+|Dokumentation|Vision|Klart|1 timme| timmar||
+|Dokumentation|Projektplan|Klart|1 timme|2 timmar||
 |Dokumentation|Kravlista|Påbörjat|1 timme|0.5 timmar||
-|Implementation|Inloggningssystem|Ej påbörjat|9 timme| timmar|1|
+|Implementation|Inloggningssystem|Ej påbörjat|7.5 timme| timmar|1|
+|Dokumentation|Tidsrapport nästa vecka|Ej påbörjat|1 timme| timme||
 |**Sammanlagt**|||**20 timmar**|** timmar**|
 |…|…|…|…|…|
