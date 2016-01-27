@@ -6,7 +6,7 @@
 * [Risklista]()
 
 ##Iterationsplaner
-1. [Iterationsplan 1](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplaner)
+1. [Iterationsplan 1](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-1)
 
 ##Tidsrapporter
 [Tidsrapporter för gruppen](https://github.com/ev-konsult/ledningssystem/wiki/Tidsrapporter-gruppen)  
