@@ -17,5 +17,5 @@ Min främsta uppgift i gruppen är att se till att all dokumentation utförs kor
 |Dokumentation|Kravlista|Påbörjat|1 timme|0.5 timmar||
 |Implementation|Inloggningssystem|Ej påbörjat|7.5 timme| timmar|1|
 |Dokumentation|Tidsrapport nästa vecka|Ej påbörjat|1 timme| timme||
-|**Sammanlagt**|||**20 timmar**|** timmar**|
+|**Sammanlagt**|||**20 timmar**|**10 timmar**|
 |…|…|…|…|…|
