@@ -5,9 +5,10 @@
 |----|Teknik|Research och beslut om teknik|Klart|2 timmar| 1 timme|
 |----|Möte|Kundmöte|Klart|1 timme| 2.5 timmar |
 |----|Dokumentation|Egen tidsrapport|Klart|0.5 timme|0.5 timme|
-|----|Dokumentation|Vision och risklista|Ej påbörjat|2 timmar| timmar|
-|----|Dokumentation|Kravlista|Ej påbörjat|1 timme| timmar|
-| 1.1 |Implementation|Inloggningssystem| Klart|6 timme|3 timmar|
-| 1.1 |Testning|Inloggningssystem|Klart|4 timmar|2 timmar|
+|----|Dokumentation|Vision och risklista|Påbörjat|2 timmar| timmar|
+|----|Dokumentation|Kravlista|Påbörjat|1 timme| timmar|
+|----|Teknik|Skapa projekt, skriva guide för installation|Klart|1 timme|1 timme|
+| 1.1 |Implementation|Inloggningssystem| Klart|6 timmar|3 timmar|
+| 1.1 |Testning|Inloggningssystem|Klart|4 timmar|2.5 timmar|
 |----|Teknik|Publicering av första iterationen (heroku)|Klart|4 timmar| 1 timme|
 |----|Sammanlagt|||20 timmar| timmar|
