@@ -2,7 +2,7 @@
 
 ## Användarmodellen
 
-- Finns i filen app/test/models/user_test.rb  
+- Finns i filen test/models/user_test.rb  
 - Körs med "rake test:models"  
   
 
@@ -16,7 +16,7 @@
 
 ## Användarcontrollern
 
-- Finns i filen app/test/controllers/users_controllers_test.rb  
+- Finns i filen test/controllers/users_controllers_test.rb  
 - Körs med "rake test:controllers"  
 
 | Krav | Resultat | Metodnamn | Testar |
@@ -26,7 +26,7 @@
 
 ## Sessionscontrollern
 
-- Finns i filen app/test/controllers/sessions_controllers_test.rb  
+- Finns i filen test/controllers/sessions_controllers_test.rb  
 - Körs med "rake test:controllers"  
 
 | Krav | Resultat | Metodnamn | Testar |
