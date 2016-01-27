@@ -10,5 +10,4 @@
 ||Dokumentation|Vision och risklista| Ej påbörjat|3 timmar|       |
 ||Dokumentation|Kravlista| Ej påbörjat| 1 timme|    |
 ||Implementation| något  | Ej påbörjat| timmar | timmar|
-||Testning | något | Ej påbörjat | timmar | timmar |
 ||         |       | **Totalt**  | timmar | timmar  |
