@@ -1,6 +1,6 @@
 ###Välkommen till EV Konsults Ledningssystem 2000!
 
-* [Projektvision]()
+* [Projektvision](https://github.com/ev-konsult/ledningssystem/wiki/Vision)
 * [Projektplan](https://github.com/ev-konsult/ledningssystem/wiki/Projektplan)
 * [Kravspecifikation](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)
 * [Risklista]()
