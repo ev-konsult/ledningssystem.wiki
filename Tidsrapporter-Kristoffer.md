@@ -7,10 +7,13 @@
 |----|Dokumentation|Egen tidsrapport|Klart|0.5 timme|0.5 timme|
 |----|Dokumentation|Vision och risklista|Påbörjat|2 timmar| 1 timme |
 |----|Dokumentation|Kravlista|Påbörjat|1 timme| 0.5 timme |
+|----|Dokumentation|Domänmodellering|Klart|0.5 timmar| 0.5 timmar |
 |----|Teknik|Skapa projekt, skriva guide för installation|Klart|1 timme|1 timme|
 | 1.1 |Implementation|Inloggningssystem| Klart|6 timmar|3 timmar|
 | 1.1 |Testning|Inloggningssystem|Klart|4 timmar|2.5 timmar|
-| 1.4 |Implementation|Administrationsgränssnitt| Klart |1 timme|1 timme|
-| 1.4 |Testning|Administrationsgränssnitt| Påbörjat |1.5 timmar| timme|
+| 1.4 |Implementation|Administrationsgränssnitt| Klart |1 timme|1.5 timmar|
+| 1.4 |Testning|Administrationsgränssnitt| Klart |1.5 timmar| 2 timmar |
 |----|Teknik|Publicering av första iterationen (heroku)|Klart|4 timmar| 1 timme|
+|----|Teknik|Research om många-till-många relationer i rails|Ej påbörjat| 1.5 timmar | |
+|----|Teknik|Research om XSS i rails|Ej påbörjat| 1 timme | |
 |----|Sammanlagt|||20 timmar| timmar|
