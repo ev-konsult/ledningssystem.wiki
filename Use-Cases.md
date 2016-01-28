@@ -1,7 +1,33 @@
 ###Användare
 ***Uppdaterad: 28 januari 2016***
 
-**Case 1: Rapportera tid**
+##**Case 1. Användaren loggar in**
+ * Systemet visar inloggingssidan
+
+ 
+##**Case 2. Användaren loggar in med cookies**
+
+
+##**Case 3. Admin ser användare-översikt**
+
+
+##**Case 4. Admin lägger till användare**
+
+##**Case 5. Användaren vill se företagets nyheter**
+
+##**Case 6. Användaren vill se statistiken för företaget**
+
+##**Case 7. Behöriga-användaren lägger till en uppgift till en annan användare**
+
+##**Case 8. Användare skriver ett dokument**
+
+##**Case 9. Användare kollar sin kalender**
+
+##**Case 10. Användaren vill tidsrapportera**
+
+##**Case 11. Användaren lägger upp en profilbild**
+
+##**Case 1: Rapportera tid**
 
 * Bla bla
 * bla bla
