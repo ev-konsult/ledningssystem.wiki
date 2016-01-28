@@ -10,6 +10,9 @@
 
 * Bla bla
 
+** Case 3: Kolla vad som ska göras**
+* bla bla
+
 ###Administratör
 
 **Case 1: Hantera användare**
@@ -18,3 +21,7 @@
 * Visa
 * Editera
 * Ta bort
+
+**Case 2: Hantera tasks**
+
+* Skapa
