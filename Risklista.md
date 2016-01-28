@@ -1,1 +1,7 @@
-h
+|Risk|Krav|Riskfaktor|Påverkan|Åtgärd|Ansvarig|Status|Datum|
+|---|----|----|----|---|---|---|----|
+|Kunden|Alla|6|10|Hålla kontakten|Kundansvariga|Kontinuerlig|2016-01-28|
+|Gruppdynamiken|Alla|4|9|Gruppmöte -> handledare -> kursansvarig|Alla|Kontinuerlig|2016-01-28|
+|Komplexitet|Alla|6|8|En funktionalitet i taget|Scrum-master|Kontinuerlig|2016-01-28|
+|Gems|Alla tredje-parts-krav, problem inom gruppen|5|3|Inte förlita oss på Gems|Tekniska ansvariga|Kontinuerlig|2016-01-28|
+|Publicering (Heroku)|Publiceringen|3|7|Ha andra alternativ|Tekniska ansvariga|Kontinuerlig|2016-01-28|
