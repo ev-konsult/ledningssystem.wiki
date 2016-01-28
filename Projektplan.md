@@ -15,7 +15,7 @@ Ledningssystem ISO 9000 och ISO 14000
 |----:|:-------|------|----------|
 |_Scrummaster_|Rebecca Fransson|0766167501|rf222cz@student.lnu.se|
 |_Kund­/kravansvarig_|Mattias Johansson|0738145681|mj223dg@student.lnu.se|
-|_Kund­/kravansvarig_|Martin Carlsson|0702747338|mc22dg@student.lnu.se|
+|_Kund­/kravansvarig, tekniskt ansvarig ­ frontend_|Martin Carlsson|0702747338|mc22dg@student.lnu.se|
 |_Testansvariga, tekniskt ansvariga ­ backend_|Alex Driaguine|0769426341|ad222kr@student.lnu.se|
 |_Testansvariga, tekniskt ansvariga ­ backend_|Kristoffer Karlsson|0721884658|kk222hk@student.lnu.se|
 |_Tekniskt ansvarig ­ frontend_|Joakim Holmevi|0704947240|jh222qr@student.lnu.se|
