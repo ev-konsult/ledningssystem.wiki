@@ -4,14 +4,33 @@
 |ID|Krav|Status|Ref.|Testbart|Prio.|Beroenden|
 |----|-------|---------|----------|----------|----|----------:|
 |1.1|Skapa inloggningssystem|Klart|Baskrav|Påbörjat|Hög|2.1|
-|1.2|Skapa inloggningssystem|Klart|Baskrav|Påbörjat|Hög|2.1|
+|1.2|Lösenordshantering|Ej påbörjat|x-krav|Ej påbörjat|Medel|2.1|
+|1.3|Kom-ihåg-funktion|Ej påbörjat|x-krav|Ej påbörjat|Hög|2.1|
+|1.4|Administrations verktyg|Ej påbörjat|x-krav|Ej påbörjat|Hög|2.1|
+|1.5|Admin tar bort användare|Ej påbörjat|x-krav|Ej påbörjat|Hög|2.1, 1.4|
+|1.5.2|Admin lägger till användare|Ej påbörjat|Baskrav|Ej påbörjat|Hög|2.1, 1.4|
+|1.6|Nyhets-cms|Ej påbörjat|Baskrav|Ej påbörjat|Hög|Inga beroenden|
+|1.7|Statistik|Ej påbörjat|Baskrav|Ej påbörjat|Låg|Inga beroenden|
+|1.8|Dokument hantering|Ej påbörjat|x-krav|Ej påbörjat|Hög|Inga beroenden|
+|1.9|Uppgifts-cms|Ej påbörjat|Baskrav|Ej påbörjat|Hög|Inga beroenden|
+|1.10|Kalender|Ej påbörjat|x-krav|Ej påbörjat|Låg|Inga beroenden|
+|1.11|Ta sig till tidsrapportering|Ej påbörjat|x-krav|Ej påbörjat|Hög|Inga beroenden|
+|1.12|Användare kommer åt alla roller|Ej påbörjat|x-krav|Ej påbörjat|Medel|1.5.2|
 
 ### 2. Användarvänlighet och designkrav
 |ID|Krav|Status|Referenser|Testbart|Prio.|Beroenden|
 |----|-------|---------|----------|----------|----|----------:|
 |2.1|Skapa formulär|Klart|Baskrav|Klart|Hög|Inga beroenden|
+|2.2||Klart|Baskrav|Klart|Hög|Inga beroenden|
+|2.3|Bekräftelse|Ej påbörjat|x-krav|Ej påbörjat|Hög|1.5|
 
 ### 3. Säkerhets krav
 |ID|Krav|Status|Referenser|Testbart|Prio.|Beroenden|
 |----|-------|---------|----------|----------|----|----------:|
 |3.1|Hashadelösenord till användarna|Klart|Baskrav|Påbörjat|Hög|2.1, 1.1|
+|2.2|Trafiken går över HTTPS|Klart|x-krav|Klart|Hög|2.1|
+|2.3|CSRF-säkert|Ej påbörjat|x-krav|Ej påbörjat|Hög|1.1|
+|2.4|XSS-säkert|Ej påbörjat|x-krav|Ej påbörjat|Hög|1.1|
+
+### 4. Icke-funktionella krav
+|4.1|Roller har skriv möjligheter|Ej påbörjat|x-krav|Ej påbörjat|Hög||
