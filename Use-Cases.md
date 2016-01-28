@@ -11,3 +11,8 @@
 * Bla bla
 
 ###Administratör
+
+**Case 1: Skapa en ny användare**
+
+* Bla bla
+* bla bla
