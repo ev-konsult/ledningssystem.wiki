@@ -25,6 +25,7 @@ Dokumentationen om visionen och projektplanen måste vara klara. Risklistan skal
 |Rebecca| Dela ut krav |-|
 || Påbörja implementation ||
 |Kristoffer| Påbörja implementation||
+||Administrations verkytg|[1.4](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Alex| Påbörja implementation||
 |Mattias| Påbörja implementation |-|
 |Joakim| Studera om RoR |-|
