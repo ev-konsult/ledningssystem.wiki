@@ -23,12 +23,15 @@ Dokumentationen om visionen och projektplanen måste vara klara. Risklistan skal
 ||Uppgift|Krav|
 | -------------| ------------|-------|
 |Rebecca| Dela ut krav |-|
-|| Påbörja implementation ||
-|Kristoffer| Påbörja implementation||
+||Dokmunetation(Risklista, kravspec., tidsrapporter, iterationsplan, projektplan)||
+|Kristoffer|Inloggningssystem|[1.1](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||Administrations verkytg|[1.4](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Alex| Påbörja implementation||
+|Alex|Påbörja Nyhets-cms|[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Mattias| Påbörja implementation |-|
 |Joakim| Studera om RoR |-|
 || Skissa gränssnittsprototyp |-|
+||Skriva use-cases|-|
+||Finskriva Domänmodell|-|
 |Martin| Studera om RoR |-|
 || Skissa gränssnittsprototyp |-|
+||Finskriva Domänmodell|-|
