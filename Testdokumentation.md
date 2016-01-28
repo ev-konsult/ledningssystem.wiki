@@ -23,6 +23,9 @@
 |----|-------|---------|-----|
 | 1.1 - Skapa inloggningssystem | ✓ | create user | Testar att användare skapas, att redirecten blir rätt, och att flashmeddelandet stämmer |
 | 1.1 - Skapa inloggningssystem | ✓ | non admins should not be able to create users | Testar att ickeadmins inte kan skapa användare |
+| 1.4 - Administrationsgränssnitt | ✓ | destroy user | Testar att admins kan ta bort användare |
+| 1.4 - Administrationsgränssnitt | ✓ | non admins should not be able to destroy users | Testar att ickeadmins inte kan ta bort användare |
+| 1.4 - Administrationsgränssnitt | ✓ | admin page should list users | Testar att användare listas i administrationsgränssnittet |
 
 ## Sessionscontrollern
 
