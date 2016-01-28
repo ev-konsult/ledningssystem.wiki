@@ -34,4 +34,6 @@
 |2.4|XSS-säkert|Ej påbörjat|x-krav|Ej påbörjat|Hög|1.1|
 
 ### 4. Icke-funktionella krav
+|ID|Krav|Status|Ref.|Testbart|Prio.|Beroenden|
+|----|-------|---------|----------|----------|----|----------:|
 |4.1|Roller har skriv möjligheter|Ej påbörjat|x-krav|Ej påbörjat|Hög||
