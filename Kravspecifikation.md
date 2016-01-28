@@ -16,6 +16,7 @@
 |1.10|Kalender|Ej påbörjat|x-krav|Ej påbörjat|Låg|Inga beroenden|
 |1.11|Ta sig till tidsrapportering|Ej påbörjat|x-krav|Ej påbörjat|Hög|Inga beroenden|
 |1.12|Användare kommer åt alla roller|Ej påbörjat|x-krav|Ej påbörjat|Medel|1.5.2|
+|1.13|Användare Kan lägga upp/ändra profilbild|Ej påbörjat|x-krav|Ej påbörjat|Medel|1.5.2|
 
 ### 2. Användarvänlighet och designkrav
 |ID|Krav|Status|Referenser|Testbart|Prio.|Beroenden|
