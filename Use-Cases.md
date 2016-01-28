@@ -12,7 +12,9 @@
 
 ###Administratör
 
-**Case 1: Skapa en ny användare**
+**Case 1: Hantera användare**
 
-* Bla bla
-* bla bla
+* Skapa
+* Visa
+* Editera
+* Ta bort
