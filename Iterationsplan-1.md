@@ -20,6 +20,7 @@ Dokumentationen om visionen och projektplanen måste vara klara. Risklistan skal
 
 ###Uppdragstagande uppgifter
 Förutom dessa uppgifter har uppdragstagarna sina specifika uppgifter för sin roll i arbetsgruppen.
+
 ||Uppgift|Krav|
 | -------------| ------------|-------|
 |Rebecca| Dela ut krav |-|
