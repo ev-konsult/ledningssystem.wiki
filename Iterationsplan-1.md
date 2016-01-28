@@ -19,7 +19,7 @@ Fokus denna veckan ligger på kundmötet. Github-organizationen måste också up
 Dokumentationen om visionen och projektplanen måste vara klara. Risklistan skall vara påbörjad.
 
 ###Uppdragstagande uppgifter
-
+Förutom dessa uppgifter har uppdragstagarna sina specifika uppgifter för sin roll i arbetsgruppen.
 ||Uppgift|Krav|
 | -------------| ------------|-------|
 |Rebecca| Dela ut krav |-|
@@ -27,7 +27,7 @@ Dokumentationen om visionen och projektplanen måste vara klara. Risklistan skal
 |Kristoffer|Inloggningssystem|[1.1](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||Administrations verkytg|[1.4](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Alex|Påbörja Nyhets-cms|[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Mattias| Påbörja implementation |-|
+|Mattias|Städa  inloggnings-formulär|2.1|
 |Joakim| Studera om RoR |-|
 || Skissa gränssnittsprototyp |-|
 ||Skriva use-cases|-|
