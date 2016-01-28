@@ -6,5 +6,8 @@
 * Bla bla
 * bla bla
 
+**Case 2: Lägga till en profilbild**
+
+* Bla bla
 
 ###Administratör
