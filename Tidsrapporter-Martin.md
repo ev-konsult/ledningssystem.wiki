@@ -14,4 +14,6 @@
 |Design|Skissning interaktion|Pågår|4 h| -|
 |Dokument|Domänmodellering|Pågår|3 h| -|
 |Dokumentation|Egen tidsrapport|Pågår|1 h|-|
+|**Sammanlagt**|||**20 h**|**? (20) h**||
+|…|…|…|…|…|…|
 
