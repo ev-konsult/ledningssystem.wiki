@@ -7,6 +7,7 @@
 ||Dokuentation|Egen tidsrapport|Klart|0.5 timme|0.5 timme|
 ||Dokumentation|Vision och risklista| Ej påbörjat|2 timmar|       |
 ||Dokumentation|Kravlista| Ej påbörjat| 1 timme|    |
-||Implementation| något  | Ej påbörjat| timmar | timmar|
+||Implementation| Nyhets-CMS  | Ej påbörjat| timmar | timmar|
+||Testning | Integration med Travis CI| Klart | ej planerat | 2.5 timmar|
 ||Testning | något | Ej påbörjat | timmar | timmar |
 ||         |       | **Totalt**  | timmar | timmar  |
