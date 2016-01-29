@@ -20,3 +20,5 @@
 * [Martins tidsrapport](https://github.com/ev-konsult/ledningssystem/wiki/Tidsrapporter-Martin)
 
 * [Joakims tidsrapport](https://github.com/ev-konsult/ledningssystem/wiki/Tidsrapporter-Joakim)
+
+* [Alex tidsrapport](https://github.com/ev-konsult/ledningssystem/wiki/Tidsrapporter-Alex)
