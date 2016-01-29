@@ -1,6 +1,6 @@
 #Iteration 1 v. 4
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Tid kvar|Krav|
-|----|-------|------|----------:|----------:|---:|----------:|
+|----|-------|------|----------:|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h|1 h|||
 |Research|Ledningssystem|Klart|1 h|1 h|||
 |Studera|Ruby on Rails|Löpande|(16 h)|5 h|11 h||
