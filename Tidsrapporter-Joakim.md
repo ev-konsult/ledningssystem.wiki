@@ -15,5 +15,5 @@
 |Design|Wireframes prototyp|Pågående|4h|1 h|1 h||
 |Dokument|Use Cases|Pågående|2h|1 h|||
 |Dokument|Domänmodellering|Pågående|1h|0.5 h|||
-|**Sammanlagt**|||**20 h**|**10 h**||
+|**Sammanlagt**|||**20 h**|**13,5 (20,5) h**||
 |…|…|…|…|…|…|
