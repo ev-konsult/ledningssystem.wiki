@@ -8,6 +8,6 @@
 ||Dokumentation|Vision och risklista| Ej påbörjat|2 timmar|       |
 ||Dokumentation|Kravlista| Ej påbörjat| 1 timme|    |
 ||Implementation| Nyhets-CMS  | Ej påbörjat| timmar | timmar|
-||Testning | Integration med Travis CI| Klart | ej planerat | 2.5 timmar|
+||Testning | Integration med Travis CI| Klart | ej planerat | 3.5 timmar|
 ||Testning | något | Ej påbörjat | timmar | timmar |
 ||         |       | **Totalt**  | timmar | timmar  |
