@@ -16,3 +16,4 @@
 |Dokumentation|Egen tidsrapport|Pågår|1 h|-|
 
 |**Sammanlagt**|||**20 h**|**? (20) h**||
+|…|…|…|…|…|…|
