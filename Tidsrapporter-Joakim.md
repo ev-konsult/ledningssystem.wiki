@@ -1,19 +1,19 @@
 #Iteration 1 v. 4
-|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Tid kvar|Krav|
-|----|-------|------|----------:|----------:|----------:|---:|
-|Möte|Handledning|Klart|1 h|1 h|||
-|Research|Ledningssystem|Klart|1 h|1 h|||
-|Studera|Ruby on Rails|Löpande|(16 h)|5 h|11 h||
-|Studera|SASS|Löpande|(6 h)|2 h|4 h||
-|Möte|Kundmöte|Klart|1 h|2.5 h|||
-|Dokument|Mötesdokumentation|Klart|1h|0.5 h|||
-|Dokument|Kravspecifikation|Klart|2h|1 h|||
-|Dokument|Risklista|Klart|2h|1 h|||
-|Research|Inläsning av behovsanalys|Klart|2h|1 h|||
-|Design|Brainstorm interaktion|Pågående|1h|1,5 h|||
-|Design|Skissning interaktion|Pågående|2h|1,5 h|||
-|Design|Wireframes prototyp|Pågående|4h|1 h|1 h||
-|Dokument|Use Cases|Pågående|2h|1 h|||
-|Dokument|Domänmodellering|Ej påbörjad|1h|-|||
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Klart|1 h|1 h||
+|Research|Ledningssystem|Klart|1 h|1 h||
+|Studera|Ruby on Rails|Löpande|(16 h)|(5 h)||
+|Studera|SASS|Löpande|(6 h)|(2 h)||
+|Möte|Kundmöte|Klart|1 h|2.5 h||
+|Dokument|Mötesdokumentation|Klart|1h|0.5 h||
+|Dokument|Kravspecifikation|Klart|2h|1 h||
+|Dokument|Risklista|Klart|2h|1 h||
+|Research|Inläsning av behovsanalys|Klart|2h|1 h||
+|Design|Brainstorm interaktion|Pågående|1h|1,5 h||
+|Design|Skissning interaktion|Pågående|2h|1,5 h||
+|Design|Wireframes prototyp|Pågående|4h|1 h||
+|Dokument|Use Cases|Pågående|2h|1 h||
+|Dokument|Domänmodellering|Ej påbörjad|1h|-||
 |**Sammanlagt**|||**20 h**|**13 (20) h**||
 |…|…|…|…|…|…|
