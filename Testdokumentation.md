@@ -13,6 +13,7 @@
 | 1.1 - Skapa inloggningssystem | ✓ | duplicatedename | Namn måste vara unika |
 | 1.1 - Skapa inloggningssystem | ✓ | minimumpassword | Lösenord måste vara minst 6 tecken |
 | 3.1 - Hashade lösenord till användarna | ✓ | should hash password with bcrypt | Lösenord måste hashas med bcrypt |
+| 1.4 - Administrationsgränssnitt | ✓ | search should filter result | Admin kan söka på användares namn |
 
 ## Användarcontrollern
 
