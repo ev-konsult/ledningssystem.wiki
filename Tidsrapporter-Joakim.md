@@ -12,8 +12,7 @@
 |Research|Inläsning av behovsanalys|Klart|2h|1 h|||
 |Design|Brainstorm interaktion|Pågående|1h|1,5 h|||
 |Design|Skissning interaktion|Pågående|2h|1,5 h|||
-|Design|Wireframes prototyp|Pågående|2h|1 h|1 h||
-|Design|Skissning interaktion|Pågående|1h|1,5 h|||
+|Design|Wireframes prototyp|Pågående|3h|1 h|1 h||
 |Dokument|Use Cases|Pågående|1h|1 h|||
 |Dokument|Domänmodellering|Pågående|1h|0.5 h|||
 |**Sammanlagt**|||**20 h**|**10 h**||
