@@ -6,7 +6,7 @@
 |Studera|Ruby on Rails|Löpande|(16 h)|5 h|11 h||
 |Studera|SASS|Löpande|(6 h)|2 h|4 h||
 |Möte|Kundmöte|Klart|1 h|2.5 h|||
-|Dokument|Mötesdokumentation|Löpande|1h|0.5 h|||
+|Dokument|Mötesdokumentation|Klart|1h|0.5 h|||
 |Dokument|Kravspecifikation|Klart|2h|1 h|||
 |Dokument|Risklista|Klart|2h|1 h|||
 |Research|Inläsning av behovsanalys|Klart|2h|1 h|||
