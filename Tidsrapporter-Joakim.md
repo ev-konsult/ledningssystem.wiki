@@ -14,6 +14,6 @@
 |Design|Skissning interaktion|Pågående|2h|1,5 h||
 |Design|Wireframes prototyp|Pågående|4h|2 h||
 |Dokument|Use Cases|Pågående|2h|2 h||
-|Dokument|Domänmodellering|Ej påbörjad|1h|0.5h||
+|Dokument|Domänmodellering|Pågående|1h|0.5h||
 |**Sammanlagt**|||**20 h**|**13 (20) h**||
 |…|…|…|…|…|…|
