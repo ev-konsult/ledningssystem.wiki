@@ -45,7 +45,7 @@
 		* Kanske möjligheten att skapa en ny befattning även här?
 	- Checklistor för rättigheter i Systemet
 	- Lägga till underordnad personal (ger rättigheter till användaren att skapa uppgifter för underordnad)
-5. Hassan matar in infomration om den nya användaren
+5. Hassan matar in information om den nya användaren
 6. Hassan klickar på knappen för att skapa användaren
 7. Systemet genererar ett tillfälligt lösenord automatiskt
 8. Systemet skickar ett e-post till användaren
