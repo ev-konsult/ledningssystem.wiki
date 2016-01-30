@@ -11,8 +11,8 @@
 
 
 
-##Case 1. Inloggning
-###Use case 1.1: Malin loggar in via stationär dator###
+##Case 1 - Inloggning
+###Use case 1.1: Malin loggar in via stationär dator
 1. Systemet visar ett inloggningsformulär
 2. a) Malin matar in korrekt användarnamn och lösenord
 3. Malin klickar på knappen för att logga in
@@ -31,10 +31,25 @@
 4. Systemet välkomnar Malin och frågar henne vad hon vill göra
 
  
-##**Case 2. Användaren loggar in med cookies**
+##Case 2 - Hantera användare
+###Use case 2.1: Lägga till ny användare
+*Pre req. Inloggad som admin* <br>
 
-
-##**Case 3. Admin ser användare-översikt**
+1. Hassan väljer att hantera användare i menyn
+2. Systemet visar en lista med alla användare
+3. a) Hassan väljer att skapa en ny användare
+4. Systemet visar ett formulär för att skapa en ny användare
+	- För- och efternamn
+	- E-post
+	- Befattning (Väljs från lista)
+		* Kanske möjligheten att skapa en ny befattning även här?
+	- Checklistor för rättigheter i Systemet
+	- Lägga till underordnad personal (ger rättigheter till användaren att skapa uppgifter för underordnad)
+5. Hassan matar in infomration om den nya användaren
+6. Hassan klickar på knappen för att skapa användaren
+7. Systemet genererar ett tillfälligt lösenord automatiskt
+8. Systemet skickar ett e-post till användaren
+9. Systemet bekräftar för Hassan att användaren är skapad
 
 
 ##**Case 4. Admin lägger till användare**
