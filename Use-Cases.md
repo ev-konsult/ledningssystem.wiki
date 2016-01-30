@@ -18,12 +18,12 @@
 3. Malin klickar på knappen för att logga in
 4. Systemet välkomnar Malin och tar henne till startsidan (dashboard)
 
-**Sekundärt case** <br>
+**Sekundärt use case: Felhantering** <br>
 2. b) Malin matar in inkorrekt användarnamn eller lösenord <br>
 3. Malin klickar på knappen för att logga in <br>
 4. Systemet meddelar Malin att lösenordet eller användarnamnet är felaktigt <br>
 
-**Tertiärt case**<br>
+**Tertiärt use case: Cookies**<br>
 2. c) Malin matar in korrekt användarnamn och lösenord och klickar i checkboxen "kom ihåg mig"
 
 ###Use case 1.2: Malin loggar in via smartphone
