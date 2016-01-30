@@ -51,8 +51,25 @@
 8. Systemet skickar ett e-post till användaren
 9. Systemet bekräftar för Hassan att användaren är skapad
 
+###Use case 2.2: Visa och uppdatera en befintlig användare
+*Pre req. Inloggad som admin* <br>
+*Pre req. Use case 2.1 steg 1 och 2* <br>
+3. b) Hassan väljer att visa en användare från listan <br>
+4. Systemet visar användaren för Hassan <br>
+5. Hassan väljer att uppdatera information hos användaren <br>
+6. Hassan klickar på knappen för att spara uppdatering <br>
+7. Systemet bekräftar för Hassan att användaren är sparad <br>
 
-##**Case 4. Admin lägger till användare**
+###Use case 2.3: Ta bort en befintlig användare
+*Pre req. Inloggad som admin* <br>
+*Pre req. Use case 2.1 steg 1 och 2* <br>
+3. c) Hassan klickar på knappen för att ta bort en användare i listan <br>
+4. Systemet vill att Hassan bekräftar att han verkligen vill ta bort användaren <br>
+5. Hassan bekräftar att han vill ta bort användaren <br>
+6. Systemet bekräftar för Hassan att användaren är borttagen <br>
+
+
+
 
 ##**Case 5. Användaren vill se företagets nyheter**
 
