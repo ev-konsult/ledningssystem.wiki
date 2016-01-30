@@ -1,5 +1,15 @@
-###Användare
-***Uppdaterad: 28 januari 2016***
+***Skapad: 28 januari 2016*** <br>
+***Uppdaterad: 30 januari 2016***
+
+###Personas
+
+|Prio|Persona|Typ|
+|-------|------|----------:|
+|Primär|Malin Ekström|Produktionschef|
+|Sekundär|Hassan Kadrija|Admin|
+|Tertiär|Sven Stenberg|Svetsare|
+
+
 
 ##**Case 1. Användaren loggar in**
  * Systemet visar inloggingssidan
