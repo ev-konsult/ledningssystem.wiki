@@ -115,6 +115,7 @@
 
 ###Use case 3.6: Läsa en gammal nyhet (den 26:e nyheten)
 *Pre req. Inloggad och har "Dashboarden" aktiv* <br>
+
 1. Sven väljer att läsa fler nyheter
 2. Systemet visar en sida med nyheterna 1-25 för Sven
 3. Sven väljer att bläddra till nästa sida med nyheter
