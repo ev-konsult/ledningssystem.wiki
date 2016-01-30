@@ -11,8 +11,24 @@
 
 
 
-##**Case 1. Användaren loggar in**
- * Systemet visar inloggingssidan
+##Case 1. Inloggning
+###Use case 1.1: Malin loggar in via stationär dator###
+1. Systemet visar ett inloggningsformulär
+2. a) Malin matar in korrekt användarnamn och lösenord
+3. Malin klickar på knappen för att logga in
+4. Systemet välkomnar Malin och tar henne till startsidan (dashboard)
+
+**Sekundärt case** <br>
+2. b) Malin matar in inkorrekt användarnamn eller lösenord <br>
+3. Malin klickar på knappen för att logga in <br>
+4. Systemet meddelar Malin att lösenordet eller användarnamnet är felaktigt <br>
+
+**Tertiärt case**<br>
+2. c) Malin matar in korrekt användarnamn och lösenord och klickar i checkboxen "kom ihåg mig"
+
+###Use case 1.2: Malin loggar in via smartphone
+*Pre req. Use case 1.1 steg 1, 2 och 3* <br>
+4. Systemet välkomnar Malin och frågar henne vad hon vill göra
 
  
 ##**Case 2. Användaren loggar in med cookies**
