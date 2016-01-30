@@ -30,7 +30,6 @@
 *Pre req. Use case 1.1 steg 1, 2 och 3* <br>
 4. Systemet välkomnar Malin och frågar henne vad hon vill göra
 
- 
 ##Case 2 - Hantera användare
 ###Use case 2.1: Lägga till ny användare
 *Pre req. Inloggad som admin* <br>
@@ -68,10 +67,60 @@
 5. Hassan bekräftar att han vill ta bort användaren <br>
 6. Systemet bekräftar för Hassan att användaren är borttagen <br>
 
+##Case 3 - Nyheter
+###Use case 3.1: Lägga till nyhet
+*Pre req. Inloggad med rättighet att hantera nyheter* <br>
 
+1. Malin väljer nyhetshanteraren i menyn
+2. Systemet visar alla nyheter i en lista
+3. a) Malin väljer att lägga till en nyhet
+2. Systemet visar ett formulär för att skapa nyhet
+	- Titel på nyhet
+	- Brödtext
+	- Möjligheten att ladda upp en bild
+	- Möjligheten att bifoga dokument (från dokumentsamling)
+3. Malin klickar på knappen för att skapa nyhet
+4. Systemet bekräftar för Malin att nyheten har skapats
 
+###Use case 3.2: Visa och uppdatera nyhet
+*Pre req. Inloggad med rättighet att hantera nyheter* <br>
+*Pre req. Use case 3.1 steg 1 och 2* <br>
+3. b) Malin väljer att visa en nyhet från listan <br>
+4. Systemet visar nyheten för Malin <br>
+5. Malin väljer att uppdatera information i nyheten <br>
+6. Malin klickar på knappen för att spara uppdateringen <br>
+7. Systemet bekräftar för Malin att nyheten är uppdaterad <br>
 
-##**Case 5. Användaren vill se företagets nyheter**
+###Use case 3.3: Ta bort en befintlig nyhet
+*Pre req. Inloggad med rättighet att hantera nyheter* <br>
+*Pre req. Use case 3.1 steg 1 och 2* <br>
+3. c) Malin klickar på knappen för att ta bort en nyhet <br>
+4. Systemet vill att Malin bekräftar att hon verkligen vill ta bort nyheten <br>
+5. Malin bekräftar att hon vill ta bort nyheten <br>
+6. Systemet bekräftar för Malin att nyheten är borttagen <br>
+
+###Use case 3.4: Läsa senaste nyheten från stationär dator
+*Pre req. Inloggad från stationär dator* <br>
+
+1. Sven klickar på den första nyheten i listan på "Dashboarden"
+2. Gränssnittet expanderar nyheten så att hela nyheten visas (sidrullning vid behov)
+
+###Use case 3.5: Läsa senaste nyheten från smartphone
+*Pre req. Inloggad från smartphone* <br>
+
+1. Sven väljer att "gå till intranätet"
+2. Systemet tar Sven vidare till "Dashboarden"
+3. Sven klickar på den första nyheten i listan på "Dashboarden"
+4. Gränssnittet expanderar nyheten så att hela nyheten visas (sidrullning vid behov)
+
+###Use case 3.6: Läsa en gammal nyhet (den 26:e nyheten)
+*Pre req. Inloggad och har "Dashboarden" aktiv* <br>
+1. Sven väljer att läsa fler nyheter
+2. Systemet visar en sida med nyheterna 1-25 för Sven
+3. Sven väljer att bläddra till nästa sida med nyheter
+4. Systemet visar en ny sida med nyheterna 26-51 för Sven
+5. Sven klickar på den 26:e nyheten 
+6. Gränsnittet visar nyheten för Sven i en "popup"
 
 ##**Case 6. Användaren vill se statistiken för företaget**
 
