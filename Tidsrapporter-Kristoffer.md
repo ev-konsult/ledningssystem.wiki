@@ -14,6 +14,6 @@
 | 1.4 |Implementation|Administrationsgränssnitt| Klart |1 timme|1.5 timmar|
 | 1.4 |Testning|Administrationsgränssnitt| Klart |1.5 timmar| 2 timmar |
 |----|Teknik|Publicering av första iterationen (heroku)|Klart|4 timmar| 1 timme|
-|----|Teknik|Research om många-till-många relationer i rails|Ej påbörjat| 1.5 timmar | |
-|----|Teknik|Research om XSS i rails|Ej påbörjat| 1 timme | |
-|----|Sammanlagt|||20 timmar| timmar|
+|----|Teknik|Research om många-till-många relationer i rails|Klart| 1.5 timmar | 1.5 timmar |
+|----|Teknik|Research om XSS i rails| Klart | 1 timme | 1 timme |
+|----|Sammanlagt|||20 timmar| 20.5 timmar|
