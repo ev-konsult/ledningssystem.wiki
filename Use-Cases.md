@@ -124,7 +124,46 @@
 5. Sven klickar på den 26:e nyheten 
 6. Gränsnittet visar nyheten för Sven i en "popup"
 
-##**Case 6. Användaren vill se statistiken för företaget**
+
+##Case 4 - Verksamhetens mål (statistik)
+###Use case 4.1: Lägga till statistik
+*Pre req. Inloggad med rättigheter att hantera mål* <br>
+
+1. Malin väljer målhanteraren i menyn
+2. Systemet visar alla mål i en lista
+3. a) Malin väljer att lägga till ett mål
+4. Systemet visar ett formulär för att skapa ett mål
+	- Titel på mål
+	- Notering (valfri)
+	- Val av diagram
+		* Mata in statistisk data
+	- Möjligheten att bifoga dokument (från dokumentsamling)
+5. Malin fyller i formuläret korrekt
+6. Malin klickar på knappen för att skapa mål
+7. Systemet bekräftar för Malin att målet är skapat
+
+###Use case 4.2: Visa och uppdatera mål
+*Pre req. Inloggad med rättigheter att hantera mål* <br>
+***Samma förfarande som Use case 3.2***
+
+###Use case 4.3: Ta bort ett befintligt mål
+*Pre req. Inloggad med rättigheter att hantera mål* <br>
+***Samma förfarande som Use case 3.3***
+
+###Use case 4.4: Läsa senaste målet från stationär dator
+*Pre req. Inloggad från stationär dator* <br>
+<br>
+**Samma förfarande som Use case 3.4**
+
+###Use case 4.5: Läsa senaste målet från smartphone
+*Pre req. Inloggad från smartphone* <br>
+***Samma förfarande som Use case 3.5***
+
+###Use case 4.6: Läsa ett gammalt mål (det 26:e målet)
+*Pre req. Inloggad och har "Dashboarden" aktiv* <br>
+***Samma förfarande som Use case 3.6***
+
+
 
 ##**Case 7. Behöriga-användaren lägger till en uppgift till en annan användare**
 
