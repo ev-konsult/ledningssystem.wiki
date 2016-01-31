@@ -13,18 +13,19 @@ Min främsta uppgift i gruppen är att se till att all dokumentation utförs kor
 |Möte|Kundmöte|Klart|1 timme|2.5 timmar||
 |Dokumentation|Egen tidsrapport|Klart|0.5 timme|1.5 timme||
 |Dokumentation|Risklista|Klart|2 timmar|2 timmar||
-|Dokumentation|Vision|Klart|1 timme|1,5 timmar||
+|Dokumentation|Vision|Klart|1 timme|1.5 timmar||
 |Dokumentation|Projektplan|Klart|1 timme|2 timmar||
 |Dokumentation|Kravlista|Klar|1 timme|1.5 timmar||
 |Dokumentation|Domänmodell UML|Påbörjat|0.5 timme|1 timme||
-|Implementation|Inloggningssystem|Ej påbörjat|5 timmar| timmar|1|
+|Implementation|Inloggningssystem|Ej påbörjat|4 timmar| timmar|1|
 |Dokumentation|Tidsrapport nästa vecka|Ej påbörjat|1 timme|0.5 timme||
 |Dokumentation|Iterationsplan 1|Påbörjat|2 timmar|2.5 timme||
-|**Sammanlagt**|||**20 timmar**|**17 timmar**|
+|**Sammanlagt**|||**20 timmar**|**20 timmar**|
 |…|…|…|…|…|
 
+Denna veckan var det mycket arbete med dokumentationen och att komma igång med projektet med kundmöte osv, Därför blev de 5 planerade timmarna till implementation bort prioriterat. Istället fokuserade jag på att få dokumntationen så färdig som möjligt och ge mina arbetskamrater deras uppgifter.
 
-#Iteration 1 v. 4
+#Iteration 2 v. 5
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Ej påbörjat|0.5 timme| timme||
