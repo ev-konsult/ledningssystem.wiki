@@ -7,7 +7,7 @@ Något vi inte hann med förra veckan?
 | -------------:| ------------:|-------:|
 | Handledningsmöte | - |Ej påbörjat|
 | Milstolpe-presentation | - |Ej påbörjat|
-| Peer rewiew | - |Ej påbörjat|
+| Peer review | - |Ej påbörjat|
 | Visionen färdigställs| - |Påbörjat|
 | Kravspecifikation fylls på| - |Ej påbörjat|
 | Risklista fylls på| - |Ej påbörjat|
