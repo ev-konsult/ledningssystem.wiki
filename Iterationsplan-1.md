@@ -16,6 +16,7 @@ Något vi inte hann med förra veckan?
 ###Fokus
 Fokus denna veckan ligger på att få klart all dokumentation så att Inception-fasen är avslutad. En bra presentation skall vara färdig tills på fredag(5/2) och en peer rewiew för en annans grupps arbete skall vara skriven till Inception-fasen.
 Utifrån dessa uppgifter kan implementation utav systemet sedan fortsättas.
+Visionen skall godkännas och skrivas under utav kunden.
 
 ###Uppdragstagande uppgifter
 
