@@ -8,7 +8,7 @@
 |1.3|Kom-ihåg-funktion|Ej påbörjat|x-krav|Ej påbörjat|Hög|2.1|
 |1.4|Administrations verktyg|Klart|x-krav|Ej påbörjat|Hög|2.1|
 |1.6|Nyhets-cms|Påbörjat|Baskrav|Ej påbörjat|Hög|Inga beroenden|
-|1.7|Statistik|Ej påbörjat|Baskrav|Ej påbörjat|Låg|Inga beroenden|
+|1.7|Statistik-cms|Ej påbörjat|Baskrav|Ej påbörjat|Låg|Inga beroenden|
 |1.8|Dokument hantering|Ej påbörjat|x-krav|Ej påbörjat|Hög|Inga beroenden|
 |1.9|Uppgifts-cms|Ej påbörjat|Baskrav|Ej påbörjat|Hög|Inga beroenden|
 |1.10|Kalender|Ej påbörjat|x-krav|Ej påbörjat|Låg|Inga beroenden|
@@ -19,8 +19,8 @@
 ### 2. Användarvänlighet och designkrav
 |ID|Krav|Status|Referenser|Testbart|Prio.|Beroenden|
 |----|-------|---------|----------|----------|----|----------:|
-|2.1|Skapa formulär|Klart|Baskrav|Klart|Hög|Inga beroenden|
-|2.2||Klart|Baskrav|Klart|Hög|Inga beroenden|
+|2.1|Design för inloggningssida|Klart|Baskrav|Klart|Hög|Inga beroenden|
+|2.2|Design för administrationssida|Klart|Baskrav|Klart|Hög|Inga beroenden|
 |2.3|Bekräftelse|Ej påbörjat|x-krav|Ej påbörjat|Hög|1.5|
 
 ### 3. Säkerhets krav
