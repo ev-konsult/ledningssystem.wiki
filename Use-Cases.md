@@ -177,9 +177,10 @@
 5. Malin väljer att lägga till en ny uppgift till Sven
 6. Systemet visar ett formulär för att skapa en uppgift
 	- Titel på uppgift
-	- Notering
+	- Förklarande text
 	- Möjligheten att hänvisa till annan person (beställare)
 	- Möjlighet att bifoga ett dokument (från dokumentsamlingen)
+	- Möjlighet att skriva ett eget noteringsmeddelande till Sven
 7. Malin fyller i formuläret korrekt
 8. Malin klickar på knappen för att skapa uppgift
 9. Systemet vill att Malin bekräftar att uppgiften är korrekt
