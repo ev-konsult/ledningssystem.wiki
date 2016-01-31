@@ -187,6 +187,29 @@
 11. Systemet skickar en notis till Sven
 12. Systemet bekräftar för Malin att uppgiften är skapad och att Sven har blivit informerad
 
+###Use case 4.2: Visa och uppdatera uppgift
+*Pre req. Inloggad som överordnad till annan person*<br>
+*(Alt) Pre req. Inloggad med ärvda rättigheter från annan överordnad (sekreterare)*<br>
+<br>
+5. b) Malin väljer att visa redan befintlig uppgift <br>
+6. Systemet visar uppgiften för Malin <br>
+7. Malin väljer att uppdatera uppgiften <br>
+8. Systemet tillåter Malin att ändra i informationen <br>
+9. Malin ändrar och klickar på knappen för att uppdatera uppgiften <br>
+10. Use case 5.1, steg 9, 10, 11 <br>
+12. Systemet bekräftar för Malin att uppgiften är uppdaterad och att Sven har blivit informerad <br>
+
+###Use case 4.2: Ta bort en befintlig uppgift
+*Pre req. Inloggad som överordnad till annan person*<br>
+*(Alt) Pre req. Inloggad med ärvda rättigheter från annan överordnad (sekreterare)*<br>
+<br>
+5. c) Malin väljer att ta bort redan befintlig uppgift <br>
+6. Systemet ger Malin möjligheten att skriva ett eget noteringsmeddelande till Sven <br>
+7. Malin skriver ett noteringsmeddelande och bekräftar borttagningen <br>
+8. Systemet skickar en notis till Sven <br>
+9. Systemet bekräftar för Malin att uppgiften är borttagen och att Sven blivit informerad <br>
+
+
 
 ##**Case 8. Användare skriver ett dokument**
 
