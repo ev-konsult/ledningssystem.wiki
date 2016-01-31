@@ -21,9 +21,12 @@ Utifrån dessa uppgifter kan implementation utav systemet sedan fortsättas.
 
 ||Uppgift|Krav|
 | -------------| ------------|-------|
-|Rebecca| |-|
-|Kristoffer| ||
-|Alex| ||
+|Rebecca|Dokumentation|-|
+|Kristoffer|Kom-ihåg-funktion|1.3|
+||Statistik-cms|1.7|
+|Alex|Nyhets-cms|1.6|
 |Mattias| |-|
-|Joakim| |-|
-|Martin| |-|
+|Joakim|Design för inloggningssidan|2.2|
+||Design för administrationsverktyg|2.2|
+|Martin|Design för inloggningssidan|2.2|
+||Design för administrationsverktyg|2.2|
