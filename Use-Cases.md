@@ -68,7 +68,7 @@
 6. Systemet bekräftar för Hassan att användaren är borttagen <br>
 
 <br>
-##Case 3 - Nyheter
+##Case 3 - Hantera nyheter
 ###Use case 3.1: Lägga till nyhet
 *Pre req. Inloggad med rättighet att hantera nyheter* <br>
 
@@ -126,7 +126,7 @@
 6. Gränsnittet visar nyheten för Sven i en "popup"
 
 <br>
-##Case 4 - Verksamhetens mål (statistik)
+##Case 4 - Hantera verksamhetens mål (statistik)
 ###Use case 4.1: Lägga till statistik
 *Pre req. Inloggad med rättigheter att hantera mål* <br>
 
@@ -165,7 +165,7 @@
 ***Samma förfarande som Use case 3.6***
 
 <br>
-##Case 5 - Uppgifter
+##Case 5 - Hantera uppgifter (Överordnad)
 ###Use case 5.1: Skapa uppgift till person
 *Pre req. Inloggad som överordnad till annan person*<br>
 *(Alt) Pre req. Inloggad med ärvda rättigheter från annan överordnad (sekreterare)*<br>
