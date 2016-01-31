@@ -22,6 +22,7 @@ Utifrån dessa uppgifter kan implementation utav systemet sedan fortsättas.
 ||Uppgift|Krav|
 | -------------| ------------|-------|
 |Rebecca|Dokumentation|-|
+|||-|
 |Kristoffer|Kom-ihåg-funktion|1.3|
 ||Statistik-cms|1.7|
 |Alex|Nyhets-cms|1.6|
