@@ -199,7 +199,7 @@
 10. Use case 5.1, steg 9, 10, 11 <br>
 12. Systemet bekräftar för Malin att uppgiften är uppdaterad och att Sven har blivit informerad <br>
 
-###Use case 5.2: Ta bort en befintlig uppgift
+###Use case 5.3: Ta bort en befintlig uppgift
 *Pre req. Inloggad som överordnad till annan person*<br>
 *(Alt) Pre req. Inloggad med ärvda rättigheter från annan överordnad (sekreterare)*<br>
 <br>
