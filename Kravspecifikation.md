@@ -4,10 +4,10 @@
 |ID|Krav|Status|Ref.|Testbart|Prio.|Beroenden|
 |----|-------|---------|----------|----------|----|----------:|
 |1.1|Skapa inloggningssystem|Klart|Baskrav|Påbörjat|Hög|2.1|
-|1.2|Lösenordshantering|Ej påbörjat|x-krav|Ej påbörjat|Medel|2.1|
+|1.2|Lösenordshantering|Klart|x-krav|Ej påbörjat|Medel|2.1|
 |1.3|Kom-ihåg-funktion|Ej påbörjat|x-krav|Ej påbörjat|Hög|2.1|
-|1.4|Administrations verktyg|Ej påbörjat|x-krav|Ej påbörjat|Hög|2.1|
-|1.6|Nyhets-cms|Ej påbörjat|Baskrav|Ej påbörjat|Hög|Inga beroenden|
+|1.4|Administrations verktyg|Klart|x-krav|Ej påbörjat|Hög|2.1|
+|1.6|Nyhets-cms|Påbörjat|Baskrav|Ej påbörjat|Hög|Inga beroenden|
 |1.7|Statistik|Ej påbörjat|Baskrav|Ej påbörjat|Låg|Inga beroenden|
 |1.8|Dokument hantering|Ej påbörjat|x-krav|Ej påbörjat|Hög|Inga beroenden|
 |1.9|Uppgifts-cms|Ej påbörjat|Baskrav|Ej påbörjat|Hög|Inga beroenden|
