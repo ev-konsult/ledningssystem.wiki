@@ -2,7 +2,7 @@ Här samlas iterationsplaner för varje iteration.
 
 Tabellen och fokus ska fyllas i varje vecka.
 
-##Iteration 0
+##Iteration 1
 
 |Uppgift|Krav|Status|
 | -------------:| ------------:|-------:|
