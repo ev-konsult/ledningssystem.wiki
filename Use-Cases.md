@@ -209,7 +209,23 @@
 8. Systemet skickar en notis till Sven <br>
 9. Systemet bekräftar för Malin att uppgiften är borttagen och att Sven blivit informerad <br>
 
+<br>
+##Case 6 - Hantera uppgifter (Underordnad)
+###Use case 5.4: Påbörja uppgift från stationär dator
+*Pre req. Inloggad från stationär dator* <br>
 
+1. Sven klickar på den första uppgiften i listan på "Dashboarden"
+2. Gränssnittet expanderar uppgiften så att all information visas (sidrullning vid behov)
+3. Sven ändrar enkelt status på uppgiften för att påbörja den
+4. Systemet visar tydligt att statusen för uppgiften är "påbörjad"
+
+###Use case 5.5: Påbörja uppgift från smartphone
+*Pre req. Inloggad från smartphone* <br>
+
+1. Sven väljer "Mina uppgifter"
+2. Systemet tar Sven vidare till sina uppgifter
+3. Sven klickar på den första uppgiften i listan
+4. *Use case 5.4, steg 2, 3 och 4*
 
 ##**Case 8. Användare skriver ett dokument**
 
