@@ -180,11 +180,10 @@
 	- Förklarande text
 	- Möjligheten att hänvisa till annan person (beställare)
 	- Möjlighet att bifoga ett dokument (från dokumentsamlingen)
-	- Möjlighet att skriva ett eget noteringsmeddelande till Sven
 7. Malin fyller i formuläret korrekt
 8. Malin klickar på knappen för att skapa uppgift
-9. Systemet vill att Malin bekräftar att uppgiften är korrekt
-10. Malin bekräftar att uppgiften är korrekt
+9. Systemet ger Malin möjligheten att skriva ett eget noteringsmeddelande till Sven
+10. Malin skriver ett noteringsmeddelande och bekräftar att uppgiften är korrekt
 11. Systemet skickar en notis till Sven
 12. Systemet bekräftar för Malin att uppgiften är skapad och att Sven har blivit informerad
 
