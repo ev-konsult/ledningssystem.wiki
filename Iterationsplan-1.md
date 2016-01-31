@@ -1,8 +1,11 @@
 ##Testrapport (Här skrivs vad som ej fungerar korrekt i systemet)
-##Iteration 2
+##Iteration 1
 |Uppgift|Krav|Status|
 | -------------:| ------------:|-------:|
-| Handledningsmöte | - |Klart|
+| Handledningsmöte | - |Ej påbörjat|
+| Visionen färdigställs| - |Ej påbörjat|
+| Kravspecifikation fylls på| - |Ej påbörjat|
+| Risklista fylls på| - |Ej påbörjat|
 
 ###Fokus
 
