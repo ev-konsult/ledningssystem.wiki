@@ -168,7 +168,7 @@
 ##Case 5 - Uppgifter
 ###Use case 5.1: Skapa uppgift till person
 *Pre req. Inloggad som överordnad till annan person*<br>
-*Pre req. Inloggad med ärvda rättigheter från annan överordnad (sekreterare)*<br>
+*(Alt) Pre req. Inloggad med ärvda rättigheter från annan överordnad (sekreterare)*<br>
 
 1. Malin väljer att hantera uppgifter i menyn
 2. Systemet visar en lista med underordnade personer
