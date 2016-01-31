@@ -74,13 +74,14 @@
 1. Malin väljer nyhetshanteraren i menyn
 2. Systemet visar alla nyheter i en lista
 3. a) Malin väljer att lägga till en nyhet
-2. Systemet visar ett formulär för att skapa nyhet
+4. Systemet visar ett formulär för att skapa nyhet
 	- Titel på nyhet
 	- Brödtext
 	- Möjligheten att ladda upp en bild
 	- Möjligheten att bifoga dokument (från dokumentsamling)
-3. Malin klickar på knappen för att skapa nyhet
-4. Systemet bekräftar för Malin att nyheten har skapats
+5. Malin fyller i formuläret korrekt
+6. Malin klickar på knappen för att skapa nyhet
+7. Systemet bekräftar för Malin att nyheten har skapats
 
 ###Use case 3.2: Visa och uppdatera nyhet
 *Pre req. Inloggad med rättighet att hantera nyheter* <br>
