@@ -23,7 +23,7 @@ Min främsta uppgift i gruppen är att se till att all dokumentation utförs kor
 |**Sammanlagt**|||**20 timmar**|**20 timmar**|
 |…|…|…|…|…|
 
-Denna veckan var det mycket arbete med dokumentationen och att komma igång med projektet med kundmöte osv, Därför blev de 5 planerade timmarna till implementation bort prioriterat. Istället fokuserade jag på att få dokumntationen så färdig som möjligt och ge mina arbetskamrater deras uppgifter.
+Denna veckan var det mycket arbete med dokumentationen och att komma igång med projektet med kundmöte osv. Därför blev de 5 planerade timmarna till implementation bort prioriterat. Istället fokuserade jag på att få det mesta utav dokumentationen färdigställt och att tilldela veckans, och nästa veckas uppgifter till mina arbetskamrater.
 
 #Iteration 2 v. 5
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
