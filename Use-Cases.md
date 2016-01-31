@@ -1,5 +1,5 @@
 ***Skapad: 28 januari 2016*** <br>
-***Uppdaterad: 30 januari 2016***
+***Uppdaterad: 31 januari 2016***
 
 ###Personas
 
@@ -9,8 +9,7 @@
 |Sekundär|Hassan Kadrija|Admin|
 |Tertiär|Sven Stenberg|Svetsare|
 
-
-
+<br>
 ##Case 1 - Inloggning
 ###Use case 1.1: Malin loggar in via stationär dator
 1. Systemet visar ett inloggningsformulär
@@ -30,6 +29,7 @@
 *Pre req. Use case 1.1 steg 1, 2 och 3* <br>
 4. Systemet välkomnar Malin och frågar henne vad hon vill göra
 
+<br>
 ##Case 2 - Hantera användare
 ###Use case 2.1: Lägga till ny användare
 *Pre req. Inloggad som admin* <br>
@@ -67,6 +67,7 @@
 5. Hassan bekräftar att han vill ta bort användaren <br>
 6. Systemet bekräftar för Hassan att användaren är borttagen <br>
 
+<br>
 ##Case 3 - Nyheter
 ###Use case 3.1: Lägga till nyhet
 *Pre req. Inloggad med rättighet att hantera nyheter* <br>
@@ -124,7 +125,7 @@
 5. Sven klickar på den 26:e nyheten 
 6. Gränsnittet visar nyheten för Sven i en "popup"
 
-
+<br>
 ##Case 4 - Verksamhetens mål (statistik)
 ###Use case 4.1: Lägga till statistik
 *Pre req. Inloggad med rättigheter att hantera mål* <br>
@@ -163,9 +164,28 @@
 *Pre req. Inloggad och har "Dashboarden" aktiv* <br>
 ***Samma förfarande som Use case 3.6***
 
+<br>
+##Case 5 - Uppgifter
+###Use case 5.1: Skapa uppgift till person
+*Pre req. Inloggad som överordnat till annan person
 
+1. Malin väljer att hantera uppgifter i menyn
+2. Systemet visar en lista med underordnade personer
+3. a) Malin väljer att visa Sven från listan
+4. Systemet visar kort information om Sven och hans nuvarande uppgifter
+5. Malin väljer att lägga till en ny uppgift till Sven
+6. Systemet visar ett formulär för att skapa en uppgift
+	- Titel på uppgift
+	- Notering
+	- Möjligheten att hänvisa till annan person (beställare)
+	- Möjlighet att bifoga ett dokument (från dokumentsamlingen)
+7. Malin fyller i formuläret korrekt
+8. Malin klickar på knappen för att skapa uppgift
+9. Systemet vill att Malin bekräftar att uppgiften är korrekt
+10. Malin bekräftar att uppgiften är korrekt
+11. Systemet skickar en notis till Sven
+12. Systemet bekräftar för Malin att uppgiften är skapat och att Sven har blivit informerad
 
-##**Case 7. Behöriga-användaren lägger till en uppgift till en annan användare**
 
 ##**Case 8. Användare skriver ett dokument**
 
@@ -174,29 +194,3 @@
 ##**Case 10. Användaren vill tidsrapportera**
 
 ##**Case 11. Användaren lägger upp en profilbild**
-
-##**Case 1: Rapportera tid**
-
-* Bla bla
-* bla bla
-
-**Case 2: Lägga till en profilbild**
-
-* Bla bla
-
-**Case 3: Kolla vad som ska göras**
-
-* bla bla
-
-###Administratör
-
-**Case 1: Hantera användare**
-
-* Skapa
-* Visa
-* Editera
-* Ta bort
-
-**Case 2: Hantera tasks**
-
-* Skapa
