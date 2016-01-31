@@ -26,7 +26,7 @@ Utifrån dessa uppgifter kan implementation utav systemet sedan fortsättas.
 ||Statistik-cms|1.7|
 |Alex|Nyhets-cms|1.6|
 |Mattias| |-|
-|Joakim|Design för inloggningssidan|2.2|
+|Joakim|Design för inloggningssidan|2.1|
 ||Design för administrationsverktyg|2.2|
-|Martin|Design för inloggningssidan|2.2|
+|Martin|Design för inloggningssidan|2.1|
 ||Design för administrationsverktyg|2.2|
