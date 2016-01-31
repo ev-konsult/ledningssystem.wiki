@@ -211,7 +211,7 @@
 
 <br>
 ##Case 6 - Hantera uppgifter (Underordnad)
-###Use case 5.4: Påbörja uppgift från stationär dator
+###Use case 6.1: Påbörja uppgift från stationär dator
 *Pre req. Inloggad från stationär dator* <br>
 
 1. Sven klickar på den första uppgiften i listan på "Dashboarden"
@@ -219,7 +219,7 @@
 3. Sven ändrar enkelt status på uppgiften för att påbörja den
 4. Systemet visar tydligt att statusen för uppgiften är "påbörjad"
 
-###Use case 5.5: Påbörja uppgift från smartphone
+###Use case 6.2: Påbörja uppgift från smartphone
 *Pre req. Inloggad från smartphone* <br>
 
 1. Sven väljer "Mina uppgifter"
@@ -227,10 +227,23 @@
 3. Sven klickar på den första uppgiften i listan
 4. *Use case 5.4, steg 2, 3 och 4*
 
-##**Case 8. Användare skriver ett dokument**
 
-##**Case 9. Användare kollar sin kalender**
+###Use case 6.3: Avsluta uppgift
+*Pre req. Inloggad och visar en uppgift* <br>
 
-##**Case 10. Användaren vill tidsrapportera**
+1. Sven ändrar enkelt status på uppgiften för att avsluta den
+2. Systemet frågar Sven om några avvikelser eller förbättringar bör noteras
+3. Sven fyller i eventuella avvikelser och förbättringar och bekräftar att uppgiften är klar
+4. Systemet visar tydligt att uppgiften är klar och flyttar ner den från listan
 
-##**Case 11. Användaren lägger upp en profilbild**
+<br>
+##Case 7 - Hantera dokument
+
+<br>
+##Case 8 - Hantera kalender
+
+<br>
+##Case 9 - Hantera tidsrapport
+
+<br>
+##Case 11 - Hantera profilbild
