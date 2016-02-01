@@ -16,6 +16,9 @@
 |Dokumentation|Egen tidsrapport V.4|Klart|1 h| 1 h|
 |**Sammanlagt**|||**20 h**|**20,5 h**||
 |…|…|…|…|…|…|
+Första veckan var en aning rörig för min del då det blev förvirrat över rollfördelningen och vad som jag egentligen skulle göra i och med att jag ville arbeta med front-end. Dock blev det löst i slutet på veckan och jag och Joakim är överens om att vi delar på front-end ansvaret som blir min primära uppgift.
+För övrigt också kundansvarig och redovisningsansvarig "vid behov". 
+Har inte riktigt kunnat lägga tiden på det som var tänkt utan blir att lägga det på iteration 2 istället.
 
 ##_Iterationer 2_ _Vecka 5_
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
