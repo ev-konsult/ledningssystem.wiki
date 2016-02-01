@@ -23,8 +23,8 @@ Min främsta uppgift i gruppen är att se till att all dokumentation utförs kor
 |Dokumentation|Projektplan|Klart|1 timme|2 timmar||
 |Dokumentation|Kravlista|Klar|1 timme|1.5 timmar||
 |Dokumentation|Domänmodell UML|Påbörjat|0.5 timme|1 timme||
-|Implementation|Inloggningssystem|Ej påbörjat|4 timmar| timmar|1|
-|Dokumentation|Tidsrapport nästa vecka|Ej påbörjat|1 timme|0.5 timme||
+|Implementation|Inloggningssystem|Ej påbörjat|4 timmar|- timmar|1|
+|Dokumentation|Tidsrapport nästa vecka|Klar|1 timme|0.5 timme||
 |Dokumentation|Iterationsplan 1|Påbörjat|2 timmar|2.5 timme||
 |**Sammanlagt**|||**20 timmar**|**20 timmar**|
 |…|…|…|…|…|
