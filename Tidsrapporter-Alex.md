@@ -26,7 +26,7 @@ Den här veckan har jag jobbat mindre än planerat. Implementation av nyhets-CMS
 |Dokumentation|Risklista fylls på|Påbörjat|1 timme| timme||
 |Dokumentation|Domänmodell UML färdigställs|Påbörjat|1 timme| timme||
 |Dokumentation|Peer Review|Ej påbörjat|4 timmar| timme||
-|Implementation|Nyhets-CMS|Ej påbörjat|10 timmar| |[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Implementation|Nyhets-CMS|Ej påbörjat|10 timmar| 2h.....tbc |[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Tester        |Nyhets-CMS|Ej påbörjat|4 timmar |||
 |**Sammanlagt**|||**27.5 timmar**|**timmar**|
 |…|…|…|…|…|       
