@@ -36,5 +36,7 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Dokumentation|Risklista fylls på|Påbörjat|1 timme| timme||
 |Dokumentation|Domänmodell UML färdigställs|Påbörjat|1 timme| timme||
 |Dokumentation|Peer Review|Ej påbörjat|4 timmar| timme||
+|Presentation|Skapa en presenatation|Ej påbörjat|8 timmar| timme||
+|Presentation|Skapa en presenatation|Ej påbörjat|8 timmar| timme||
 |**Sammanlagt**|||**10.5 timmar**|**timmar**|
 |…|…|…|…|…|
