@@ -17,3 +17,18 @@
 |----|Teknik|Research om många-till-många relationer i rails|Klart| 1.5 timmar | 1.5 timmar |
 |----|Teknik|Research om XSS i rails| Klart | 1 timme | 1 timme |
 |----|Sammanlagt|||20 timmar| 20.5 timmar|
+
+
+## Vecka 5
+
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|------|----|-------|------|----------:|----------:|---:|
+|-|Möte|Handledning|Klart|0.5 timme| 0.5 timme|
+|1.3 - Kom ihåg mig-funktion | Implementation |Skapa kom ihåg mig funktionalitet|Ej påbörjat|5 timmar| timme|
+|1.3 - Kom ihåg mig-funktion | Testning |Enhetstester för kom ihåg mig |Ej påbörjat|2 timmar| timme|
+|1.6 - Nyhets CMS | Implementering | Skapa uppladdning av nyheter |Ej påbörjat|6.5 timmar| timme|
+|1.6 - Nyhets CMS | Testning | Testa uppladdning av nyheter |Ej påbörjat|3 timmar| timme|
+|-|Möte|Kundmöte|Ej påbörjat|2 timmar| |
+|-|Dokumentation|Skriva klart vision|Ej påbörjat|1 timme|
+|**Sammanlagt**|||**10.5 timmar**|**timmar**|
+|…|…|…|…|…|
