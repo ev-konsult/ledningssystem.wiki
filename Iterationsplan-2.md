@@ -24,11 +24,13 @@ Visionen skall godkännas och skrivas under utav kunden.
 | -------------| ------------|-------|
 |Rebecca|Dokumentation|-|
 ||Presentation|-|
-|Kristoffer|Kom-ihåg-funktion|1.3|
-||Statistik-cms|1.7|
-|Alex|Nyhets-cms|1.6|
+|Kristoffer|Kom-ihåg-funktion|[1.3](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Nyhets-cms|[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Dokument hantering|[1.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Alex|Nyhets-cms|[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Dokument hantering|[1.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Mattias|Presentation|-|
-|Joakim|Design för inloggningssidan|2.1|
-||Design för administrationsverktyg|2.2|
-|Martin|Design för inloggningssidan|2.1|
-||Design för administrationsverktyg|2.2|
+|Joakim|Design för inloggningssidan|[2.1](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Design för administrationsverktyg|[2.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Martin|Design för inloggningssidan|[2.1](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Design för administrationsverktyg|[2.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
