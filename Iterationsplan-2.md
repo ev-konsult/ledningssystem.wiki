@@ -23,11 +23,11 @@ Visionen skall godkännas och skrivas under utav kunden.
 ||Uppgift|Krav|
 | -------------| ------------|-------|
 |Rebecca|Dokumentation|-|
-|||-|
+||Presentation|-|
 |Kristoffer|Kom-ihåg-funktion|1.3|
 ||Statistik-cms|1.7|
 |Alex|Nyhets-cms|1.6|
-|Mattias| |-|
+|Mattias|Presentation|-|
 |Joakim|Design för inloggningssidan|2.1|
 ||Design för administrationsverktyg|2.2|
 |Martin|Design för inloggningssidan|2.1|
