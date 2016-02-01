@@ -18,13 +18,15 @@ Den här veckan har jag jobbat mindre än planerat. Implementation av nyhets-CMS
 #Iteration 2 v. 5
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
+|Möte|Kundmöte|Ej påbörjat|3 timme| timme||
 |Möte|Handledning|Ej påbörjat|0.5 timme| timme||
-|Dokumentation|Dela ut krav|Ej påbörjat|1 timme| timme||
 |Dokumentation|Färdigställa egen tidsrapport|Påbörjat|1 timme| timme||
 |Dokumentation|Färdigställa visionen|Påbörjat|1 timme| timme||
 |Dokumentation|Kravspecifikationen fylls på|Påbörjat|1 timme| timme||
 |Dokumentation|Risklista fylls på|Påbörjat|1 timme| timme||
 |Dokumentation|Domänmodell UML färdigställs|Påbörjat|1 timme| timme||
 |Dokumentation|Peer Review|Ej påbörjat|4 timmar| timme||
-|**Sammanlagt**|||**10.5 timmar**|**timmar**|
+|Implementation|Nyhets-CMS|Ej påbörjat|10 timmar| ||
+|Tester        |Nyhets-CMS|Ej påbörjat|4 timmar |||
+|**Sammanlagt**|||**27.5 timmar**|**timmar**|
 |…|…|…|…|…|       
