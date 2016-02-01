@@ -3,8 +3,8 @@
 * [Projektvision](https://github.com/ev-konsult/ledningssystem/wiki/Vision)
 * [Projektplan](https://github.com/ev-konsult/ledningssystem/wiki/Projektplan)
 * [Kravspecifikation](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)
-* [Användningsfall]()
-* [Risklista]()
+* [Användningsfall](https://github.com/ev-konsult/ledningssystem/wiki/Use-Cases)
+* [Risklista](https://github.com/ev-konsult/ledningssystem/wiki/Risklista)
 
 ##Iterationsplaner
 1. [Iterationsplan 1](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-1)
