@@ -26,7 +26,7 @@
 |-|Möte|Handledning|Klart|0.5 timme| 0.5 timme|
 |1.3 - Kom ihåg mig-funktion | Implementation |Skapa kom ihåg mig funktionalitet|Ej påbörjat|5 timmar| timme|
 |1.3 - Kom ihåg mig-funktion | Testning |Enhetstester för kom ihåg mig |Ej påbörjat|2 timmar| timme|
-|1.6 - Nyhets CMS | Implementering | Skapa uppladdning av nyheter |Ej påbörjat|6.5 timmar| timme|
+|1.6 - Nyhets CMS | Implementering | Skapa uppladdning + editering av nyheter | Påbörjat (delvis klart) |6.5 timmar| 2 timmar än så länge|
 |1.6 - Nyhets CMS | Testning | Testa uppladdning av nyheter |Ej påbörjat|3 timmar| timme|
 |-|Möte|Kundmöte|Ej påbörjat|2 timmar| |
 |-|Dokumentation|Skriva klart vision|Ej påbörjat|1 timme|
