@@ -25,7 +25,7 @@
 |Möte|Kundmöte|Ej klart|2 h|-|
 |Dokumentation|Baskrav|Klart|1 h|1 h|
 |Dokumentation|Kravspecifikation|Klart|1 h|1 h|
-|Studera|Ruby on Rail|Löpande|(16 h)| -|
+|Studera|Ruby on Rail|Löpande|(13 h)| -|
 |Studera|SASS|Löpande|(6 h)| -|
 |Studera|UXPin|Pågår|4 h| -|
 |Dokument|Domänmodellering|Pågår|2 h| -|
