@@ -6,3 +6,4 @@
 |Gems|Alla tredje-parts-krav, problem inom gruppen|5|3|Inte förlita oss på Gems|Tekniska ansvariga|Kontinuerlig|2016-01-28|
 |Publicering (Heroku)|Publiceringen|3|7|Ha andra alternativ|Tekniska ansvariga|Kontinuerlig|2016-01-28|
 |Versionshantering|Publicering av kod på github|6|10|Alla följer samma arbetsflöde|Alla|Kontinuerlig|2016-01-28|
+|Travis CI integration med repositoriet|Tester|5|2|Lösa integration av Travis CI för automatiska tester på pull request|Testansvarig|Eliminerad|2016-02-01|
