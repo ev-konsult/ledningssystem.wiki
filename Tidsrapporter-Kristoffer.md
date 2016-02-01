@@ -30,5 +30,5 @@
 |1.6 - Nyhets CMS | Testning | Testa uppladdning av nyheter |Ej påbörjat|3 timmar| timme|
 |-|Möte|Kundmöte|Ej påbörjat|2 timmar| |
 |-|Dokumentation|Skriva klart vision|Ej påbörjat|1 timme|
-|**Sammanlagt**|||**10.5 timmar**|**timmar**|
+|**Sammanlagt**|||**20 timmar**|**timmar**|
 |…|…|…|…|…|
