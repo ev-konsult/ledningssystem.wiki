@@ -14,7 +14,7 @@ Min främsta uppgift i gruppen är att se till att all dokumentation utförs kor
 |Möte|Handledning|Klart|0.5 timme|1 timme||
 |Studera|Ledningssystem|Klart|1 timme|1 timme||
 |Studera|Läsa projektrapport|Klart|0.5 timme|1 timme||
-|Dokumentation|Dela ut krav|Påbörjat|2 timmar|1 timme||
+|Dokumentation|Dela ut krav|Klart|2 timmar|1 timme||
 |Dokumentation|Skapa mallar för tidsrapporter|Klart|2 timmar|1 timme||
 |Möte|Kundmöte|Klart|1 timme|2.5 timmar||
 |Dokumentation|Egen tidsrapport|Klart|0.5 timme|1.5 timme||
@@ -24,8 +24,8 @@ Min främsta uppgift i gruppen är att se till att all dokumentation utförs kor
 |Dokumentation|Kravlista|Klar|1 timme|1.5 timmar||
 |Dokumentation|Domänmodell UML|Påbörjat|0.5 timme|1 timme||
 |Implementation|Inloggningssystem|Ej påbörjat|4 timmar|- timmar|1|
-|Dokumentation|Tidsrapport nästa vecka|Klar|1 timme|0.5 timme||
-|Dokumentation|Iterationsplan 1|Påbörjat|2 timmar|2.5 timme||
+|Dokumentation|Tidsrapport nästa vecka|Klart|1 timme|0.5 timme||
+|Dokumentation|Iterationsplan 1|Klart|2 timmar|2.5 timme||
 |**Sammanlagt**|||**20 timmar**|**20 timmar**|
 |…|…|…|…|…|
 
@@ -35,11 +35,11 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 timme| 0.75 timme||
-|Dokumentation|Dela ut krav|Påbörjat|1 timme|0.5 timme||
+|Dokumentation|Dela ut krav|Påbörjat|1 timme|1 timme||
 |Dokumentation|Färdigställa egen tidsrapport|Påbörjat|1 timme|0.5 timme||
-|Dokumentation|Färdigställa visionen|Påbörjat|1 timme| timme||
+|Dokumentation|Färdigställa visionen|Påbörjat|1 timme| 0.5 timme||
 |Dokumentation|Kravspecifikationen fylls på|Påbörjat|1 timme| timme||
-|Dokumentation|Risklista fylls på|Påbörjat|1 timme| timme||
+|Dokumentation|Risklista fylls på|Påbörjat|1 timme| 0.5 timme||
 |Dokumentation|Domänmodell UML färdigställs|Påbörjat|1 timme| timme||
 |Dokumentation|Peer Review|Ej påbörjat|6 timmar| timme||
 |Presentation|Skapa en presentation|Ej påbörjat|4 timmar| timme||
