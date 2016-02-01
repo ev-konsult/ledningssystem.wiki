@@ -28,15 +28,15 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 #Iteration 2 v. 5
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Möte|Handledning|Ej påbörjat|0.5 timme| timme||
-|Dokumentation|Dela ut krav|Ej påbörjat|1 timme| timme||
-|Dokumentation|Färdigställa egen tidsrapport|Påbörjat|1 timme| timme||
+|Möte|Handledning|Klart|1 timme| 0.75 timme||
+|Dokumentation|Dela ut krav|Påbörjat|1 timme|0.5 timme||
+|Dokumentation|Färdigställa egen tidsrapport|Påbörjat|1 timme|0.5 timme||
 |Dokumentation|Färdigställa visionen|Påbörjat|1 timme| timme||
 |Dokumentation|Kravspecifikationen fylls på|Påbörjat|1 timme| timme||
 |Dokumentation|Risklista fylls på|Påbörjat|1 timme| timme||
 |Dokumentation|Domänmodell UML färdigställs|Påbörjat|1 timme| timme||
 |Dokumentation|Peer Review|Ej påbörjat|4 timmar| timme||
-|Presentation|Skapa en presenatation|Ej påbörjat|8 timmar| timme||
-|Presentation|Skapa en presenatation|Ej påbörjat|8 timmar| timme||
-|**Sammanlagt**|||**10.5 timmar**|**timmar**|
+|Presentation|Skapa en presentation|Ej påbörjat|6 timmar| timme||
+|Möte|Kundmöte|Ej påbörjat|3 timmar| timme||
+|**Sammanlagt**|||**20 timmar**|**timmar**|
 |…|…|…|…|…|
