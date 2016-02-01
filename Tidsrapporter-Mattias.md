@@ -7,7 +7,7 @@
 ||Egen tid|Inläsning på ledningssystem|Klart|1 timme|1 timme|
 ||Egen tid|Inläsning på Iso-standarder|Klart|1 timme|1 timme|
 ||Dokumentation|Egen tidsrapport|Klart|0.5 timme|0.5 timme|
-||Dokumentation|Vision och risklista| Ej påbörjat|3 timmar|       |
-||Dokumentation|Kravlista| Ej påbörjat| 1 timme|    |
-||Implementation| något  | Ej påbörjat| timmar | timmar|
+||Dokumentation|Vision och risklista| Klart|3 timmar|   2.5 timmar    |
+||Dokumentation|Kravlista| Klart| 1 timme|    |
+||Implementation| Genomgång av kod| Klart| 1 timmar |45 minuter|
 ||         |       | **Totalt**  | timmar | timmar  |
