@@ -23,9 +23,9 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Implementation|Städning av inloggningskod och förbättringar| EJ påbörjat| 3 timmar ||
 ||Egen tid|Inläsning av peer-reviewn |Ej påbörjad|1 timme| 1.5 timmar|
 ||Egen tid|Vidarebefordra uppgifter till kund, och diskussion med kund|Påbörjat|1.5 timme||
-||Dokumentation|Tidsrapport|Påbörjad|0.5 timme|0.5 timme|
-||Dokumentation|Vision och risklista| Påbörjad|3 timmar||
-||Dokumentation|Kravlista(länk och förbättring)| Ej påbörjad| 1 timme||
+||Dokumentation|Tidsrapport|Påbörjad|0.5 timme|1 timme|
+||Dokumentation|Vision och risklista| Påbörjad|3 timmar|1.5 timmar|
+||Dokumentation|Kravlista(länk och förbättring)| Klar| 1 timme|1 timme|
 ||Presentation|Förberedelse för presentation|Ej påbörjad|4 timmar||
 ||Peer review|Jobba med peer reviewn|Ej påbörjad|6 timmar||
 
