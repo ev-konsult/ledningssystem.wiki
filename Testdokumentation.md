@@ -15,9 +15,34 @@
 | 3.1 - Hashade lösenord till användarna | ✓ | should hash password with bcrypt | Lösenord måste hashas med bcrypt |
 | 1.4 - Administrationsgränssnitt | ✓ | search should filter result | Admin kan söka på användares namn |
 
+## Artikelmodellen
+
+- Finns i filen test/models/article_test.rb
+- Körs med "rake test:models"
+
+| Krav | Resultat | Metodnamn | Testar |
+|----|-------|---------|-----|
+| 1.5 - Nyhets-CMS | ✓ | create article without title, should not be valid | Artiklar kan inte skapas utan titel |
+| 1.5 - Nyhets-CMS | ✓ | create article without body, should not be valid | Artiklar kan inte skapas utan innehåll |
+| 1.5 - Nyhets-CMS | ✓ | create a valid article | Artiklar kan skapas |
+| 1.5 - Nyhets-CMS | ✓ | create an article with to long title | Artiklar med 256 tecken långa titlar kan inte skapas |
+| 1.5 - Nyhets-CMS | ✓ | create an article with to short title | Artiklar med titlar under 10 tecken kan inte skapas |
+| 1.5 - Nyhets-CMS | ✓ | create an article with to short body | Artiklar med innehåll under 10 tecken kan inte skapas |
+
+## Artikelcontrollern
+
+- Finns i filen test/controllers/articles_controller_test.rb
+- Körs med "rake test:controllers"
+
+| Krav | Resultat | Metodnamn | Testar |
+|----|-------|---------|-----|
+| 1.5 - Nyhets-CMS | ✓ | make sure valid article is saved | Artiklar kan skapas och sparas |
+| 1.5 - Nyhets-CMS | ✓ | make sure invalid article is not saved | Felhantering vid "dålig" artikel |
+| 1.5 - Nyhets-CMS | ✓ | make sure article is destroyed | Artiklar kan tas bort |
+
 ## Användarcontrollern
 
-- Finns i filen test/controllers/users_controllers_test.rb  
+- Finns i filen test/controllers/users_controller_test.rb  
 - Körs med "rake test:controllers"  
 
 | Krav | Resultat | Metodnamn | Testar |
@@ -40,7 +65,15 @@
 
 # Integrationstester
 
-Bla bla bla
+## Hantering av artiklar
+
+- Finns i filen test/models/article_test.rb
+- Körs med "rake test:models"
+
+| Krav | Resultat | Metodnamn | Testar |
+|----|-------|---------|-----|
+| 1.5 - Nyhets-CMS | ✓ | successful edit | Integrationstest av scenario för framgångsrik ändring av artiklar |
+| 1.5 - Nyhets-CMS | ✓ | unsuccessful edit | Integrationstest av scenario för icke framgångsrik ändring av artiklar |
 
 # Användartester
 
