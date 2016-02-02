@@ -1,14 +1,15 @@
 #Vision
 
 ###Bakgrund
-Eva Vinrot har i många år sökt efter ett ledningssystem som möter hennes krav. Det fanns många liknande system hon kunde köpa online, dock blev kostnaderna för höga för de små företagen hon konsulterar för. Hon lade sedan ner jakten för detta system för cirka två år sedan. Eva jobbade förr på linneuniversitetet och på så sätt fick hon möjlighet att ta hjälp utav oss som studenter.
+Eva Vinrot har i många år sökt efter ett ledningssystem som möter hennes krav. Det fanns många liknande system hon kunde köpa online, dock blev kostnaderna för höga för de små företagen hon konsulterar för. Dessa system mötte heller inte hennes förväntningar då hennes kunder önskade ett system som är uppbyggt i moduler och på så sätt kan vara mer anpassat efter deras verksamhet. Hon lade sedan ner jakten för detta system för cirka två år sedan. 
+Evas kunder var inte nöjda med andra ledningssystem, då kostnaden blev för mycket och man kunde inte välja bort funktioner, och när Eva sedan fick veta att IT-studenter på Linneuniversitetet behövde ett projekt såg hon en möjlighet till en prototyp till sitt önskade system.
 
 ###Målgrupp
 Små till medelstora företag i Nybro och Kalmar, mindre än 200 personer räknas som ett medelstort företag.
 
 ###Intressenter
 Eva Vinrot kommer använda applikationen som en prototyp för att visa sina kunder ett webbaserat ledningsystem.
-Evas kunder då de kommer använda sig utav liknande system.
+Evas kunder, då de kommer använda sig utav liknande system.
 
 ###Konkurrerade system
 Det finns en del konkurrerande ledningssystem. Bland annat system gjorda utav AM system, Canea och ADD Systems. 
@@ -24,3 +25,4 @@ Systemet skall skrivas i Ruby med ramverket On Rails. Frontend..?
     - läsa sina att-göra-uppgifter
     - läsa statistik och nyheter om företaget
 4. Administrationsrättigheter
+5. Skräddarsytt-system
