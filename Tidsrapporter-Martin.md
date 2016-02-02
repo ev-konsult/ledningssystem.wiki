@@ -33,7 +33,6 @@ Har inte riktigt kunnat lägga tiden på det som var tänkt utan blir att lägga
 |Dokument|Domänmodellering|Pågår|1 h| -|
 |Dokumentation|Egen tidsrapport V.5|Påbörjad |1 h|-|
 |Implemenatation|Design för inloggningssidan|Ej påbörjad|6h|[2.1](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|(EXTRA) Implemenatation|Design för administrationsverktyg|Ej påbörjad|6h|[2.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |**Sammanlagt**|||**20 h**|**- h**||
 |…|…|…|…|…|…|
 
