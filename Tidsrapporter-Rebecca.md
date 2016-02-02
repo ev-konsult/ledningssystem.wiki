@@ -6,7 +6,9 @@ _Här skrivs alla uppgifter Rebecca varit med på under iterationerna._
 |2 (v.5)|20 timmar|timmar|
 |Sammanlagt||**20 timmar**|
 
-Min främsta uppgift i gruppen är att se till att all dokumentation utförs korrekt. Jag är ansvarig för att se till att alla mina gruppmedlemmar utför deras till delade uppgifter och att dem försöker få in deras 20 timmars arbete i veckan. Jag hoppar också in som extra hjälp om detta behövs vi någon specifik upppgift.
+Min främsta uppgift jag har är att planera veckans arbete utefter iterationerna, på så sätt kan jag fördela upp arbetetsuppgifter till mina arbetskamrater.
+Ännu en viktig uppgift jag har är att se till att all dokumentation utförs korrekt. Jag är ansvarig för att se till att alla mina gruppmedlemmar utför deras till delade uppgifter och att dem försöker få in deras 20 timmars arbete i veckan. 
+Jag hoppar också in som extra hjälp om detta behövs vi någon specifik uppgift.
 
 #Iteration 1 v. 4
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
