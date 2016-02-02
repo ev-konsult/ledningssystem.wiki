@@ -1,3 +1,11 @@
+#Sammanlagd tid
+|Iteration(vecka)|Skattad tid|Verklig tid|
+|----|-------|------|
+|1 (v.4)|20 timmar|22 timmar|
+|2 (v.5)|20 timmar|-|
+|Sammanlagt||**22 timmar**|
+
+
 #Iteration 1 v. 4
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
