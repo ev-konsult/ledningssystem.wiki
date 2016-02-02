@@ -1,10 +1,11 @@
 ###Välkommen till EV Konsults Ledningssystem 2000!
 
-* [Projektvision](https://github.com/ev-konsult/ledningssystem/wiki/Vision)
 * [Projektplan](https://github.com/ev-konsult/ledningssystem/wiki/Projektplan)
+* [Risklista](https://github.com/ev-konsult/ledningssystem/wiki/Risklista)
+* [Projektvision](https://github.com/ev-konsult/ledningssystem/wiki/Vision)
 * [Kravspecifikation](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)
 * [Användningsfall](https://github.com/ev-konsult/ledningssystem/wiki/Use-Cases)
-* [Risklista](https://github.com/ev-konsult/ledningssystem/wiki/Risklista)
+
 
 ##Iterationsplaner
 1. [Iterationsplan 1](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-1)
