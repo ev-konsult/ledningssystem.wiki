@@ -23,7 +23,7 @@ Ledningssystem ISO 9000 och ISO 14000
 ###Bakgrund, syfte, mål
 
 Ledningsystem har alltid skötts med papper i tjocka pärmar. I nutiden strävar man alltid efter ett så effektivt system som möjligt, därför har fler ledningsystem blivit webbaserade. Dock finns det ändå några små företag som fortfarande använder sig utav det traditionella sättet.
-Eva Vinrot har i många år sökt efter ett ledningssystem som möter hennes krav. Det fanns många liknande system hon kunde köpa online, dock blev kostnaderna för höga för de små företagen hon konsulterar för. Hon lade sedan ner jakten för detta system för cirka två år sedan. Eva jobbade förr på linneuniversitetet och på så sätt fick hon möjlighet att ta hjälp utav oss som studenter. 
+Eva Vinrot har i många år sökt efter ett ledningssystem som möter hennes krav. Det fanns många liknande system hon kunde köpa online, dock blev kostnaderna för höga för de små företagen hon konsulterar för. Dessa system mötte heller inte hennes förväntningar då hennes kunder önskade ett system som är uppbyggt i moduler och på så sätt kan vara mer anpassat efter deras verksamhet. Hon lade sedan ner jakten för detta system för cirka två år sedan. Evas kunder var inte nöjda med andra ledningssystem, då kostnaden blev för mycket och man kunde inte välja bort funktioner, och när Eva sedan fick veta att IT-studenter på Linneuniversitetet behövde ett projekt såg hon en möjlighet till en prototyp till sitt önskade system.
 
 Syftet med projektet är att Eva vill ha ett webbaserat ledningssystem som hon kan visa upp för sina kunder så att dem får en visuellt bild hur effektivt det är jämfört med ledningssystem i pärm-form.
 
