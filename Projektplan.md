@@ -29,7 +29,7 @@ Syftet med projektet är att Eva vill ha ett webbaserat ledningssystem som hon k
 
 Projektets mål är att skapa ett webbaserat ledningssystem där användaren skall få en inblick i verksamheten.
 
-![Domänmodell](https://drive.google.com/open?id=0B2OtudWg_NWrQjJadnB3UVM5cW8)
+![Domänmodell](https://drive.google.com/file/d/0B2OtudWg_NWrQjJadnB3UVM5cW8/view?usp=sharing)
 
 ###Resursplan, storleksuppfattning
 Vi har valt att använda oss utav programmeringsspråket Ruby och ramverket On Rails.
