@@ -5,6 +5,7 @@
 * [Projektvision](https://github.com/ev-konsult/ledningssystem/wiki/Vision)
 * [Kravspecifikation](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)
 * [Användningsfall](https://github.com/ev-konsult/ledningssystem/wiki/Use-Cases)
+* [Mjukvaruarkitektur ](https://github.com/ev-konsult/ledningssystem/wiki/Mjukvaruarkitektur)
 
 
 ##Iterationsplaner
