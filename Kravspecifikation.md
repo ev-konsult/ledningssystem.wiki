@@ -22,6 +22,10 @@
 |2.1|Design för inloggningssida|Klart|Baskrav|Klart|Hög|Inga beroenden|
 |2.2|Design för administrationssida|Klart|Baskrav|Klart|Hög|Inga beroenden|
 |2.3|Bekräftelse|Ej påbörjat|x-krav|Ej påbörjat|Hög|1.5|
+|2.4|Design för startsida|Klart|Baskrav|Klart|Hög|Inga beroenden|
+|2.5|Design för nyhetssida|Klart|Baskrav|Klart|Hög|Inga beroenden|
+|2.6|Design för arkivsida|Klart|Baskrav|Klart|Hög|Inga beroenden|
+|2.7|Design för lista med meddelanden|Klart|Baskrav|Klart|Hög|Inga beroenden|
 
 ### 3. Säkerhets krav
 |ID|Krav|Status|Referenser|Testbart|Prio.|Beroenden|
