@@ -24,15 +24,16 @@ Har inte riktigt kunnat lägga tiden på det som var tänkt utan blir att lägga
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |----|-------|------|----------:|----------:|
 |Möte|Handledning|Klart|1 h|1 h|
-|Möte|Gruppmöten|Ej klart|4 h|-|
 |Möte|Kundmöte|Ej klart|2 h|-|
 |Dokumentation|Baskrav|Klart|1 h|1 h|
 |Dokumentation|Kravspecifikation|Klart|1 h|1 h|
-|Studera|Ruby on Rail|Löpande|(13 h)| -|
-|Studera|SASS|Löpande|(6 h)| -|
-|Studera|UXPin|Pågår|4 h| -|
-|Dokument|Domänmodellering|Pågår|2 h| -|
+|Studera|[Ruby Tutorial](https://www.railstutorial.org/book)|Påbörjat|5h|-|
+|Studera|SASS|Löpande|1 h| -|
+|Studera|UXPin|Pågår|1 h| -|
+|Dokument|Domänmodellering|Pågår|1 h| -|
 |Dokumentation|Egen tidsrapport V.5|Påbörjad |1 h|-|
+|Implemenatation|Design för inloggningssidan|Ej påbörjad|6h|[2.1](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|(EXTRA) Implemenatation|Design för administrationsverktyg|Ej påbörjad|6h|[2.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |**Sammanlagt**|||**20 h**|**- h**||
 |…|…|…|…|…|…|
 
