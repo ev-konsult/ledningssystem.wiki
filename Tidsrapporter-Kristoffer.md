@@ -21,8 +21,8 @@
 
 ## Vecka 5
 
-|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
-|------|----|-------|------|----------:|----------:|---:|
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|------|----|-------|------|----------:|----------:|
 |-|Möte|Handledning|Klart|0.5 timme| 0.5 timme|
 |1.3 - Kom ihåg mig-funktion | Implementation |Skapa kom ihåg mig funktionalitet|Ej påbörjat|5 timmar| timme|
 |1.3 - Kom ihåg mig-funktion | Testning |Enhetstester för kom ihåg mig |Ej påbörjat|2 timmar| timme|
