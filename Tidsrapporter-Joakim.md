@@ -22,6 +22,22 @@
 |Design|Skissning interaktion|Pågående|2h|1,5 h||
 |Design|Wireframes prototyp|Pågående|4h|1 h||
 |Dokument|Use Cases|Pågående|2h|2.5 h||
-|Dokument|Domänmodellering|Pågående|1h|0.5h||
+|Dokument|Domänmodellering|Klart|1h|1h||
+|**Sammanlagt**|||**20 h**|**15 (22) h**||
+|…|…|…|…|…|…|
+
+
+#Iteration 2 v. 5
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Klart|1 h|1 h||
+|Research|Ledningssystem|Klart|1 h|1 h||
+|Studera|Ruby on Rails|Löpande|(16 h)|-||
+|Studera|SASS|Löpande|(6 h)|-||
+|Studera|Bootstrap|Löpande|(6 h)|-||
+|Möte|Kundmöte|Ej påbörjat|1 h|2.5 h||
+|Design|Brainstorm interaktion|Pågående|1h|1,5 h||
+|Design|Skissning interaktion|Pågående|2h|1,5 h||
+|Design|Wireframes prototyp|Pågående|4h|1 h||
 |**Sammanlagt**|||**20 h**|**15 (22) h**||
 |…|…|…|…|…|…|
