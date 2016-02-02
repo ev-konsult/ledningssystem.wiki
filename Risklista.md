@@ -1,9 +1,20 @@
+##Top 5
+|Risk|Krav|Riskfaktor|Påverkan|Åtgärd|Ansvarig|Status|Datum|
+|---|----|----|----|---|---|---|----|
+|Gems|Alla tredje-parts-krav, problem inom gruppen|5|3|Inte förlita oss på Gems|Tekniska ansvariga|Kontinuerlig|2016-02-02|
+|Komplexitet|Alla|6|8|En funktionalitet i taget|Scrum-master|Kontinuerlig|2016-02-02|
+|Kunden|Alla|6|10|Hålla kontakten|Kundansvariga|Kontinuerlig|2016-02-02|
+
+
+##Riskspecifikation
 |Risk|Krav|Riskfaktor|Påverkan|Åtgärd|Ansvarig|Status|Datum|
 |---|----|----|----|---|---|---|----|
 |Kunden|Alla|6|10|Hålla kontakten|Kundansvariga|Kontinuerlig|2016-01-28|
 |Grupp dynamiken|Alla|4|9|Gruppmöte -> handledare -> kursansvarig|Alla|Kontinuerlig|2016-01-28|
 |Komplexitet|Alla|6|8|En funktionalitet i taget|Scrum-master|Kontinuerlig|2016-01-28|
+|Tiden|Alla|6|8|En funktionalitet i taget|Scrum-master|Kontinuerlig|2016-01-28|
 |Gems|Alla tredje-parts-krav, problem inom gruppen|5|3|Inte förlita oss på Gems|Tekniska ansvariga|Kontinuerlig|2016-01-28|
 |Publicering (Heroku)|Publiceringen|3|7|Ha andra alternativ|Tekniska ansvariga|Kontinuerlig|2016-01-28|
 |Versionshantering|Publicering av kod på github|6|10|Alla följer samma arbetsflöde|Alla|Kontinuerlig|2016-01-28|
 |Travis CI integration med repositoriet|Tester|5|2|Lösa integration av Travis CI för automatiska tester på pull request|Testansvarig|Eliminerad|2016-02-01|
+|Kopplingen mellan font och back|Alla|6|8|Många små möten, Use casen|Scrum-master|Kontinuerlig|2016-01-28|
