@@ -10,7 +10,6 @@
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h|1 h||
-|Research|Ledningssystem|Klart|1 h|1 h||
 |Studera|Ruby on Rails|Löpande|(16 h)|(5 h)||
 |Studera|SASS|Löpande|(6 h)|(2 h)||
 |Möte|Kundmöte|Klart|1 h|2.5 h||
