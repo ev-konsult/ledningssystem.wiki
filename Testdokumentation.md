@@ -39,6 +39,8 @@
 | 1.5 - Nyhets-CMS | ✓ | make sure valid article is saved | Artiklar kan skapas och sparas |
 | 1.5 - Nyhets-CMS | ✓ | make sure invalid article is not saved | Felhantering vid "dålig" artikel |
 | 1.5 - Nyhets-CMS | ✓ | make sure article is destroyed | Artiklar kan tas bort |
+| 1.5 - Nyhets-CMS | ✓ | successful edit | Integrationstest av scenario för framgångsrik ändring av artiklar |
+| 1.5 - Nyhets-CMS | ✓ | unsuccessful edit | Integrationstest av scenario för icke framgångsrik ändring av artiklar |
 
 ## Användarcontrollern
 
@@ -67,15 +69,7 @@
 
 # Integrationstester
 
-## Hantering av artiklar
-
-- Finns i filen test/models/article_test.rb
-- Körs med "rake test:models"
-
-| Krav | Resultat | Metodnamn | Testar |
-|----|-------|---------|-----|
-| 1.5 - Nyhets-CMS | ✓ | successful edit | Integrationstest av scenario för framgångsrik ändring av artiklar |
-| 1.5 - Nyhets-CMS | ✓ | unsuccessful edit | Integrationstest av scenario för icke framgångsrik ändring av artiklar |
+Bla bla bla
 
 # Användartester
 
