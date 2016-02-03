@@ -1,5 +1,5 @@
 ***Skapad: 28 januari 2016*** <br>
-***Uppdaterad: 31 januari 2016***
+***Uppdaterad: 3 februari 2016***
 
 ###Personas
 
@@ -15,7 +15,7 @@
 1. Systemet visar ett inloggningsformulär
 2. a) Malin matar in korrekt användarnamn och lösenord
 3. Malin klickar på knappen för att logga in
-4. Systemet välkomnar Malin och tar henne till startsidan (dashboard)
+4. Systemet tar Malin till startsidan (dashboard)
 
 **Sekundärt use case: Felhantering** <br>
 2. b) Malin matar in inkorrekt användarnamn eller lösenord <br>
