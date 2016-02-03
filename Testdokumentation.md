@@ -62,6 +62,8 @@
 |----|-------|---------|-----|
 | 1.1 - Skapa inloggningssystem | ✓ | should successfully log in | Testar att användaren är inloggad efter inloggningsförsök med rätt uppgifter |
 | 1.1 - Skapa inloggningssystem | ✓ | non admins should not be able to create users | Testar att användare inte är inloggade efter inloggningsförsök med fel uppgifter |
+| 1.3 - Kom ihåg-funktion | ✓ | log in with remember me | Testar att inloggad användare sparas i en cookie om man klickar i "kom ihåg mig" |
+| 1.3 - Kom ihåg-funktion | ✓ | log in without remember me | Testar att inloggad användare inte sparas i en cookie om man inte klickar i "kom ihåg mig" |
 
 # Integrationstester
 
