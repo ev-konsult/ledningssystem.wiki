@@ -27,7 +27,7 @@
 
 ###Use case 1.2: Malin loggar in via smartphone
 *Pre req. Use case 1.1 steg 1, 2 och 3* <br>
-4. Systemet välkomnar Malin och frågar henne vad hon vill göra
+4. Systemet tar Malin till startsidan (dashboard)
 
 <br>
 ##Case 2 - Hantera användare
