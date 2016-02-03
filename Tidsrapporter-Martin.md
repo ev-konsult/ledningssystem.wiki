@@ -27,12 +27,11 @@ Har inte riktigt kunnat lägga tiden på det som var tänkt utan blir att lägga
 |Möte|Kundmöte|Ej klart|2 h|-||
 |Dokumentation|Baskrav|Klart|1 h|1 h||
 |Dokumentation|Kravspecifikation|Klart|1 h|1 h||
-|Studera|[Ruby Tutorial](https://www.railstutorial.org/book)|Påbörjat|5h|-||
-|Studera|SASS|Löpande|1 h| -||
-|Studera|UXPin|Pågår|1 h| -||
+|Studera|[Ruby Tutorial](https://www.railstutorial.org/book)|Påbörjat|3 h|-||
+|Studera|SASS|Löpande|3 h| -||
+|Design|UXPin|Pågår|7 h| -||
 |Dokument|Domänmodellering|Pågår|1 h| -||
 |Dokumentation|Egen tidsrapport V.5|Påbörjad |1 h|-||
-|Implemenatation|Design för inloggningssidan|Ej påbörjad|6 h|-|[2.1](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |**Sammanlagt**|||**20 h**|**- h**||
 |…|…|…|…|…|…|
 
