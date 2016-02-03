@@ -29,7 +29,7 @@ Har inte riktigt kunnat lägga tiden på det som var tänkt utan blir att lägga
 |Dokumentation|Kravspecifikation|Klart|1 h|1 h||
 |Studera|[Ruby Tutorial](https://www.railstutorial.org/book)|Påbörjat|3 h|-||
 |Studera|SASS|Löpande|3 h| -||
-|Design|UXPin|Pågår|7 h| -||
+|Design|Gör admingränssnitt i UXPin|Pågår|7 h| -||
 |Dokument|Domänmodellering|Pågår|1 h| -||
 |Dokumentation|Egen tidsrapport V.5|Påbörjad |1 h|-||
 |**Sammanlagt**|||**20 h**|**- h**||
