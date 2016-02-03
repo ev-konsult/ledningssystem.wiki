@@ -24,7 +24,7 @@
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
 |-|Möte|Handledning|Klart|0.5 timme| 0.5 timme|
-|1.3 - Kom ihåg mig-funktion | Implementation |Skapa kom ihåg mig funktionalitet|Ej påbörjat|5 timmar| timme|
+|1.3 - Kom ihåg mig-funktion | Implementation |Skapa kom ihåg mig funktionalitet|Klar|5 timmar| 6 timmar |
 |1.3 - Kom ihåg mig-funktion | Testning |Enhetstester för kom ihåg mig |Ej påbörjat|2 timmar| timme|
 |1.6 - Nyhets CMS | Implementering | Skapa uppladdning + editering av nyheter | Klart |6.5 timmar| 3 timmar |
 |1.6 - Nyhets CMS | Testning | Testa uppladdning av nyheter | Klart |3 timmar|1 timme|
