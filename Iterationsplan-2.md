@@ -31,6 +31,8 @@ Visionen skall godkännas och skrivas under utav kunden.
 ||Dokument hantering|[1.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Mattias|Presentation|-|
 |Joakim|Design för inloggningssidan|[2.1](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-||Design för administrationsverktyg|[2.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Design för layouten|[2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||(EXTRA) Design för administrationsverktyg|[2.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Martin|Design för inloggningssidan|[2.1](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-||Design för administrationsverktyg|[2.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Design för layouten|[2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||(EXTRA) Design för administrationsverktyg|[2.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
