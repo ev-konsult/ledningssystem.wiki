@@ -5,12 +5,12 @@ Något vi inte hann med förra veckan?
 ##Iteration 2
 |Uppgift|Krav|Status|
 | -------------:| ------------:|-------:|
-| Handledningsmöte | - |Ej påbörjat|
-| Milstolpe-presentation | - |Ej påbörjat|
+| Handledningsmöte | - |Klart|
+| Milstolpe-presentation | - |Påbörjat|
 | Peer review | - |Ej påbörjat|
-| Visionen färdigställs| - |Påbörjat|
-| Kravspecifikation fylls på| - |Ej påbörjat|
-| Risklista fylls på| - |Ej påbörjat|
+| Visionen fylls på| - |Klart|
+| Kravspecifikation fylls på| - |Klart|
+| Risklista fylls på| - |Klart|
 | Domänmodell UML färdigställs | - |Påbörjat|
 
 ###Fokus
