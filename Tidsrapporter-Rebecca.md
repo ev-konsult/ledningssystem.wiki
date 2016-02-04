@@ -47,5 +47,5 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Dokumentation|Peer Review|Ej påbörjat|6 timmar| timme||
 |Presentation|Skapa en presentation|Påbörjat|4 timmar|1 timme||
 |Möte|Kundmöte|Ej påbörjat|3 timmar| timme||
-|**Sammanlagt**|||**20 timmar**|**timmar**|
+|**Sammanlagt**|||**20 timmar**|**7.5 timmar**|
 |…|…|…|…|…|
