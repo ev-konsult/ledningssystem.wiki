@@ -19,14 +19,14 @@ Den här veckan har jag jobbat mindre än planerat. Implementation av nyhets-CMS
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Kundmöte|Ej påbörjat|3 timme| timme||
-|Möte|Handledning|Ej påbörjat|0.5 timme| timme||
-|Dokumentation|Färdigställa egen tidsrapport|Påbörjat|1 timme| timme||
-|Dokumentation|Färdigställa visionen|Påbörjat|1 timme| timme||
+|Möte|Handledning|Ej påbörjat|0.5 timme| 0,75 timme||
+|Dokumentation|Färdigställa egen tidsrapport|Påbörjat|1 timme| 0.5 timme||
+|Dokumentation|Färdigställa visionen|Påbörjat|1 timme| 1 timme||
 |Dokumentation|Kravspecifikationen fylls på|Påbörjat|1 timme| timme||
 |Dokumentation|Risklista fylls på|Påbörjat|1 timme| timme||
 |Dokumentation|Domänmodell UML färdigställs|Påbörjat|1 timme| timme||
 |Dokumentation|Peer Review|Ej påbörjat|4 timmar| timme||
-|Implementation|Nyhets-CMS|Ej påbörjat|10 timmar| 3h.....tbc |[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Tester        |Nyhets-CMS|Ej påbörjat|4 timmar |1h ||
+|Implementation|Nyhets-CMS|Ej påbörjat|10 timmar| 6,5 timmar |[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Tester        |Nyhets-CMS|Ej påbörjat|4 timmar |3 timmar ||
 |**Sammanlagt**|||**27.5 timmar**|**timmar**|
 |…|…|…|…|…|       
