@@ -39,7 +39,7 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Möte|Handledning|Klart|1 timme| 0.75 timme||
 |Dokumentation|Dela ut krav|Påbörjat|1 timme|1 timme||
 |Dokumentation|Färdigställa egen tidsrapport|Påbörjat|1 timme|1 timme||
-|Dokumentation|Färdigställa visionen|Klar|1 timme| 1 timme||
+|Dokumentation|Färdigställa visionen|Klar|1 timme| 1.25 timme||
 |Dokumentation|Projektplanen fylls på|Klart|0.5 timme|1 timme||
 |Dokumentation|Kravspecifikationen fylls på|Klart|1 timme|0.5 timme||
 |Dokumentation|Risklista fylls på|Klart|0.5 timme| 1 timme||
