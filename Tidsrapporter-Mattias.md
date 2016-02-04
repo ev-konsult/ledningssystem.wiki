@@ -28,6 +28,6 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Dokumentation|Kravlista(länk och förbättring)| Klar| 1 timme|1 timme|
 ||Dokumentation|Projektplan| Klar| 1 timme|1 timme|
 ||Presentation|Förberedelse för presentation|Påbörjad|4 timmar|2..?|
-||Peer review|Jobba med peer reviewn|Påbörjad|2 timmar?||
+||Peer review|Jobba med peer reviewn|Påbörjad|2 timmar|2 tim?|
 
 ||         |       | **Totalt**  | timmar | timmar  |
