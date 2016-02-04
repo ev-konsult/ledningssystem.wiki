@@ -17,10 +17,10 @@
 |Dokument|Kravspecifikation|Klart|2h|1 h||
 |Dokument|Risklista|Klart|2h|1 h||
 |Research|Inläsning av behovsanalys|Klart|2h|1 h||
-|Design|Brainstorm interaktion|Pågående|1h|1,5 h||
+|Design|Brainstorm interaktion|Pågående|1h|1 h||
 |Design|Skissning interaktion|Pågående|2h|1,5 h||
 |Design|Wireframes prototyp|Pågående|4h|1 h||
-|Dokument|Use Cases|Pågående|2h|2.5 h||
+|Dokument|Use Cases|Klart|2h|2.5 h||
 |Dokument|Domänmodellering|Klart|1h|1h||
 |**Sammanlagt**|||**20 h**|**15 (22) h**||
 |…|…|…|…|…|…|
@@ -33,12 +33,11 @@
 |Research|Ledningssystem|Klart|1 h|1 h||
 |Studera|Ruby on Rails|Löpande|(16 h)|-||
 |Studera|SASS|Löpande|(6 h)|-||
-|Studera|Bootstrap|Löpande|(6 h)|-||
-|Möte|Kundmöte|Ej påbörjat|1 h|2.5 h||
-|Design|Brainstorm interaktion|Pågående|1h|1,5 h||
-|Design|Skissning interaktion|Pågående|2h|1,5 h||
-|Design|High-fidelity prototyp|Pågående|14h|1 h||
-|Möte|Grupp|Klart|3 h|2,5 h||
+|Studera|Materialized CSS|Löpande|(6 h)|-||
+|Design|Brainstorm interaktion|Klart|1 h|1 h||
+|Design|High-fidelity prototype|Pågående|12 h|10 h||
+|Möte|Grupp|Klart|3 h|2 h||
 |Möte|Front-end|Klart|-|1 h||
+|Möte|Kundmöte|Ej påbörjat|2 h|-||
 |**Sammanlagt**|||**20 h**|**15 (22) h**||
 |…|…|…|…|…|…|
