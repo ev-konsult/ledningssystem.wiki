@@ -20,13 +20,14 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 |----|-------|--------|------|----------:|----------:|
 ||Möte   |Handledning|Klart|1 timme|1 timme|
 ||Möte|Kundmöte|Ej påbörjat|2 timmar|      |
-||Implementation|Städning av inloggningskod och förbättringar| EJ påbörjat| 3 timmar ||
-||Egen tid|Inläsning av peer-reviewn |Ej påbörjad|1 timme| 1.5 timmar|
-||Egen tid|Vidarebefordra uppgifter till kund, och diskussion med kund|Påbörjat|1.5 timme||
-||Dokumentation|Tidsrapport|Påbörjad|0.5 timme|1 timme|
-||Dokumentation|Vision och risklista| Påbörjad|3 timmar|1.5 timmar|
+||Implementation|Städning av inloggningskod och förbättringar|Påbörjat| 3 timmar ||
+||Egen tid|Inläsning av peer-reviewn |klar|1 timme| 1.5 timmar|
+||Egen tid|Vidarebefordra uppgifter till kund, och diskussion med kund|Klar|1.5 timme|1.5|
+||Dokumentation|Tidsrapport|Klar|0.5 timme|1 timme|
+||Dokumentation|Vision och risklista| Klar|3 timmar|2 timmar|
 ||Dokumentation|Kravlista(länk och förbättring)| Klar| 1 timme|1 timme|
-||Presentation|Förberedelse för presentation|Ej påbörjad|4 timmar||
+||Dokumentation|Projektplan| Klar| 1 timme|1 timme|
+||Presentation|Förberedelse för presentation|Påbörjad|4 timmar|2..?|
 ||Peer review|Jobba med peer reviewn|Ej påbörjad|6 timmar||
 
 ||         |       | **Totalt**  | timmar | timmar  |
