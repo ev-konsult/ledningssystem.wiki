@@ -18,7 +18,7 @@ Evas kunder, då de kommer använda sig utav liknande system.
 Det finns en del konkurrerande ledningssystem. Bland annat system gjorda utav AM system, Canea och ADD Systems. 
 
 ###Tekniker
-Systemet skall skrivas i Ruby med ramverket On Rails. Frontend..?
+Systemet skall skrivas i Ruby med ramverket On Rails. Materialize?
 
 ###Baskrav
 1. Hålla ner konstanden m.h.a att dela upp systemet.
