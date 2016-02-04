@@ -27,4 +27,4 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 |Dokumentation|Kravspecifikation fylls på|Klart|1 timme|0.5 timmar|
 |Dokumentation|Risklista fylls på|Klart|0.5 timmar|1 timmar|
 |Dokumentation|Domänmodell UML färdigställs|Ej påbörjat|1 timme| timmar|
-|Sammanlagt|||4.5 timmar|8 timmar|
+|Sammanlagt|||4.5 timmar|2.25 timmar|
