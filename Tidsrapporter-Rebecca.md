@@ -37,15 +37,15 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 timme| 0.75 timme||
-|Dokumentation|Dela ut krav|Påbörjat|2 timme|1.5 timme||
-|Dokumentation|Färdigställa egen tidsrapport|Påbörjat|1 timme|1 timme||
+|Dokumentation|Dela ut krav|Klar|2 timme|2 timmar||
+|Dokumentation|Färdigställa egen tidsrapport|Påbörjat|1 timme|1.25 timme||
 |Dokumentation|Färdigställa visionen|Klar|1 timme| 1.25 timme||
 |Dokumentation|Projektplanen fylls på|Klart|0.5 timme|1 timme||
 |Dokumentation|Kravspecifikationen fylls på|Klart|1 timme|0.5 timme||
 |Dokumentation|Risklista fylls på|Klart|0.5 timme| 1 timme||
-|Dokumentation|Domänmodell UML färdigställs|Påbörjat|1 timme| timme||
-|Dokumentation|Peer Review|Ej påbörjat|4 timmar| timme||
-|Presentation|Skapa en presentation|Påbörjat|5 timmar|1 timme||
+|Dokumentation|Domänmodell UML färdigställs|Klar|1 timme|0.5 timme||
+|Dokumentation|Peer Review|Ej påbörjat|4 timmar|2 timmar||
+|Presentation|Skapa en presentation|Påbörjat|5 timmar|2 timmar||
 |Möte|Kundmöte|Ej påbörjat|3 timmar| timme||
 |**Sammanlagt**|||**20 timmar**|**7.5 timmar**|
 |…|…|…|…|…|
