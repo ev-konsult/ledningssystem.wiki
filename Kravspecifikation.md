@@ -27,6 +27,7 @@
 |2.5|Design för nyhetssida|Klart|Baskrav|Klart|Hög|Inga beroenden|
 |2.6|Design för arkivsida|Klart|Baskrav|Klart|Hög|Inga beroenden|
 |2.7|Design för lista med meddelanden|Klart|Baskrav|Klart|Hög|Inga beroenden|
+|2.8|Navigering|Ej påbörjat|Baskrav|Ej påbörjat|Hög|1.1, 1.3, 1.5, osv|
 
 ### 3. Säkerhets krav
 |ID|Krav|Status|Referenser|Testbart|Prio.|Beroenden|
