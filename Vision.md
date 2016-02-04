@@ -5,7 +5,7 @@ Eva Vinrot har i många år sökt efter ett ledningssystem som möter hennes kra
 Evas kunder var inte nöjda med andra ledningssystem, då kostnaden blev för mycket och man kunde inte välja bort funktioner, och när Eva sedan fick veta att IT-studenter på Linneuniversitetet behövde ett projekt såg hon en möjlighet till en prototyp till sitt önskade system.
 
 ###Ledningssystem
-Ett ledningssystem är ett intranät där företags anställda kan logga in och få upp information om företaget. Användaren skall kunna läsa nyheter och se statistik om företaget. Den skall också kunna få en att-göra lista. Är det en användare som är högre upp kan denna ge uppgifter till personal som är underordnad. Systemet skall arbeta med roller så att olika användare kan få olika behörigheter beroende på vilken roll den har.
+Ett ledningssystem är ett intranät där företags anställda kan logga in och få upp information om företaget. Användaren skall kunna läsa nyheter och se statistik om företaget. Den skall också kunna få en att-göra lista. Är det en användare som är högre upp kan denna ge uppgifter till personal som är underordnad. Systemet skall arbeta med beffattningar så att olika användare kan få olika behörigheter beroende på vilken befattning den har.
 
 ###Målgrupp
 Små till medelstora företag i Nybro och Kalmar, mindre än 200 personer räknas som ett medelstort företag.
