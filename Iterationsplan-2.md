@@ -8,7 +8,7 @@ Något vi inte hann med förra veckan?
 | Handledningsmöte | - |Klart|
 | Milstolpe-presentation | - |Påbörjat|
 | Peer review | - |Ej påbörjat|
-| Visionen fylls på| - |Klart|
+| Visionen färdigställs| - |Klart|
 | Kravspecifikation fylls på| - |Klart|
 | Risklista fylls på| - |Klart|
 | Domänmodell UML färdigställs | - |Påbörjat|
