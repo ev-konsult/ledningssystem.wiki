@@ -1,7 +1,7 @@
 #### Programmeringsspråk
 
-Ruby 2.1.5
-SASS
+Ruby 2.1.5  
+SASS  
 JavaScript
 
 #### Ramverk
