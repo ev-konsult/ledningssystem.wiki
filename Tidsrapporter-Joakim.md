@@ -37,6 +37,8 @@
 |Möte|Kundmöte|Ej påbörjat|1 h|2.5 h||
 |Design|Brainstorm interaktion|Pågående|1h|1,5 h||
 |Design|Skissning interaktion|Pågående|2h|1,5 h||
-|Design|Wireframes prototyp|Pågående|4h|1 h||
+|Design|High-fidelity prototyp|Pågående|14h|1 h||
+|Möte|Grupp|Klart|3 h|2,5 h||
+|Möte|Front-end|Klart|-|1 h||
 |**Sammanlagt**|||**20 h**|**15 (22) h**||
 |…|…|…|…|…|…|
