@@ -29,6 +29,8 @@
 |1.6 - Nyhets CMS | Implementering | Skapa uppladdning + editering av nyheter | Klart |6.5 timmar| 3 timmar |
 |1.6 - Nyhets CMS | Testning | Testa uppladdning av nyheter | Klart |3 timmar|1 timme|
 |-|Möte|Kundmöte|Ej påbörjat|2 timmar| |
+|-|Presentation|Inception milstolpspresentation|Ej påbörjat|2 timmar| |
 |-|Dokumentation|Skriva klart vision + annan dokumentation|Klart|1 timme|1 timme |
+|-|Dokumentation|Peer review|Nästan klart|1 timme|1 timme so far|
 |**Sammanlagt**|||**20 timmar**|**timmar**|
 |…|…|…|…|…|
