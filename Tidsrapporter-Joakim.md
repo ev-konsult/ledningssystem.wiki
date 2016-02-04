@@ -35,9 +35,10 @@
 |Studera|SASS|Löpande|(6 h)|-||
 |Studera|Materialized CSS|Löpande|(6 h)|-||
 |Design|Brainstorm interaktion|Klart|1 h|1 h||
-|Design|High-fidelity prototype|Pågående|12 h|10 h||
+|Design|High-fidelity prototype|Pågående|8 h|10 h||
 |Möte|Grupp|Klart|3 h|2 h||
 |Möte|Front-end|Klart|-|1 h||
+|Möte|Peer-review|Ej påbörjat|4 h|-||
 |Möte|Kundmöte|Ej påbörjat|2 h|-||
 |**Sammanlagt**|||**20 h**|**15 (22) h**||
 |…|…|…|…|…|…|
