@@ -22,7 +22,7 @@ Ledningssystem ISO 9000 och ISO 14000
 
 ###Bakgrund, syfte, mål
 
-Ledningsystem har alltid skötts med papper i tjocka pärmar. I nutiden strävar man alltid efter ett så effektivt system som möjligt, därför har fler ledningsystem blivit webbaserade. Dock finns det ändå några små företag som fortfarande använder sig utav det traditionella sättet.
+Ledningssystem har alltid skötts med papper i tjocka pärmar. I nutiden strävar man alltid efter ett så effektivt system som möjligt, därför har fler ledningssystem blivit webbaserade. Dock finns det ändå några små företag som fortfarande använder sig utav det traditionella sättet.
 Eva Vinrot har i många år sökt efter ett ledningssystem som möter hennes krav. Det fanns många liknande system hon kunde köpa online, dock blev kostnaderna för höga för de små företagen hon konsulterar för. Dessa system mötte heller inte hennes förväntningar då hennes kunder önskade ett system som är uppbyggt i moduler och på så sätt kan vara mer anpassat efter deras verksamhet. Hon lade sedan ner jakten för detta system för cirka två år sedan. Evas kunder var inte nöjda med andra ledningssystem, då kostnaden blev för mycket och man kunde inte välja bort funktioner, och när Eva sedan fick veta att IT-studenter på Linneuniversitetet behövde ett projekt såg hon en möjlighet till en prototyp till sitt önskade system.
 
 Syftet med projektet är att Eva vill ha ett webbaserat ledningssystem som hon kan visa upp för sina kunder så att dem får en visuellt bild hur effektivt det är jämfört med ledningssystem i pärm-form.
@@ -50,7 +50,7 @@ Gruppen kommunicerar med varandra med hjälp utav en slack-grupp. För att best�
 Gruppen träffas också på campus minst fyra dagar i veckan för att hålla alla uppdaterade och diskutera svårigheter.
 Ett handledarmöte sker varje måndag för att guida oss och se till att projektet går i rätt riktning.
 
-###Projektorganisation, ransvarsfördelning
+###Projektorganisation, ansvarsfördelning
 Istället för att ha en projektledare i gruppen valde vi att använda oss utav rollen Scrum-master. Denna roll gavs till Rebecca. Hennes uppgift är att se till att alla i gruppen får uppgifter att göra under veckans gång, och att dessa uppgifter blir utförda. Hon skall också se till att dokumentationen i gruppen inte försummas och arbetstimmarna fördelas lika. På måndagar ser hon till att alla grupp-möten under veckans gång blir fastställda. Hon planerar också sedan resten utav veckan och får med allt som skall göras under de olika iterationerna.
 Scrum-master har mycket arbete i början utav projektet. När Rebecca sedan får mindre att göra med dokumentationen och de andra i gruppen kommer in i sina arbeten, skall Rebeccas resterande timmar spenderas som extra hjälp vid implementation vid både back- och frontend.
 
