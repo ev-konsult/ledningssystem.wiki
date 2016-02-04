@@ -1,7 +1,6 @@
 Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 
 # Iteration 0 (uppstart) v. 3
-
 | Task           | Spenderad tid i timmar | Datum |
 | -------------:| ------------:|-------:|
 | Kick off-möte  | 1.5 |  20/1 2015 |
@@ -15,7 +14,17 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 |Möte|Handledning|Klart|0.5 timme|1 timme|
 |Studera|Ledningssystem|Klart|1 timme|1 timme|
 |Möte|Kundmöte|Klart|1 timme|2.5 timmar|
-|Skriva|Risklista|Klart|2 timmar|2 timmar|
-|Skriva|Kravlista|Klart|1 timme|1.5 timmar|
+|Dokumentation|Risklista|Klart|2 timmar|2 timmar|
+|Dokumentation|Kravlista|Klart|1 timme|1.5 timmar|
 |Sammanlagt|||5.5 timmar|8 timmar|
-|…|…|…|…|…|
+
+
+# Iteration 2 v. 5
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|----|-------|------|----------:|----------:|
+|Möte|Handledning|Klart|1 timme|0.75 timme|
+|Dokumentation|Visionen färdigställs|Klart|1 timme|1 timme|
+|Dokumentation|Kravspecifikation fylls på|Klart|1 timme|0.5 timmar|
+|Dokumentation|Risklista fylls på|Klart|0.5 timmar|1 timmar|
+|Dokumentation|Domänmodell UML färdigställs|Ej påbörjat|1 timme| timmar|
+|Sammanlagt|||4.5 timmar|8 timmar|
