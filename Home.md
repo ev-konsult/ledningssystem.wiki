@@ -12,6 +12,9 @@
 1. [Iterationsplan 1](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-1)
 2. [Iterationsplan 2](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-2)
 
+##Domänmodell
+[Länk till domänmodell](https://drive.google.com/file/d/0B2OtudWg_NWrQjJadnB3UVM5cW8/view?usp=sharing)
+
 ##Länk till prototyo
 [IntraEV Systems](https://live.uxpin.com/f9ddb2630d13cfb53e586d60c60adbb83753f30b#/pages/34821485)
 
