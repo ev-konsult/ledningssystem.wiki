@@ -17,6 +17,7 @@ Kristoffer och Alex skall fortsätta på implementationen och göra Statistik-cm
 
 Joakim och Martin skall komma ikapp med implementationen utav designen. Designen utav inloggningssidan, layouten och hellst administratör-gränsittet skall vara klart!
 
+En "issue" har också lämnats in på att "fokusera på inloggningsformuläret", detta blir våra front-end ansvarigas extra arbete.
 ###Uppdragstagande uppgifter
 
 ||Uppgift|Krav|
@@ -33,6 +34,8 @@ Joakim och Martin skall komma ikapp med implementationen utav designen. Designen
 |Joakim|Design för inloggningssidan|[2.1](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||Design för layouten|[2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||(EXTRA) Design för administrationsverktyg|[2.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||(EXTRA) fokusera på inloggningsformuläret|Issue 1.|
 |Martin|Design för inloggningssidan|[2.1](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||Design för layouten|[2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||(EXTRA) Design för administrationsverktyg|[2.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||(EXTRA) fokusera på inloggningsformuläret|Issue 1.|
