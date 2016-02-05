@@ -29,9 +29,9 @@ Jag hoppar också in som extra hjälp om detta behövs vi någon specifik uppgif
 |Dokumentation|Tidsrapport nästa vecka|Klart|1 timme|0.5 timme||
 |Dokumentation|Iterationsplan 1|Klart|2 timmar|2.5 timme||
 |**Sammanlagt**|||**20 timmar**|**20 timmar**|
-|…|…|…|…|…|
 
 Denna veckan var det mycket arbete med dokumentationen och att komma igång med projektet med kundmöte osv. Därför blev de 5 planerade timmarna till implementation bort prioriterat. Istället fokuserade jag på att få det mesta utav dokumentationen färdigställt och att tilldela veckans, och nästa veckas uppgifter till mina arbetskamrater.
+
 
 #Iteration 2 v. 5
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
@@ -47,6 +47,14 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Dokumentation|Peer Review|Ej påbörjat|2 timmar|3 timmar||
 |Presentation|Skapa en presentation|Påbörjat|4 timmar|3 timmar||
 |Presentation|Kolla presentationer|Klart|3 timmar|3 timmar||
-|Möte|Kundmöte|Ej påbörjat|3 timmar| timme||
-|**Sammanlagt**|||**20 timmar**|**17.25 timmar**|
-|…|…|…|…|…|
+|Dokumentation|Dela ut krav v 6|Klart|0.5 timmar|1 timme||
+|Möte|Kundmöte|Ej påbörjat|2.5 timmar|3 timmar||
+|**Sammanlagt**|||**21 timmar**|**21.25 timmar**|
+
+#Iteration 3 v. 6
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Ej påbörjat|1 timme|||
+|Dokumentation|Påbörja mjukvaruarkitekur/systemdesign|Ej påbörjat|1 timme|||
+|Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Ej påbörjat|2 timmar| timme||
+|Dokumentation|Dela ut krav v 7|Ej påbörjat|1 timme|||
