@@ -18,16 +18,17 @@ Den här veckan har jag jobbat mindre än planerat. Implementation av nyhets-CMS
 #Iteration 2 v. 5
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Möte|Kundmöte|Ej påbörjat|3 timme| timme||
-|Möte|Handledning|Ej påbörjat|0.5 timme| 0,75 timme||
+|Möte|Kundmöte|Klart|3 timme| 1,5 timme||
+|Möte|Handledning|Klart|0.5 timme| 0,75 timme||
 |Dokumentation|Färdigställa egen tidsrapport|Påbörjat|1 timme| 0.5 timme||
-|Dokumentation|Färdigställa visionen|Påbörjat|1 timme| 1 timme||
-|Dokumentation|Kravspecifikationen fylls på|Påbörjat|1 timme|0.5 timme||
+|Dokumentation|Färdigställa visionen|Klart|1 timme| 1 timme||
+|Dokumentation|Kravspecifikationen fylls på|Klart|1 timme|0.5 timme||
 |Dokumentation|Projektplanen fylls på|Klart|1 timmet|1 timme||
-|Dokumentation|Risklista fylls på|Påbörjat|1 timme| 1 timme||
-|Dokumentation|Domänmodell UML färdigställs|Påbörjat|1 timme| timme||
-|Dokumentation|Peer Review|Ej påbörjat|4 timmar| timme||
-|Implementation|Nyhets-CMS|Ej påbörjat|10 timmar| 6,5 timmar |[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Tester        |Nyhets-CMS|Ej påbörjat|4 timmar |3 timmar ||
+|Dokumentation|Risklista fylls på|Klart|1 timme| 1 timme||
+|Dokumentation|Domänmodell UML färdigställs|Klart|1 timme|0.5 timme||
+|Dokumentation|Peer Review|Klart|4 timmar|3 timmar||
+|Dokumentation|Arbetsflöde versionshantering| Klart| Ej planerat| 1 timme |
+|Implementation|Nyhets-CMS|Klart|10 timmar| 6,5 timmar |[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Tester        |Nyhets-CMS|Klart|4 timmar |3 timmar ||
 |**Sammanlagt**|||**27.5 timmar**|**timmar**|
 |…|…|…|…|…|       
