@@ -24,15 +24,26 @@ Har inte riktigt kunnat lägga tiden på det som var tänkt utan blir att lägga
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h|1 h||
-|Möte|Kundmöte|Ej klart|2 h|-||
+|Möte|Kundmöte|Klart|2 h|0,5 h||
 |Dokumentation|Baskrav|Klart|1 h|1 h||
 |Dokumentation|Kravspecifikation|Klart|1 h|1 h||
 |Studera|[Ruby Tutorial](https://www.railstutorial.org/book)|Påbörjat|3 h|-||
 |Studera|SASS|Löpande|3 h| -||
-|Design|Gör admingränssnitt i UXPin|Pågår|3 h| -||
-|Design|Prototyping (skissar med papper och penna)|Pågår|3 h| -||
-|Dokument|Domänmodellering|Pågår|1 h| -||
-|Dokumentation|Egen tidsrapport V.5|Påbörjad |1 h|-||
+|Design|Gör admingränssnitt i UXPin|Pågår|3 h| 3 h||
+|Design|Prototyping (skissar med papper och penna)|Pågår|3 h| 2 h||
+|Dokument|Domänmodellering|Klart|1 h| 0,5 h||
+|Dokumentation|Egen tidsrapport V.5|Påbörjad |1 h| 1 h||
 |**Sammanlagt**|||**20 h**|**- h**||
 |…|…|…|…|…|…|
 
+##_Iterationer 3_ _Vecka 6_
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Ej klart|1 h|-||
+|Möte|Gruppmöte|Ej klart|2 h|-||
+|Studera|[Ruby Tutorial](https://www.railstutorial.org/book)|Löpande|2 h|-||
+|Studera|SASS|Löpande|2 h|-||
+|Implementation|CSS/JavaScript|Ej klart|12 h|-||
+|Dokumentation|Egen tidsrapport V.5|Påbörjad |1 h|-||
+|**Sammanlagt**|||**20 h**|**- h**||
+|…|…|…|…|…|…|
