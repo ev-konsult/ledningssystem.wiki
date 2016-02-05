@@ -4,6 +4,7 @@
 ***Nästa kundmöte: Torsdagen den 18:e februari klockan 16:00***
 
 **Summering**
+
 Eva var nöjd med det arbete vi gjort hittills och vi verkade vara på rätt väg. Vi fick vissa frågetecken förklarade för oss, bland annat vad gäller statistiken och användarnas information. Det lades även till nya prioriteringar för systemet i form av händelserapportering.
 
 
