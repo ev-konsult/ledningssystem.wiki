@@ -34,7 +34,7 @@ Vi har skapat en organisation som kallas för ev-konsult med ett centralt reposi
     git add -A
 ```  
 
-**2.** Se till att commita med ett bra meddelande. (COMMIT CONVENTION KOMMER SENARE). Ex:
+**2.** Se till att commita med ett bra meddelande. Följ vår [git commit-message convention](https://github.com/ev-konsult/ledningssystem/wiki/Git-commit-message-convention)Ex:
 ```sh
     refactor: Move is_logged_in? function to session_helper.rb
 ```  
@@ -60,7 +60,6 @@ Vi har skapat en organisation som kallas för ev-konsult med ett centralt reposi
 
 **8.** Gå till din fork på github. Där väljer du att skapa en pull request mot ev-konsult/ledningssystem master
 
-### Commit message convention
-kommer snart
+
 
 
