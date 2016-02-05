@@ -32,5 +32,5 @@
 |-|Presentation|Inception milstolpspresentation|Klart|2 timmar|2 timmar|
 |-|Dokumentation|Skriva klart vision + annan dokumentation|Klart|1 timme|1 timme |
 |-|Dokumentation|Peer review|Typ klart|1 timme|1.5 timmar|
-|**Sammanlagt**|||**20 timmar**|** 19.5 timmar**|
+|**Sammanlagt**|||**20 timmar**|**19.5 timmar**|
 |…|…|…|…|…|
