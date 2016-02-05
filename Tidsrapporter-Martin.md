@@ -59,3 +59,5 @@ Nästa vecka är det tänkt att lägga mycket tid på implementation utav CSS oc
 |Dokumentation|Egen tidsrapport V.5|Påbörjad |1 h|-||
 |**Sammanlagt**|||**20 h**|**- h**||
 |…|…|…|…|…|…|
+Inget kundmöte denna veckan.
+
