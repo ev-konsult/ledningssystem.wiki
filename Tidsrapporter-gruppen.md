@@ -34,6 +34,6 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |----|-------|------|----------:|----------:|
 |Möte|Handledning|Ej påbörjat|1 timme| timme|
-|Möte|Påbörja mjukvaruarkitekur/systemdesign|Ej påbörjat|2 timmar| timme|
-|Möte|Uppdatera dok. (projektplan, risker, krav, tester osv)|Ej påbörjat|2 timmar| timme|
+|Dokumentation|Påbörja mjukvaruarkitekur/systemdesign|Ej påbörjat|2 timmar| timme|
+|Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Ej påbörjat|2 timmar| timme|
 |Sammanlagt|||5 timmar| timmar|
