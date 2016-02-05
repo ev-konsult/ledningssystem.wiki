@@ -9,9 +9,9 @@
 
 
 ##Iterationsplaner
-1. [Iterationsplan 1](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-1)
-2. [Iterationsplan 2](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-2)
-
+1. [Iterationsplan 1 - v4](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-1)
+2. [Iterationsplan 2 - v5](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-2)
+3. [Iterationsplan 3 - v6](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-3)
 ##Domänmodell
 [Länk till domänmodell](https://drive.google.com/file/d/0B2OtudWg_NWrQjJadnB3UVM5cW8/view?usp=sharing)
 
