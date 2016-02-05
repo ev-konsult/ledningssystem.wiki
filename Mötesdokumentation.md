@@ -58,7 +58,7 @@ Man skapar den från grunden genom att exempelvis ange:
 * Värde för varje ”stapel”
 
 
-**Nya prioriteringar**
+**Ny funktionalitet**
 
 Händelserapportering (hög prio)
 * Användare rapporterar händelser
@@ -73,6 +73,10 @@ Tävling
 **Konkurrerande system**
 
 M-files (dokumenthantering)
+
+
+***
+
 
 ##Kundmöte: Kickoff
 ***26 januari 2016***
