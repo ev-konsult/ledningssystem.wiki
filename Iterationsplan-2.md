@@ -1,7 +1,3 @@
-##Testrapport (Här skrivs vad som ej fungerar korrekt i systemet)
-Kristoffer kanske kan skriva om det är något som ej fungerar i systemet
-Något vi inte hann med förra veckan?
-
 ##Iteration 2
 |Uppgift|Krav|Status|
 | -------------:| ------------:|-------:|
