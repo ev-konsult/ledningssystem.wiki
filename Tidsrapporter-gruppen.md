@@ -28,3 +28,12 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 |Dokumentation|Risklista fylls på|Klart|0.5 timmar|1 timmar|
 |Dokumentation|Domänmodell UML färdigställs|Ej påbörjat|1 timme| timmar|
 |Sammanlagt|||4.5 timmar|2.25 timmar|
+
+
+# Iteration 3 v. 6
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|----|-------|------|----------:|----------:|
+|Möte|Handledning|Ej påbörjat|1 timme| timme|
+|Möte|Påbörja mjukvaruarkitekur/systemdesign|Ej påbörjat|2 timmar| timme|
+|Möte|Uppdatera dok. (projektplan, risker, krav, tester osv)|Ej påbörjat|2 timmar| timme|
+|Sammanlagt|||5 timmar| timmar|
