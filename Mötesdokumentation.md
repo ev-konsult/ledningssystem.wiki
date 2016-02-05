@@ -1,4 +1,78 @@
-###Kundmöte: Kickoff
+##Kundmöte: Inception, Iteration 2
+***5 februari 2016***
+
+***Nästa kundmöte: Torsdagen den 18:e februari klockan 16:00***
+
+**Summering**
+Eva var nöjd med det arbete vi gjort hittills och vi verkade vara på rätt väg. Vi fick vissa frågetecken förklarade för oss, bland annat vad gäller statistiken och användarnas information. Det lades även till nya prioriteringar för systemet i form av händelserapportering.
+
+
+**Diskussion om användare**
+
+Vi diskuterade en hel del om användarna och framför allt vilken information som behövdes.
+Följande information kom från Eva:
+* Personnummer (ej synligt för alla)
+* Adress
+* Telefon
+* E-post
+* Närmast anhörig och kontaktuppgifter till denne (ej synligt för alla?)
+* Utbildning och kompetens (ej synligt för alla?)
+* Utbildning som behövs (ej synligt för alla)
+* Återkommande utbildning - med någon form av tidspann (ej synligt för alla?)
+
+Det bör även finnas en lista på alla användare som alla kan komma åt. 
+Notering: Det är smart om vi utformar detta på ett sätt som senare kan användas till en framtida modul för att skicka meddelanden mellan användare.
+
+
+**Diskussion om Lagar & regler**
+
+Vi diskuterade lite om sidan Lagar & regler och vad som borde finnas där.
+Följande information kom från Eva:
+
+* så här ser lagen ut
+* så här lever företaget upp till lagen
+* kontrollerande information om hur företaget lever upp till lagen
+
+
+**Diskussion om avvikelser**
+
+Exempel på avvikelser nämndes för området arbetsmiljö där det var viktigt att kunna rapportera avvikelser i form av:
+
+* tillbud som uppstår
+* personskador
+* olyckor
+* avvikelser från arbetsprocessen, exempelvis giftigt ämne som spillts ut
+
+
+**Diskussion om statisik**
+
+Statistiken är tänkt att visa olika mål eller processer inom olika tidspann (ex. 1 - 5 år)
+Man skapar den från grunden genom att exempelvis ange:
+
+* Titel
+* Kategori (exempelvis ekonomiska mål, miljömål, arbetsmiljömål etc).
+* Typ av diagram
+* Enheter och värden
+* Antal ”staplar”
+* Värde för varje ”stapel”
+
+
+**Nya prioriteringar**
+
+Händelserapportering (hög prio)
+* Användare rapporterar händelser
+* Användare med rätt befattning sköter rapporteringen och tilldelar händelsen;
+ - Åtgärd
+ - Ansvar
+ - När det ska vara klart
+
+Tävling 
+* Tävlingar med bilder
+
+**Konkurrerande system**
+M-files (dokumenthantering)
+
+##Kundmöte: Kickoff
 ***26 januari 2016***
 
 **Beställning**
