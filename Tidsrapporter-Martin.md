@@ -35,6 +35,10 @@ Har inte riktigt kunnat lägga tiden på det som var tänkt utan blir att lägga
 |Dokumentation|Egen tidsrapport V.5|Påbörjad |1 h| 1 h||
 |**Sammanlagt**|||**20 h**|**- h**||
 |…|…|…|…|…|…|
+Andra veckan var till en början fortfarande lite otydlig gällande vad exakt jag skulle göra egentligen. Men kom överens med Joakim att jag skulle skissa på admingränssnittet till applikationen. Detta gjorde jag med papper och penna samt i molnbaserade programmet UXPin.
+Efter lite övning i programmet upptäckte jag att det var väldigt användningsfullt gällande design för att ha som prototyp.
+Vidare har jag pluggat på Ruby och SASS. 
+Nästa vecka är det tänkt att lägga mycket tid på implementation utav CSS och JavaScript. 
 
 ##_Iterationer 3_ _Vecka 6_
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
