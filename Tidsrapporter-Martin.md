@@ -1,3 +1,11 @@
+#Sammanlagd tid
+|Iteration(vecka)|Skattad tid|Verklig tid|
+|----|-------|------|
+|1 (v.4)|20 h|20,5 h|
+|2 (v.5)|20 h|-|
+|3 (v.5)|20 h|-|
+|Sammanlagt||**20,5 h**|
+
 ##_Iteration 1_ _Vecka 4_
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
