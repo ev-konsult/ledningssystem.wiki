@@ -26,7 +26,7 @@ Jag delar ansvar över tekniken på backend med Alex. Det innebär att jag huvud
 |----|Teknik|Publicering av första iterationen (heroku)|Klart|4 timmar| 1 timme|
 |----|Teknik|Research om många-till-många relationer i rails|Klart| 1.5 timmar | 1.5 timmar |
 |----|Teknik|Research om XSS i rails| Klart | 1 timme | 1 timme |
-|----|Sammanlagt|||20 timmar| 20.5 timmar|
+|----|Sammanlagt|||**20 timmar**| **20.5 timmar**|
 
 Vecka 4 var den första veckan som vi kunde börja implementera. Vi hade lite svårt att greppa vad projektet handlade om under uppstartsveckan, men under vårt första kundmöte på tisdagen klarnade det en hel del. Utöver implementationen sysslade jag en del med teknisk "administration", exempelvis publicering av applikationen och strukturering av testerna.
 
