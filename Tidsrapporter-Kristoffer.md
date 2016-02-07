@@ -1,3 +1,13 @@
+#Sammanlagd tid
+|Iteration(vecka)|Skattad tid|Verklig tid|
+|----|-------|------|
+|1 (v.4)|20 timmar|20.5 timmar|
+|2 (v.5)|20 timmar| 19.5 timmar|
+|Sammanlagt||**40 timmar**|
+
+Jag delar ansvar över tekniken på backend med Alex. Det innebär att jag huvudsakligen jobbar med Ruby och skriver kod på serversidan. Jag har också ansvar över testerna. Det innebär att jag ser till så att arbetsflödet med tester fungerar så smidigt som möjligt, och håller ett extra öga på applikationens testsvit.
+
+
 ## _Vecka 4_
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |----|----|-------|------|----------:|----------:|
@@ -18,6 +28,7 @@
 |----|Teknik|Research om XSS i rails| Klart | 1 timme | 1 timme |
 |----|Sammanlagt|||20 timmar| 20.5 timmar|
 
+Vecka 4 var den första veckan som vi kunde börja implementera. Vi hade lite svårt att greppa vad projektet handlade om under uppstartsveckan, men under vårt första kundmöte på tisdagen klarnade det en hel del. Utöver implementationen sysslade jag en del med teknisk "administration", exempelvis publicering av applikationen och strukturering av testerna.
 
 ## Vecka 5
 
@@ -34,3 +45,5 @@
 |-|Dokumentation|Peer review|Typ klart|1 timme|1.5 timmar|
 |**Sammanlagt**|||**20 timmar**|**19.5 timmar**|
 |…|…|…|…|…|
+
+Denna vecka var tanken att jag huvudsakligen skulle jobba med "kom ihåg mig"-funktionen och nyhetssystemet. Det gick väldigt smidigt med nyheterna, och det tog därför kortare tid än planerat. Jag lade lite mer tid på "kom ihåg mig"-funktionen för att få det så stabilt som möjligt, och testade det ordentligt. Det fanns också en del dokumentation att skriva denna vecka, som vi gemensamt i gruppen jobbade med.
