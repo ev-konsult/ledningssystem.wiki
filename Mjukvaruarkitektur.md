@@ -13,10 +13,3 @@ En ytterligare fördel är testning av applikationen. Det är lätt att skriva o
 Här är en bild som visar hur arkitekturen ser ut i Ruby on Rails:
   
 ![Rails MVC](http://i.imgur.com/xkqYfOf.png)
-
-
-  
-
-
-bild(klassdiagram)
-
