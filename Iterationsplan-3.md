@@ -1,7 +1,7 @@
 ##Iteration 3 **Elaboration**
 |Uppgift|Krav|Status|
 | -------------:| ------------:|-------:|
-| Handledningsmöte | - |Ej påbörjat|
+| Handledningsmöte | - |Klart|
 | Peer review skickas in| - |Ej påbörjat|
 | Påbörja mjukvaruarkitekur/systemdesign | - |Ej påbörjat|
 | Uppdatera dok. (projektplan, risker, krav, tester osv) | - |Ej påbörjat|
