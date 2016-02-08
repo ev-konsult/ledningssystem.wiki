@@ -57,10 +57,10 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Möte|Handledning|Klart|1 timme|1 timme||
 |Dokumentation|Påbörja mjukvaruarkitekur|Klart|1 timme|1 timme||
 |Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Påbörjat|2 timmar|1 timme||
-|Implementation|Nya fält/information till användare|Ej påbörjat|2 timme||[möte v. 5](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
-|Implementation|Utbildningar t användare|Ej påbörjat|3 timmar||[1.14](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Implementation|Seeds t systemet|Påbörjat|1 timme|||
-|Implementation|Statistik-cms|Ej påbörjat|4 timmar||[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Implementation|Nya fält/information till användare|Ej påbörjat|1 timme|2 timmar|[möte v. 5](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
+|Implementation|Utbildningar t användare|Ej påbörjat|3 timmar|2 timmar|[1.14](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Implementation|Seeds/Faker t systemet|Påbörjat|1 timme|0.5 timme||
+|Implementation|Statistik-cms|Ej påbörjat|5 timmar||[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Implementation|Skapa ny Statistik|Ej påbörjat|4 timmar||[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|2 timmar|0.5 timme|
 |Dokumentation|Dela ut krav v 7|Ej påbörjat|1 timme|||
