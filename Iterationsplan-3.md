@@ -9,7 +9,9 @@
 
 
 ###Fokus
-Då dokumentationen nästan är klar skall den bara renskrivas denna veckan med feedback från referensgruppen. Den renskrivna dokumentationen skall lämas in till kursledningen. Men fokus denna veckan ligger på implementation utav designen då den ligger något efter jämnfört med back-end-koden.
+Då dokumentationen nästan är klar skall den bara renskrivas denna veckan med feedback från referensgruppen. Den renskrivna dokumentationen skall lämas in till kursledningen. Men fokus denna veckan ligger på implementation utav designen då den ligger något efter jämfört med back-end-koden.
+
+Efter mötet med kunden i fredags, vecka 5, har vi insett att vi måste få de viktigaste funktionerna i klartext. Då Eva kommer med nya idéer och nya prioriteringar måste detta ligga i fokus denna veckan så att vi inte fortsätter på funktionaliteter som inte är prioriterade högt.
 
 Rebecca skall som vanligt ha hand om dokumentationen och se till alla alla i gruppen har uppgifter att göra under veckans gång. Hon och Mattias kommer också hoppa in i implementationen och komma in i den koden som har blivit skriven, samt hjälpa till med designen så att dem kommer ikapp med resten utav systemet.
 
