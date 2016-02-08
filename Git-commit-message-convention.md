@@ -8,6 +8,7 @@ För att få en bra överblick över vad vi har gjort och hur projektet växer f
 Enkel beskrivning av vad commiten handlar om. Lägg även gärna till en beskrivning om comitten omfattar en större ändring.
 * **feat:** Ny funktionalitet som inte fanns förut, bör innehålla nya tester
 * **fix:** Lösning av bugg eller annat problem. Bör innehålla eller ändra befintliga tester så att de inte går igen utan fixen
+* **mig: ** Migration. Ändring eller tillägg till databasen via migrationer.
 * **docs:** Ändringar i dokumentation, ex README.md eller kommentering av kod
 * **style:** Ändringar som ej har betydelse för koden, ex: white-space, formatering, radbrytningar etc.
 * **perf:** Ändringar i koden som höjer prestanda
