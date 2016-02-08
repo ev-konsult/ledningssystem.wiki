@@ -19,8 +19,8 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |----|-------|--------|------|----------:|----------:|
 ||Möte|Handledning|Klart|1 timme|1 timme|
-||Möte|Kundmöte|Klart|2 timmar|2 Timmar|
-||Implementation|Städning av inloggningskod och förbättringar|Påbörjat| 3 timmar ||
+||Möte|Kundmöte|Klart|2 timmar|3 Timmar|
+||Implementation|Städning av inloggningskod och förbättringar|Påbörjat| 3 timmar |3 timmar|
 ||Egen tid|Inläsning av peer-reviewn |klart|1 timme| 1.5 timmar|
 ||Egen tid|Vidarebefordra uppgifter till kund, och diskussion med kund|Klart|1.5 timmar|1.5 timmar|
 ||Dokumentation|Tidsrapport|Klar|0.5 timme|1 timme|
@@ -29,7 +29,8 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Dokumentation|Projektplan| Klar| 1 timme|1 timme|
 ||Presentation|Förberedelse för presentation|Klart|4 timmar|4.5 timmar|
 ||Peer review|Jobba med peer reviewn|Klart|2 timmar|2 timmar|
-
+||Presentation| Presentera och kolla på presentation|Klart|2 timmar|3 Timmar|
+||         |       | **Totalt**  |22 timmar|24.5 timmar|
 ## Vecka 6
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |----|-------|--------|------|----------:|----------:|
