@@ -10,6 +10,7 @@
 |Risk|Krav|Riskfaktor|Påverkan|Åtgärd|Ansvarig|Status|Datum|
 |---|----|----|----|---|---|---|----|
 |Kunden|Alla|6|10|Hålla kontakten|Kundansvariga|Kontinuerlig|2016-01-28|
+|Implementering av roller|Alla|9|10|Påbörja implementering så fort som möjligt|Alla|Kontinuerlig|2016-02-08|
 |Grupp dynamiken|Alla|4|9|Gruppmöte -> handledare -> kursansvarig|Alla|Kontinuerlig|2016-01-28|
 |Komplexitet|Alla|6|8|En funktionalitet i taget|Scrum-master|Kontinuerlig|2016-01-28|
 |Tiden|Alla|6|8|En funktionalitet i taget|Scrum-master|Kontinuerlig|2016-01-28|
