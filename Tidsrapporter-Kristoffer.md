@@ -46,3 +46,16 @@ Vecka 4 var den första veckan som vi kunde börja implementera. Vi hade lite sv
 |**Sammanlagt**|||**20 timmar**|**19.5 timmar**|
 
 Denna vecka var tanken att jag huvudsakligen skulle jobba med "kom ihåg mig"-funktionen och nyhetssystemet. Det gick väldigt smidigt med nyheterna, och det tog därför kortare tid än planerat. Jag lade lite mer tid på "kom ihåg mig"-funktionen för att få det så stabilt som möjligt, och testade det ordentligt. Det fanns också en del dokumentation att skriva denna vecka, som vi gemensamt i gruppen jobbade med.
+
+## Vecka 6
+
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|------|----|-------|------|----------:|----------:|
+|-|Implementation|Nya fält/information till användare|Klart|2 timmar| 2.5 timmar|
+| - | Möte |Handledningsmöte| Klart |0.5 timmar| 0.5 timmar |
+|-| Implementation |Utbildningar till användare|Påbörjat|5 timmar| 2 timmar |
+|-| Implementation |Kontaktperson för användare |Ej påbörjat|2 timmar| |
+|1.6 - Skapa ny statistik | Implementering | Jobba med skapande av statistik | Ej påbörjat |6 timmar|  |
+|1.7 - Statistik CMS | Implementering | Jobba med statistik-CMS | Ej påbörjat |4 timmar||
+|1.7 - Statistik CMS|Testning|Klart|3 timmar||
+|**Sammanlagt**|||**20 timmar**||
