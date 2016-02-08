@@ -35,6 +35,8 @@ En "issue" har också lämnats in på att "fokusera på inloggningsformuläret",
 ||Skapa ny Statistik|[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Alex|Nya fält/information till användare|Se [mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
 ||Utbildningar t användare|Se [mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
+||Statistik-cms|[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Skapa ny Statistik|[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Mattias|Nya fält/information till användare|Se [mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
 ||Utbildningar t användare|Se [mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
 ||Statistik-cms|[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
