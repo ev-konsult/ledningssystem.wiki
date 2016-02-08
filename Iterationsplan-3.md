@@ -13,7 +13,7 @@ Då dokumentationen nästan är klar skall den bara renskrivas denna veckan med 
 
 Rebecca skall som vanligt ha hand om dokumentationen och se till alla alla i gruppen har uppgifter att göra under veckans gång. Hon och Mattias kommer också hoppa in i implementationen och komma in i den koden som har blivit skriven, samt hjälpa till med designen så att dem kommer ikapp med resten utav systemet.
 
-Kristoffer och Alex skall fortsätta på implementationen och göra Statistik-cms och implementera att användaren kan skapa/spara statistik i system.
+Kristoffer och Alex skall fortsätta på implementationen och uppdatera några funktioner dem redan gjort pga kundens uppdateringar.
 
 Joakim och Martin skall komma ikapp med implementationen utav designen. Designen utav inloggningssidan, layouten och hellst administratör-gränsittet skall vara klart!
 
