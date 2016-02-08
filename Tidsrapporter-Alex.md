@@ -30,5 +30,5 @@ Den här veckan har jag jobbat mindre än planerat. Implementation av nyhets-CMS
 |Dokumentation|Arbetsflöde versionshantering| Klart| Ej planerat| 1 timme |
 |Implementation|Nyhets-CMS|Klart|10 timmar| 6,5 timmar |[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Tester        |Nyhets-CMS|Klart|4 timmar |3 timmar ||
-|**Sammanlagt**|||**27.5 timmar**|**timmar**|
+|**Sammanlagt**|||**27.5 timmar**|**20,25 timmar**|
 |…|…|…|…|…|       
