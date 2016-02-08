@@ -46,15 +46,21 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Dokumentation|Domänmodell UML färdigställs|Klar|1 timme|0.5 timme||
 |Dokumentation|Peer Review|Ej påbörjat|2 timmar|3 timmar||
 |Presentation|Skapa en presentation|Påbörjat|4 timmar|3 timmar||
-|Presentation|Kolla presentationer|Klart|3 timmar|3 timmar||
+|Presentation|Kolla presentationer|Klart|2 timmar|3 timmar||
 |Dokumentation|Dela ut krav v 6|Klart|0.5 timmar|1 timme||
-|Möte|Kundmöte|Ej påbörjat|2.5 timmar|3 timmar||
-|**Sammanlagt**|||**21 timmar**|**21.25 timmar**|
+|Möte|Kundmöte|Klart|2.5 timmar|3 timmar||
+|**Sammanlagt**|||**20 timmar**|**21.25 timmar**|
 
 #Iteration 3 v. 6
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Möte|Handledning|Ej påbörjat|1 timme|||
-|Dokumentation|Påbörja mjukvaruarkitekur/systemdesign|Ej påbörjat|1 timme|||
-|Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Ej påbörjat|2 timmar| timme||
+|Möte|Handledning|Klart|1 timme|1 timme||
+|Dokumentation|Påbörja mjukvaruarkitekur|Klart|1 timme|1 timme||
+|Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Påbörjat|2 timmar|1 timme||
+|Implementation|Nya fält/information till användare|Ej påbörjat|2 timme|||
+|Implementation|Utbildningar t användare|Ej påbörjat|3 timmar|||
+|Implementation|Statistik-cms|Ej påbörjat|4 timmar|||
+|Implementation|Skapa ny Statistik|Ej påbörjat|4 timmar|||
+|Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|2 timmar|0.5 timme|
 |Dokumentation|Dela ut krav v 7|Ej påbörjat|1 timme|||
+|**Sammanlagt**|||**20 timmar**|**3 timmar**|
