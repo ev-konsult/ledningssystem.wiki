@@ -7,8 +7,8 @@
 ||Egen tid|Inläsning på ledningssystem|Klart|1 timme|1 timme|
 ||Egen tid|Inläsning på Iso-standarder|Klart|1 timme|1 timme|
 ||Dokumentation|Egen tidsrapport|Klart|0.5 timme|0.5 timme|
-||Dokumentation|Vision och risklista| Klart|3 timmar|   2.5 timmar    |
-||Dokumentation|Kravlista| Klart| 1 timme| 1 timme   |
+||Dokumentation|Vision och risklista| Klart|3 timmar|2.5 timmar|
+||Dokumentation|Kravlista| Klart| 1 timme| 1 timme |
 ||Implementation| Genomgång av kod| Klart| 1 timmar |45 minuter|
 ||         |       | **Totalt**  | timmar | timmar  |
 
@@ -22,12 +22,27 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Möte|Kundmöte|Klart|2 timmar|2 Timmar|
 ||Implementation|Städning av inloggningskod och förbättringar|Påbörjat| 3 timmar ||
 ||Egen tid|Inläsning av peer-reviewn |klart|1 timme| 1.5 timmar|
-||Egen tid|Vidarebefordra uppgifter till kund, och diskussion med kund|Klart|1.5 timme|1.5|
+||Egen tid|Vidarebefordra uppgifter till kund, och diskussion med kund|Klart|1.5 timmar|1.5 timmar|
 ||Dokumentation|Tidsrapport|Klar|0.5 timme|1 timme|
 ||Dokumentation|Vision och risklista| Klart|3 timmar|2 timmar|
 ||Dokumentation|Kravlista(länk och förbättring)| Klart| 1 timme|1 timme|
 ||Dokumentation|Projektplan| Klar| 1 timme|1 timme|
 ||Presentation|Förberedelse för presentation|Klart|4 timmar|4.5 timmar|
 ||Peer review|Jobba med peer reviewn|Klart|2 timmar|2 timmar|
+
+## Vecka 6
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|----|-------|--------|------|----------:|----------:|
+||Möte|Handledning|...|1 timme||
+||Möte|Kundmöte|...|2 timmar||
+||Implementation|Städning av inloggningskod och förbättringar|...|||
+||Egen tid|Inläsning av peer-reviewn |...|1 timme| 1.5 timmar|
+||Egen tid|Vidarebefordra uppgifter till kund, och diskussion med kund|...|1.5 timme||
+||Dokumentation|Tidsrapport|...|0.5 timme||
+||Dokumentation|Vision och risklista|...|3 timmar||
+||Dokumentation|Kravlista(länk och förbättring)|...| 1 timme||
+||Dokumentation|Projektplan|...| 1 timme||
+||Presentation|Förberedelse för presentation|...|4 timmar||
+||Peer review|Jobba med peer reviewn|...|2 timmar||
 
 ||         |       | **Totalt**  | timmar | timmar  |
