@@ -5,18 +5,18 @@
 |----|-------|---------|----------|----------|----|----------:|
 |1.1|Skapa inloggningssystem|Klart|Baskrav|Påbörjat|Hög|2.1|
 |1.2|Lösenordshantering|Klart|x-krav|Ej påbörjat|Medel|2.1|
-|1.3|Kom-ihåg-funktion|Ej påbörjat|x-krav|Ej påbörjat|Hög|2.1|
+|1.3|Kom-ihåg-funktion|Klart|x-krav|Ej påbörjat|Hög|2.1|
 |1.4|Administrations verktyg|Klart|x-krav|Ej påbörjat|Hög|2.1|
-|1.5|Nyhets-cms|Påbörjat|Baskrav|Ej påbörjat|Hög|Inga beroenden|
+|1.5|Nyhets-cms|Klart|Baskrav|Ej påbörjat|Hög|Inga beroenden|
 |1.6|Skapa ny Statistik|Ej påbörjat|Baskrav|Ej påbörjat|Låg|1.7|
 |1.7|Statistik-cms|Ej påbörjat|Baskrav|Ej påbörjat|Låg|Inga beroenden|
-|1.8|Dokument hantering|Ej påbörjat|x-krav|Ej påbörjat|Hög|Inga beroenden|
+|1.8|Dokument hantering|Påbörjat|x-krav|Ej påbörjat|Hög|Inga beroenden|
 |1.9|Uppgifts-cms|Ej påbörjat|Baskrav|Ej påbörjat|Hög|Inga beroenden|
 |1.10|Kalender|Ej påbörjat|x-krav|Ej påbörjat|Låg|Inga beroenden|
 |1.11|Ta sig till tidsrapportering|Ej påbörjat|x-krav|Ej påbörjat|Hög|Inga beroenden|
 |1.12|Användare kommer åt alla roller|Ej påbörjat|x-krav|Ej påbörjat|Medel|1.4|
 |1.13|Användare Kan lägga upp/ändra profilbild|Ej påbörjat|x-krav|Ej påbörjat|Medel|1.1|
-|1.13|Användare har utblidning tillagd|Påbörjat|x-krav|Ej påbörjat|Medel|1.4|
+|1.13|Användare har utblidning tillagd|Klart|x-krav|Ej påbörjat|Medel|1.4|
 
 ### 2. Användarvänlighet och designkrav
 |ID|Krav|Status|Referenser|Testbart|Prio.|Beroenden|
