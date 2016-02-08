@@ -60,7 +60,7 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Implementation|Nya fält/information till användare|Ej påbörjat|2 timme||[mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
 |Implementation|Utbildningar t användare|Ej påbörjat|3 timmar||[mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
 |Implementation|Statistik-cms|Ej påbörjat|4 timmar||[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Implementation|Skapa ny Statistik|Ej påbörjat|4 timmar||[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Implementation|Skapa ny Statistik|Ej påbörjat|4 timmar||[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|2 timmar|0.5 timme|
 |Dokumentation|Dela ut krav v 7|Ej påbörjat|1 timme|||
 |**Sammanlagt**|||**20 timmar**|**3 timmar**|
