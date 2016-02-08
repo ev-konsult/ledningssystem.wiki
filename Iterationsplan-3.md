@@ -23,14 +23,14 @@ En "issue" har också lämnats in på att "fokusera på inloggningsformuläret",
 ||Uppgift|Krav|
 | -------------| ------------|-------|
 |Rebecca|Dokumentation|-|
-||Statistik-cms|[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-||Skapa ny Statistik|[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Kristoffer|Statistik-cms|[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-||Skapa ny Statistik|[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Alex|Statistik-cms|[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-||Skapa ny Statistik|[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Mattias|Statistik-cms|[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-||Skapa ny Statistik|[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Nya fält/information till användare|Se [mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
+||Utbildningar t användare|Se [mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
+|Kristoffer|Nya fält/information till användare|Se [mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
+||Utbildningar t användare|Se [mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
+|Alex|Nya fält/information till användare|Se [mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
+||Utbildningar t användare|Se [mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
+|Mattias|Nya fält/information till användare|Se [mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
+||Utbildningar t användare|Se [mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
 |Joakim|Design för inloggningssidan|[2.1](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||Design för layouten|[2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||(EXTRA) Design för administrationsverktyg|[2.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
