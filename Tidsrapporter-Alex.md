@@ -25,7 +25,7 @@ Den här veckan har jag jobbat mindre än planerat. Implementation av nyhets-CMS
 #Iteration 2 v. 5
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Möte|Kundmöte|Klart|3 timme| 1,5 timme||
+|Möte|Kundmöte|Klart|3 timme| 3 timmar||
 |Möte|Handledning|Klart|0.5 timme| 0,75 timme||
 |Dokumentation|Färdigställa egen tidsrapport|Påbörjat|1 timme| 0.5 timme||
 |Dokumentation|Färdigställa visionen|Klart|1 timme| 1 timme||
@@ -37,5 +37,6 @@ Den här veckan har jag jobbat mindre än planerat. Implementation av nyhets-CMS
 |Dokumentation|Arbetsflöde versionshantering| Klart| Ej planerat| 1 timme |
 |Implementation|Nyhets-CMS|Klart|10 timmar| 6,5 timmar |[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Tester        |Nyhets-CMS|Klart|4 timmar |3 timmar ||
-|**Sammanlagt**|||**27.5 timmar**|**20,25 timmar**|
+|Presentationer|Titta på andra gruppers presentationer|Klart|2 timmar| 3 timmar |
+|**Sammanlagt**|||**27.5 timmar**|**25 timmar**|
 |…|…|…|…|…|       
