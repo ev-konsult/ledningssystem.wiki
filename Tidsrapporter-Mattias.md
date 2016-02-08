@@ -34,16 +34,16 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ## Vecka 6
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |----|-------|--------|------|----------:|----------:|
-||Möte|Handledning|...|1 timme||
-||Möte|Kundmöte|...|2 timmar||
-||Implementation|Städning av inloggningskod och förbättringar|...|||
-||Egen tid|Inläsning av peer-reviewn |...|1 timme| 1.5 timmar|
-||Egen tid|Vidarebefordra uppgifter till kund, och diskussion med kund|...|1.5 timme||
-||Dokumentation|Tidsrapport|...|0.5 timme||
-||Dokumentation|Vision och risklista|...|3 timmar||
-||Dokumentation|Kravlista(länk och förbättring)|...| 1 timme||
-||Dokumentation|Projektplan|...| 1 timme||
-||Presentation|Förberedelse för presentation|...|4 timmar||
-||Peer review|Jobba med peer reviewn|...|2 timmar||
+||Möte|Handledning|Klart|1 timme|1 timme|
+||Möte|Kundmöte|Ej Påbörjat|2 timmar||
+||Implementation|Städning av inloggningskod och förbättringar|Pågår|2 timmar||
+||Egen tid|Vidarebefordra uppgifter till kund, och diskussion med kund|Påbörjat|1.5 timme||
+||Dokumentation|Tidsrapport|Påbörjat|1 timme||
+||Dokumentation|Kravlista(länk och förbättring)|Ej påbörjat| 1 timme||
+||Dokumentation|Påbörja mjukvaruarkitektur/systemdesign|Ej påbörjat|2 timmar| timme|
+||Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Ej påbörjat|2 timmar| timme|
+||Implementation|Användarens utbildningar|Klart|2 timmar|3 timmar|
+||Implementation|Användarens information|Klart|2 timmar|2.5 timmar|
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 
 ||         |       | **Totalt**  | timmar | timmar  |
