@@ -52,6 +52,7 @@ Denna vecka var tanken att jag huvudsakligen skulle jobba med "kom ihåg mig"-fu
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
 |-|Implementation|Nya fält/information till användare|Klart|2 timmar| 2.5 timmar|
+|-|Testning|Nya fält/information till användare|Klart|2 timmar| 3.5 timmar|
 | - | Möte |Handledningsmöte| Klart |0.5 timmar| 0.5 timmar |
 |-| Implementation |Utbildningar till användare|Påbörjat|5 timmar| 2 timmar |
 |-| Implementation |Kontaktperson för användare |Ej påbörjat|2 timmar| |
