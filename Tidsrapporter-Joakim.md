@@ -1,8 +1,11 @@
 #Sammanlagd tid
+
+/*Tid i parentes är tid inkluderat med studier
+
 |Iteration(vecka)|Skattad tid|Verklig tid|
 |----|-------|------|
-|1 (v.4)|20 timmar|22 timmar|
-|2 (v.5)|20 timmar|-|
+|1 (v.4)|20 h|15 h (22 h)|
+|2 (v.5)|20 h|19 h (22 h)|
 |Sammanlagt||**22 timmar**|
 
 
