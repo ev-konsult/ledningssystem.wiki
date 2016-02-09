@@ -4,7 +4,7 @@
 |ID|Krav|Status|Ref.|Testbart|Prio.|Beroenden|
 |----|-------|---------|----------|----------|----|----------:|
 |1.1|Skapa inloggningssystem|Klart|Baskrav|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|2.1|
-|1.2|Lösenordshantering|Klart|x-krav|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Medel|2.1|
+|1.2|Lösenordshantering|Klart|x-krav|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|2.1|
 |1.3|Kom-ihåg-funktion|Klart|x-krav|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|2.1|
 |1.4|Administrations verktyg|Klart|x-krav|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|2.1|
 |1.5|Nyhets-cms|Klart|Baskrav|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|Inga beroenden|
