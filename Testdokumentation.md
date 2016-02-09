@@ -12,8 +12,18 @@
 | 1.1 - Skapa inloggningssystem | ✓ | namelength | Användare kan inte skapas med namn längre än 100 tecken |
 | 1.1 - Skapa inloggningssystem | ✓ | duplicatedename | Namn måste vara unika |
 | 1.1 - Skapa inloggningssystem | ✓ | minimumpassword | Lösenord måste vara minst 6 tecken |
+| 1.1 - Skapa inloggningssystem | ✓ | emailrequired | Emailadress krävs |
+| 1.1 - Skapa inloggningssystem | ✓ | email wrong format | Emailadress måste vara på format "foobar@domän.toppdomän" |
+| 1.1 - Skapa inloggningssystem | ✓ | email right format | Emailadress kan skapas med rätt format |
+| 1.1 - Skapa inloggningssystem | ✓ | ssnrequired | Personnummer krävs |
+| 1.1 - Skapa inloggningssystem | ✓ | ssn wrong format | Personnummer måste vara på format "YYMMDD-XXXX" |
+| 1.1 - Skapa inloggningssystem | ✓ | ssn right format | Personnummer kan skapas med rätt format |
+| 1.1 - Skapa inloggningssystem | ✓ | phonerequired | Telefonnummer krävs |
+| 1.1 - Skapa inloggningssystem | ✓ | phone wrong format | Telefonnummer måste formateras som ett telefonnummer |
+| 1.1 - Skapa inloggningssystem | ✓ | phone right format | Telefonnummer kan skapas med rätt format |
 | 3.1 - Hashade lösenord till användarna | ✓ | should hash password with bcrypt | Lösenord måste hashas med bcrypt |
 | 1.4 - Administrationsgränssnitt | ✓ | search should filter result | Admin kan söka på användares namn |
+
 
 ## Artikelmodellen
 
