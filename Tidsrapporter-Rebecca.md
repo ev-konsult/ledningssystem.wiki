@@ -9,6 +9,7 @@ _Här skrivs alla uppgifter Rebecca varit med på under iterationerna._
 
 Min främsta uppgift jag har är att planera veckans arbete utefter iterationerna, på så sätt kan jag fördela upp arbetetsuppgifter till mina arbetskamrater.
 Ännu en viktig uppgift jag har är att se till att all dokumentation utförs korrekt. Jag är ansvarig för att se till att alla mina gruppmedlemmar utför deras till delade uppgifter och att dem försöker få in deras 20 timmars arbete i veckan. 
+Jag måste också se till att gruppen träffas vid flera tillfällen i veckan. Och så att alla i gruppen har kommit lika långt i projektet så att inte till exempel backend kommer för långt fram jämfört med frontend.
 Jag hoppar också in som extra hjälp om detta behövs vi någon specifik uppgift.
 
 #Iteration 1 v. 4
@@ -57,12 +58,12 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 timme|1 timme||
 |Dokumentation|Påbörja mjukvaruarkitekur|Klart|1 timme|1 timme||
-|Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Påbörjat|2 timmar|1 timme||
-|Implementation|Nya fält/information till användare|Klart|1 timme|2 timmar|[möte v. 5](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
+|Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Påbörjat|2 timmar|1.5 timme||
+|Implementation|Nya fält/information till användare|Påbörjat|1 timme|2 timmar|[möte v. 5](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
 |Implementation|Utbildningar t användare|Klart|3 timmar|2 timmar|[1.14](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Implementation|Seeds/Faker t systemet|Påbörjat|1 timme|0.5 timme||
+|Implementation|Seeds/Faker t systemet|Klart|1 timme|0.5 timme||
 |Implementation|Statistik-cms|Ej påbörjat|5 timmar||[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Implementation|Skapa ny Statistik|Ej påbörjat|4 timmar||[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|2 timmar|0.5 timme|
 |Dokumentation|Dela ut krav v 7|Ej påbörjat|1 timme|||
-|**Sammanlagt**|||**20 timmar**|**7 timmar**|
+|**Sammanlagt**|||**20 timmar**|**7.5 timmar**|
