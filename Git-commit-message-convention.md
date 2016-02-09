@@ -15,3 +15,4 @@ Enkel beskrivning av vad commiten handlar om. Lägg även gärna till en beskriv
 * **refactor:** Refaktorering av kod. Lägger varken till ny funktionalitet eller bugfix
 * **test:** Lägger till tester som fattas
 * **design:** Ändringar i CSS eller andra saker som endast påverkar utseendet av applikationen
+* **git:** Ängringar i .gitignore eller merge-conflicts fix
