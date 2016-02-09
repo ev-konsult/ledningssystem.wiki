@@ -35,8 +35,8 @@
 |Studera|SASS|Löpande|(6 h)|-||
 |Studera|Bootstrap|Löpande|(6 h)|(3 h)||
 |Design|Brainstorm interaktion|Klart|1 h|1 h||
-|Design|High-fidelity prototype|Pågående|9 h|10 h||
-|Möte|Grupp|Klart|3 h|2 h||
+|Design|High-fidelity prototype|Pågående|10 h|8 h||
+|Möte|Grupp|Klart|2 h|2 h||
 |Möte|Front-end|Klart|-|1 h||
 |Möte|Peer-review|Ej påbörjat|1 h|1 h||
 |Möte|Presentation|Ej påbörjat|3 h|3 h||
