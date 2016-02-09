@@ -58,7 +58,7 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 timme|1 timme||
 |Dokumentation|Påbörja mjukvaruarkitekur|Klart|1 timme|1 timme||
-|Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Påbörjat|2 timmar|1.5 timme||
+|Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Påbörjat|2 timmar|2 timme||
 |Implementation|Nya fält/information till användare|Påbörjat|1 timme|2 timmar|[möte v. 5](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
 |Implementation|Utbildningar t användare|Klart|3 timmar|2 timmar|[1.14](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Implementation|Seeds/Faker t systemet|Klart|1 timme|0.5 timme||
