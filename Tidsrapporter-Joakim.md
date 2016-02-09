@@ -40,6 +40,6 @@
 |Möte|Front-end|Klart|-|1 h||
 |Möte|Peer-review|Ej påbörjat|1 h|1 h||
 |Möte|Presentation|Ej påbörjat|3 h|3 h||
-|Möte|Kundmöte|Ej påbörjat|2 h|-||
+|Möte|Kundmöte|Ej påbörjat|2 h|1 h||
 |**Sammanlagt**|||**20 h**|**15 (22) h**||
 |…|…|…|…|…|…|
