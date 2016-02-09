@@ -67,3 +67,5 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|2 timmar|0.5 timme|
 |Dokumentation|Dela ut krav v 7|Ej påbörjat|1 timme|||
 |**Sammanlagt**|||**20 timmar**|**7.5 timmar**|
+
+Under veckans gång har det varit viktigt för mig att komma in i implementationen utav koden. Jag har därför bevakat Kristoffers och Alex arbete och flikat in där jag kände att jag kunde bidra. 
