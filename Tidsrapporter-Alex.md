@@ -39,4 +39,16 @@ Den här veckan har jag jobbat mindre än planerat. Implementation av nyhets-CMS
 |Tester        |Nyhets-CMS|Klart|4 timmar |3 timmar ||
 |Presentationer|Titta på andra gruppers presentationer|Klart|2 timmar| 3 timmar |
 |**Sammanlagt**|||**27.5 timmar**|**25 timmar**|
-|…|…|…|…|…|       
+|…|…|…|…|…| 
+
+## Vecka 6
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|------|----|-------|------|----------:|----------:|
+|-|Implementation|Nya fält/information till användare|Klart|2 timmar| 2.5 timmar|
+| - | Möte |Handledningsmöte| Klart |0.5 timmar| 0.5 timmar |
+|-| Implementation |Utbildningar till användare|Påbörjat|5 timmar| 2 timmar |
+|-| Implementation |Kontaktperson för användare |Ej påbörjat|2 timmar| |
+|1.6 - Skapa ny statistik | Implementering | Jobba med skapande av statistik | Ej påbörjat |6 timmar|  |
+|1.7 - Statistik CMS | Implementering | Jobba med statistik-CMS | Ej påbörjat |4 timmar||
+|1.7 - Statistik CMS|Testning|Klart|3 timmar||
+|**Sammanlagt**|||**20 timmar**||      
