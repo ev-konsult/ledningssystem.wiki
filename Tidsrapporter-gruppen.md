@@ -33,7 +33,7 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 # Iteration 3 v. 6
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |----|-------|------|----------:|----------:|
-|Möte|Handledning|Ej påbörjat|1 timme|1 timme|
-|Dokumentation|Påbörja mjukvaruarkitekur/systemdesign|Ej påbörjat|2 timmar| timme|
-|Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Ej påbörjat|2 timmar| timme|
-|Sammanlagt|||5 timmar| timmar|
+|Möte|Handledning|Klart|1 timme|1 timme|
+|Dokumentation|Påbörja mjukvaruarkitekur/systemdesign|Klart|2 timmar|1 timme|
+|Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Påbörjat|2 timmar|1 timme|
+|Sammanlagt|||5 timmar|3 timmar|
