@@ -45,3 +45,17 @@
 |Front-End|Lokal installation|Klart|-|1 h||
 |**Sammanlagt**|||**20 h**|**19 (22) h**||
 |…|…|…|…|…|…|
+
+#Iteration 3 v. 6
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Klart|1 h|1 h||
+|Studera|Ruby on Rails|Löpande|(16 h)|-||
+|Studera|SASS|Löpande|(6 h)|-||
+|Studera|Bootstrap|Löpande|(6 h)|-||
+|Front-End|Implementering - Login|Pågående|4 h|3 h||
+|Front-End|Implementering - Layout/skelett|Ej påbörjat|10 h|-||
+|Möte|Peer-review|Ej påbörjat|1 h|1 h||
+|Möte|Presentation|Ej påbörjat|2 h|2 h||
+|**Sammanlagt**|||**20 h**|**19 (22) h**||
+|…|…|…|…|…|…|
