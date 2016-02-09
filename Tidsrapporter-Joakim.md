@@ -42,5 +42,5 @@
 |Möte|Presentation|Ej påbörjat|2 h|2 h||
 |Möte|Kundmöte|Ej påbörjat|2 h|1 h||
 |Front-End|Lokal installation|Klart|-|1 h||
-|**Sammanlagt**|||**20 h**|**15 (22) h**||
+|**Sammanlagt**|||**20 h**|**19 (22) h**||
 |…|…|…|…|…|…|
