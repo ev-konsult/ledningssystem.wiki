@@ -12,8 +12,7 @@ Min främsta uppgift jag har är att planera veckans arbete utefter iterationern
 Jag måste också se till att gruppen träffas vid flera tillfällen i veckan. Och så att alla i gruppen har kommit lika långt i projektet så att inte till exempel backend kommer för långt fram jämfört med frontend.
 Jag hoppar också in som extra hjälp om detta behövs vi någon specifik uppgift.
 
-#Iteration 1 v. 4
-**Inception**
+#Iteration 1 v. 4 **Inception**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|0.5 timme|1 timme||
@@ -36,8 +35,7 @@ Jag hoppar också in som extra hjälp om detta behövs vi någon specifik uppgif
 Denna veckan var det mycket arbete med dokumentationen och att komma igång med projektet med kundmöte osv. Därför blev de 5 planerade timmarna till implementation bort prioriterat. Istället fokuserade jag på att få det mesta utav dokumentationen färdigställt och att tilldela veckans, och nästa veckas uppgifter till mina arbetskamrater.
 
 
-#Iteration 2 v. 5
-**Inception**
+#Iteration 2 v. 5 **Inception**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 timme| 0.75 timme||
@@ -55,8 +53,7 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Möte|Kundmöte|Klart|2.5 timmar|3 timmar||
 |**Sammanlagt**|||**20 timmar**|**21.25 timmar**|
 
-#Iteration 3 v. 6
-**Elaboration**
+#Iteration 3 v. 6 **Elaboration**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 timme|1 timme||
@@ -73,5 +70,4 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 
 Under veckans gång har det varit viktigt för mig att komma in i implementationen utav koden. Jag har därför bevakat Kristoffers och Alex arbete och flikat in där jag kände att jag kunde bidra. 
 
-#Iteration 4 v. 7
-**Elaboration**
+#Iteration 4 v. 7 **Elaboration**
