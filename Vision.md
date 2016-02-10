@@ -12,10 +12,10 @@ Små till medelstora företag i Nybro och Kalmar, mindre än 200 personer räkna
 
 ###Intressenter
 Eva Vinrot kommer använda applikationen som en prototyp för att visa sina kunder ett webbaserat ledningsystem.
-Evas kunder, då de kommer använda sig utav liknande system.
+Evas kunder räknas också som intressenter då de kommer använda sig utav liknande system.
 
 ###Konkurrerade system
-Det finns en del konkurrerande ledningssystem. Bland annat system gjorda utav AM system, Canea och ADD Systems. 
+Det finns en del konkurrerande ledningssystem. Bland annat system gjorda utav AM system, Canea och ADD Systems. Dock ahr dessa system inte det som Eva önskar att ta fram till sina kunder, deras system kostar också för mycket för Evas kunder som är små företag.
 
 ###Tekniker
 Systemet skall skrivas i Ruby med ramverket On Rails. På frontend används bootstrap som css-ramverk och lite jQuery för att hjälpa till med animationerna
