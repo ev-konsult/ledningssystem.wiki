@@ -54,9 +54,11 @@ Denna vecka var tanken att jag huvudsakligen skulle jobba med "kom ihåg mig"-fu
 |-|Implementation|Nya fält/information till användare|Klart|2 timmar| 2.5 timmar|
 |-|Testning|Nya fält/information till användare|Klart|2 timmar| 3.5 timmar|
 | - | Möte |Handledningsmöte| Klart |0.5 timmar| 0.5 timmar |
-|-| Implementation |Utbildningar till användare|Påbörjat|5 timmar| 2 timmar |
-|-| Implementation |Kontaktperson för användare |Ej påbörjat|2 timmar| |
+|-| Implementation |Utbildningar till användare|Klart|5 timmar| 2 timmar |
+|-| Implementation |Kontaktperson för användare |Klart|2 timmar| 5.5 timmar (!) |
 |1.6 - Skapa ny statistik | Implementering | Jobba med skapande av statistik | Ej påbörjat |6 timmar|  |
 |1.7 - Statistik CMS | Implementering | Jobba med statistik-CMS | Ej påbörjat |4 timmar||
 |1.7 - Statistik CMS|Testning|Klart|3 timmar||
 |**Sammanlagt**|||**20 timmar**||
+
+Hade lite problem med att få till kontaktpersonen på ett snyggt sätt. Det var svårt att få valideringen att fungera bra med nästlade resurser, men det löste sig till sist.
