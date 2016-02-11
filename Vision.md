@@ -29,3 +29,5 @@ Systemet skall skrivas i Ruby med ramverket On Rails. På frontend används boot
     - läsa statistik och nyheter om företaget
 4. Administrationsrättigheter
 5. Skräddarsytt-system
+
+Godkänt utav Eva Vinrot ![Signatur](blob:https//drive.google.com/7869b82c-69dc-4a42-841a-f31738103523)
