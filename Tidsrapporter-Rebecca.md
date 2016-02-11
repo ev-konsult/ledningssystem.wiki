@@ -62,7 +62,7 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Dokumentation|Feedback från review|Klart|1 timme|1 timme||
 |Implementation|Ny information till användare, validering|Påbörjat|1 timme|3 timmar|[möte v. 5](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
 |Implementation|Nya tester validering|Klart|1 timme|1 timme||
-|Implementation|Utbildningar t användare|Påbörjat|3 timmar|2 timmar|[2.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Implementation|Utbildningar t användare|Påbörjat|3 timmar|3 timmar|[2.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Implementation|Seeds/Faker t systemet|Klart|1 timme|1 timme||
 |Implementation|Statistik-cms|Ej påbörjat|4 timmar||[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|1 timmar|1 timme|
