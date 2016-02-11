@@ -2,7 +2,7 @@
 |Iteration(vecka)|Skattad tid|Verklig tid|
 |----|-------|------|
 |1 (v.4)|20 h|20,5 h|
-|2 (v.5)|20 h|-|
+|2 (v.5)|20 h|20 h|
 |3 (v.5)|20 h|-|
 |Sammanlagt||**20,5 h**|
 
@@ -32,16 +32,17 @@ Har inte riktigt kunnat lägga tiden på det som var tänkt utan blir att lägga
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h|1 h||
-|Möte|Kundmöte|Klart|2 h|0,5 h||
+|Möte|Kundmöte|Klart|2 h|1 h||
+|Möte|Gruppmöte|Klart|1 h|1 h||
 |Dokumentation|Baskrav|Klart|1 h|1 h||
 |Dokumentation|Kravspecifikation|Klart|1 h|1 h||
-|Studera|[Ruby Tutorial](https://www.railstutorial.org/book)|Påbörjat|3 h|-||
-|Studera|SASS|Löpande|3 h| -||
-|Design|Gör admingränssnitt i UXPin|Pågår|3 h| 3 h||
-|Design|Prototyping (skissar med papper och penna)|Pågår|3 h| 2 h||
-|Dokument|Domänmodellering|Klart|1 h| 0,5 h||
+|Studera|[Ruby Tutorial](https://www.railstutorial.org/book)|Löpande|3 h|3 h||
+|Studera|SASS|Löpande|3 h| 3 h||
+|Design|Gör admingränssnitt i UXPin|Klart|3 h| 3 h||
+|Design|Prototyping (skissar med papper och penna)|Klart|2 h| 2 h||
+|Dokument|Domänmodellering|Klart|1 h| 1 h||
 |Dokumentation|Egen tidsrapport V.5|Påbörjad |1 h| 1 h||
-|**Sammanlagt**|||**20 h**|**- h**||
+|**Sammanlagt**|||**20 h**|**18 h**||
 |…|…|…|…|…|…|
 Andra veckan var till en början fortfarande lite otydlig gällande vad exakt jag skulle göra egentligen. Men kom överens med Joakim att jag skulle skissa på admingränssnittet till applikationen. Detta gjorde jag med papper och penna samt i molnbaserade programmet UXPin.
 Efter lite övning i programmet upptäckte jag att det var väldigt användningsfullt gällande design för att ha som prototyp.
