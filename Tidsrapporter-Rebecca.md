@@ -74,10 +74,11 @@ Under veckans gång har det varit viktigt för mig att komma in i implementation
 #Iteration 4 v. 7 **Elaboration**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Möte|Handledning|Ej påbörjat|1 timme| timme||
-|Front-end|Hjälpa till och uppdatera mig om designen|Ej påbörjat|1 timmar|1timme|
-|Dokumentation|Rutiner för testning|Ej påbörjat|2 timmar| timmar||
-|Dokumentation|Peer Review|Ej påbörjat|2 timmar| timmar||
-|Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Ej påbörjat|2 timmar| timmar||
-|Implementation|Statistik-cms|Ej påbörjat|10 timmar| timmar|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Påbörjat|4 timmar| timmar||
+|Möte|Handledning|Ej påbörjat|1 h| h||
+|Front-end|Hjälpa till och uppdatera mig om designen|Ej påbörjat|1 h| h|
+|Dokumentation|Rutiner för testning|Ej påbörjat|2 h| h||
+|Dokumentation|Peer Review|Ej påbörjat|2 h| h||
+|Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Ej påbörjat|2 h| h||
+|Implementation|Statistik-cms|Ej påbörjat|10 h| h|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Påbörjat|4 h| h||
+|**Sammanlagt**|||**20 h**|** h**|
