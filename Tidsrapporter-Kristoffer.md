@@ -55,6 +55,7 @@ Denna vecka var tanken att jag huvudsakligen skulle jobba med "kom ihåg mig"-fu
 |-|Testning|Nya fält/information till användare|Klart|2 timmar| 3.5 timmar|
 | - | Möte |Handledningsmöte| Klart |0.5 timmar| 0.5 timmar |
 |-| Implementation |Utbildningar till användare|Klart|5 timmar| 2 timmar |
+|-| Buggfix |Valideringsbugg i ajaxformuläret för utbildningar|Klart|1 timme| 2.5 timmar |
 |-| Implementation |Kontaktperson för användare |Klart|2 timmar| 5.5 timmar (!) |
 |1.6 - Skapa ny statistik | Implementering | Jobba med skapande av statistik | Ej påbörjat |6 timmar|  |
 |1.7 - Statistik CMS | Implementering | Jobba med statistik-CMS | Ej påbörjat |4 timmar||
