@@ -1,1 +1,0 @@
-Godkänt utav Eva Vinrot ![Signatur](blob:https%3A//drive.google.com/7869b82c-69dc-4a42-841a-f31738103523)
