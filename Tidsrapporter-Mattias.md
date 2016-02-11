@@ -37,15 +37,14 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 |----|-------|--------|------|----------:|----------:|
 ||Möte|Handledning|Klart|1 timme|1 timme|
 ||Implementation|Städning av inloggningskod och förbättringar|Klart|2 timmar| 1.5 timmar|
-||Egen tid|Vidarebefordra uppgifter till kund, och diskussion med kund|Klart|1.5 timme||
-||Dokumentation|Tidsrapport|Påbörjat|1 timme||
-||Dokumentation|Kravlista(länk och förbättring)|Ej påbörjat| 1 timme||
+||Egen tid|Vidarebefordra uppgifter till kund, och diskussion med kund|Klart|1.5 timme|1 timme|
+||Dokumentation|Tidsrapport|Påbörjat|1 timme| 1 timme|
+||Dokumentation|Kravlista(länk och förbättring)|påbörjat| 1 timme||
 ||Dokumentation|Påbörja mjukvaruarkitektur/systemdesign|Klart|2 timmar|1 timme|
 ||Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Klart|2 timmar|3 timmar|
 ||Implementation|Användarens utbildningar|Klart|2 timmar|3 timmar|
 ||Implementation|Användarens information|Klart|2 timmar|2.5 timmar|
 ||Implementation|Validering och tester för utbildningsformulär|Klart|2 timmar|2.5 timmar|
 
-|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
-
+||Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 ||         |       | **Totalt**  | timmar | timmar  |
