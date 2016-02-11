@@ -35,15 +35,15 @@ En "issue" har också lämnats in på att "fokusera på inloggningsformuläret",
 ||Skapa ny Statistik|[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Alex|Nya fält/information till användare|Se [mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
 ||Utbildningar t användare|Se [mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
-||Statistik-cms|[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Statistik-cms|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||Skapa ny Statistik|[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Mattias|Nya fält/information till användare|Se [mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
 ||Utbildningar t användare|Se [mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
-||Statistik-cms|[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Statistik-cms|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||Skapa ny Statistik|[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Joakim|Design för inloggningssidan|[2.1](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Joakim|Design för inloggningssidan|[3.1](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||Design för layouten|[2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-||(EXTRA) Design för administrationsverktyg|[2.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||(EXTRA) Design för administrationsverktyg|[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||(EXTRA) fokusera på inloggningsformuläret|Issue 1.|
 |Martin|Design för inloggningssidan|[2.1](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||Design för layouten|[2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
