@@ -46,8 +46,8 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Dokumentation|Kravspecifikationen fylls på|Klart|1 timme|0.5 timme||
 |Dokumentation|Risklista fylls på|Klart|0.5 timme| 1 timme||
 |Dokumentation|Domänmodell UML färdigställs|Klar|1 timme|0.5 timme||
-|Dokumentation|Peer Review|Ej påbörjat|2 timmar|3 timmar||
-|Presentation|Skapa en presentation|Påbörjat|4 timmar|3 timmar||
+|Dokumentation|Peer Review|Klart|2 timmar|3 timmar||
+|Presentation|Skapa en presentation|Klart|4 timmar|3 timmar||
 |Presentation|Kolla presentationer|Klart|2 timmar|3 timmar||
 |Dokumentation|Dela ut krav v 6|Klart|0.5 timmar|1 timme||
 |Möte|Kundmöte|Klart|2.5 timmar|3 timmar||
@@ -66,11 +66,18 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Implementation|Seeds/Faker t systemet|Klart|1 timme|1 timme||
 |Implementation|Statistik-cms|Ej påbörjat|4 timmar||[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|1 timmar|1 timme|
-|Dokumentation|Dela ut krav v7|Ej påbörjat|2 timmar|||
-|Dokumentation|Planera v7|Ej påbörjat|1 timme|||
-|Dokumentation|Tidsrapport för v7|Klart|1 timme| timme||
+|Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Påbörjat|4 timmar|2 timmar||
 |**Sammanlagt**|||**20 timmar**|**15 timmar**|
 
-Under veckans gång har det varit viktigt för mig att komma in i implementationen utav koden. Jag har därför bevakat Kristoffers och Alex arbete och flikat in där jag kände att jag kunde bidra. På fredagen satte jag mig tillsammans med Alex och Mattias och påbörjade statistik-funktionen
+Under veckans gång har det varit viktigt för mig att komma in i implementationen utav koden. Jag har därför bevakat Kristoffers och Alex arbete och flikat in där jag kände att jag kunde bidra. På fredagen satte jag mig tillsammans med Alex och Mattias och påbörjade statistik-funktionen.
 
 #Iteration 4 v. 7 **Elaboration**
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Ej påbörjat|1 timme| timme||
+|Front-end|Hjälpa till och uppdatera mig om designen|Ej påbörjat|1 timmar|1timme|
+|Dokumentation|Rutiner för testning|Ej påbörjat|2 timmar| timmar||
+|Dokumentation|Peer Review|Ej påbörjat|2 timmar| timmar||
+|Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Ej påbörjat|2 timmar| timmar||
+|Implementation|Statistik-cms|Ej påbörjat|10 timmar| timmar|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Påbörjat|4 timmar| timmar||
