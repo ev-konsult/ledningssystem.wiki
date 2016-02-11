@@ -30,20 +30,22 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Presentation|Förberedelse för presentation|Klart|4 timmar|4.5 timmar|
 ||Peer review|Jobba med peer reviewn|Klart|2 timmar|2 timmar|
 ||Presentation| Presentera och kolla på presentation|Klart|2 timmar|3 Timmar|
-||         |       | **Totalt**  |22 timmar|24.5 timmar|
+||Implementation|Bootstrap och css/scss|Klart|2 timmar|1.5 timmar|
+||         |       | **Totalt**  |22 timmar|26 timmar|
 ## Vecka 6
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |----|-------|--------|------|----------:|----------:|
 ||Möte|Handledning|Klart|1 timme|1 timme|
-||Möte|Kundmöte|Ej Påbörjat|2 timmar||
-||Implementation|Städning av inloggningskod och förbättringar|Pågår|2 timmar||
-||Egen tid|Vidarebefordra uppgifter till kund, och diskussion med kund|Påbörjat|1.5 timme||
+||Implementation|Städning av inloggningskod och förbättringar|Klart|2 timmar| 1.5 timmar|
+||Egen tid|Vidarebefordra uppgifter till kund, och diskussion med kund|Klart|1.5 timme||
 ||Dokumentation|Tidsrapport|Påbörjat|1 timme||
 ||Dokumentation|Kravlista(länk och förbättring)|Ej påbörjat| 1 timme||
-||Dokumentation|Påbörja mjukvaruarkitektur/systemdesign|Ej påbörjat|2 timmar| timme|
-||Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Ej påbörjat|2 timmar| timme|
+||Dokumentation|Påbörja mjukvaruarkitektur/systemdesign|Klart|2 timmar|1 timme|
+||Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Klart|2 timmar|3 timmar|
 ||Implementation|Användarens utbildningar|Klart|2 timmar|3 timmar|
 ||Implementation|Användarens information|Klart|2 timmar|2.5 timmar|
+||Implementation|Validering och tester för utbildningsformulär|Klart|2 timmar|2.5 timmar|
+
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 
 ||         |       | **Totalt**  | timmar | timmar  |
