@@ -15,8 +15,6 @@ Här är en bild som visar hur arkitekturen ser ut i Ruby on Rails:
 ![Rails MVC](http://i.imgur.com/xkqYfOf.png)
 
 Gems bla bla bla. "Under construction"
-Gems som vi använder oss av i applikationen:
-
 |Gem|Namn|
 |----|-------|--------|------|----------:|----------:|
 |gem|'bootstrap-sass', '~> 3.3.6'|
