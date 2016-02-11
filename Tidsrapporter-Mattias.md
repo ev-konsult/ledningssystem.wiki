@@ -44,7 +44,7 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Klart|2 timmar|3 timmar|
 ||Implementation|Användarens utbildningar|Klart|2 timmar|3 timmar|
 ||Implementation|Användarens information|Klart|2 timmar|2.5 timmar|
-||Implementation|Validering och tester för utbildningsformulär|Klart|2 timmar|2.5 timmar|
+||Implementation|Validering och grundläggande tester för utbildningsformulär även grundläggande tester för kontaktperson |Klart|2 timmar|2.5 timmar|
 ||Implementation|Seeds/faker|Klart|1 timme|0.5 timmar|
 ||Front-end|Hjälpa till med design|Ej påbörjad|2 timmar||
 ||         |       | **Totalt**  |18.5 timmar | timmar  |
