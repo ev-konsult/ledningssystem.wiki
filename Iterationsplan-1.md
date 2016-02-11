@@ -24,9 +24,9 @@ Förutom dessa uppgifter har uppdragstagarna sina specifika uppgifter för sin r
 |Rebecca| Dela ut krav |-|
 ||Dokmunetation(Risklista, kravspec., tidsrapporter, iterationsplan, projektplan)||
 |Kristoffer|Inloggningssystem|[1.1](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-||Administrations verkytg|[1.4](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Alex|Påbörja Nyhets-cms|[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Mattias|Städa  inloggnings-formulär|2.1|
+||Administrations verkytg|[1.3](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Alex|Påbörja Nyhets-cms|[1.4](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Mattias|Städa  inloggnings-formulär|1.1|
 |Joakim| Studera om RoR |-|
 || Skissa gränssnittsprototyp |-|
 ||Skriva use-cases|-|
