@@ -13,3 +13,10 @@ En ytterligare fördel är testning av applikationen. Det är lätt att skriva o
 Här är en bild som visar hur arkitekturen ser ut i Ruby on Rails:
   
 ![Rails MVC](http://i.imgur.com/xkqYfOf.png)
+
+Gems bla bla bla. "Under construction"
+Gems som vi använder oss av i applikationen:
+gem 'bootstrap-sass', '~> 3.3.6'
+gem 'faker', '1.6.1'
+gem 'tinymce-rails'
+gem 'puma',           '2.11.1'
