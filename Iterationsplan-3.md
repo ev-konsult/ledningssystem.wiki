@@ -2,10 +2,10 @@
 |Uppgift|Krav|Status|
 | -------------:| ------------:|-------:|
 | Handledningsmöte | - |Klart|
-| Peer review skickas in| - |Ej påbörjat|
-| Påbörja mjukvaruarkitekur/systemdesign | - |Ej påbörjat|
-| Uppdatera dok. (projektplan, risker, krav, tester osv) | - |Ej påbörjat|
-| Skicka in material t kursledning | - |Ej påbörjat|
+| Peer review skickas in| - |Klart|
+| Påbörja mjukvaruarkitekur/systemdesign | - |Klart|
+| Uppdatera dok. (projektplan, risker, krav, tester osv) | - |Klart|
+| Skicka in material t kursledning | - |Klart|
 
 
 ###Fokus
