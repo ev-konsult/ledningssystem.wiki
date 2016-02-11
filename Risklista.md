@@ -1,7 +1,7 @@
 ##Top 5
 |Risk|Krav|Riskfaktor|Påverkan|Åtgärd|Ansvarig|Status|Datum|
 |---|----|----|----|---|---|---|----|
-|Gems|Alla tredje-parts-krav, problem inom gruppen|5|3|Inte förlita oss på Gems|Tekniska ansvariga|Kontinuerlig|2016-02-02|
+|Gems|Alla tredje-parts-krav, problem inom gruppen|5|3|Inte förlita oss på Gems(mer info mjukvaruarkitektur...)|Tekniska ansvariga|Kontinuerlig|2016-02-02|
 |Komplexitet|Alla|6|8|En funktionalitet i taget|Scrum-master|Kontinuerlig|2016-02-02|
 |Kunden|Alla|6|10|Hålla kontakten|Kundansvariga|Kontinuerlig|2016-02-02|
 
