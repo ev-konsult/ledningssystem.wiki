@@ -59,17 +59,18 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Möte|Handledning|Klart|1 timme|1 timme||
 |Dokumentation|Påbörja mjukvaruarkitekur|Klart|1 timme|1 timme||
 |Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Klart|2 timmar|3 timmar||
-|Dokumentation|Feedback från review|Klart|0.5 timme|1 timme||
+|Dokumentation|Feedback från review|Klart|1 timme|1 timme||
 |Implementation|Ny information till användare, validering|Påbörjat|1 timme|3 timmar|[möte v. 5](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)|
 |Implementation|Nya tester validering|Klart|1 timme|1 timme||
-|Implementation|Utbildningar t användare|Påbörjat|3 timmar|1 timmar|[2.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Implementation|Seeds/Faker t systemet|Klart|1 timme|0.5 timme||
-|Implementation|Statistik-cms|Ej påbörjat|5 timmar||[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Implementation|Skapa ny Statistik|Ej påbörjat|4 timmar||[1.6](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|2 timmar|1 timme|
-|Dokumentation|Dela ut krav v 7|Ej påbörjat|1 timme|||
-|**Sammanlagt**|||**21 timmar**|**18.5 timmar**|
+|Implementation|Utbildningar t användare|Påbörjat|3 timmar|2 timmar|[2.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Implementation|Seeds/Faker t systemet|Klart|1 timme|1 timme||
+|Implementation|Statistik-cms|Ej påbörjat|4 timmar||[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|1 timmar|1 timme|
+|Dokumentation|Dela ut krav v7|Ej påbörjat|2 timmar|||
+|Dokumentation|Planera v7|Ej påbörjat|1 timme|||
+|Dokumentation|Tidsrapport för v7|Klart|1 timme| timme||
+|**Sammanlagt**|||**20 timmar**|**15 timmar**|
 
-Under veckans gång har det varit viktigt för mig att komma in i implementationen utav koden. Jag har därför bevakat Kristoffers och Alex arbete och flikat in där jag kände att jag kunde bidra. 
+Under veckans gång har det varit viktigt för mig att komma in i implementationen utav koden. Jag har därför bevakat Kristoffers och Alex arbete och flikat in där jag kände att jag kunde bidra. På fredagen satte jag mig tillsammans med Alex och Mattias och påbörjade statistik-funktionen
 
 #Iteration 4 v. 7 **Elaboration**
