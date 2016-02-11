@@ -62,4 +62,4 @@ Denna vecka var tanken att jag huvudsakligen skulle jobba med "kom ihåg mig"-fu
 |1.7 - Statistik CMS|Testning|Klart|3 timmar||
 |**Sammanlagt**|||**20 timmar**||
 
-Hade lite problem med att få till kontaktpersonen på ett snyggt sätt. Det var svårt att få valideringen att fungera bra med nästlade resurser, men det löste sig till sist.
+Hade lite problem med att få till kontaktpersonen på ett snyggt sätt. Det var svårt att få valideringen att fungera bra med nästlade resurser, men det löste sig till sist. Stötte på ett problem med valideringen i formuläret för utbildningar. Jag hade gjort det som ett AJAX-formulär och en bugg uppstod där fel JavaScript exekverades vid valideringsfel. En del tid har lagts på att försöka fixa det.
