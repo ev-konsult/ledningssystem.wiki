@@ -45,5 +45,7 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Implementation|Användarens utbildningar|Klart|2 timmar|3 timmar|
 ||Implementation|Användarens information|Klart|2 timmar|2.5 timmar|
 ||Implementation|Validering och tester för utbildningsformulär|Klart|2 timmar|2.5 timmar|
+||Implementation|Seeds/faker|Klart|1 timme|0.5 timmar|
 ||Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
-||         |       | **Totalt**  |16.5 timmar | timmar  |
+||Front-end|Hjälpa till med design|Ej påbörjad|2 timmar||
+||         |       | **Totalt**  |18.5 timmar | timmar  |
