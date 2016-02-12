@@ -56,9 +56,9 @@ Nästa vecka är det tänkt att lägga mycket tid på implementation utav CSS oc
 |Möte|Gruppmöte|Klart|2 h| 2 h||
 |Studera|[Ruby Tutorial](https://www.railstutorial.org/book)|Löpande|2 h| 2 h||
 |Studera|SASS|Löpande|2 h| 2 h ||
-|Implementation|CSS/JavaScript|Ej klart|12 h|-||
-|Dokumentation|Egen tidsrapport V.5|Påbörjad |1 h|-||
-|**Sammanlagt**|||**20 h**|**7 h**||
+|Implementation|CSS/JavaScript|Klart|12 h|12 h||
+|Dokumentation|Egen tidsrapport V.5|Klart |1 h|1 h||
+|**Sammanlagt**|||**20 h**|**20 h**||
 |…|…|…|…|…|…|
 Inget kundmöte denna veckan.
 
