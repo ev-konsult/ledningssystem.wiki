@@ -52,11 +52,11 @@
 |Möte|Handledning|Klart|1 h|1 h||
 |Studera|Ruby on Rails|Löpande|(16 h)|-||
 |Studera|SASS|Löpande|(6 h)|-||
-|Studera|Bootstrap|Löpande|(6 h)|-||
-|Front-End|Layout/styling - Login|Klart|4 h|5.5 h||
-|Front-End|Layout(skelett) - System|Ej påbörjat|6 h|-||
-|Front-End|Styling - Dashboard|Ej påbörjat|5 h|-||
+|Studera|Bootstrap|Löpande|(6 h)|(3 h)||
+|Front-End|Layout/styling - Login|Klart|4 h|6 h||
+|Front-End|Layout(skelett) - System|Klart|6 h|8 h||
+|Front-End|Styling - Dashboard|Pågående|5 h|2 h||
 |Möte|Peer-review|Ej påbörjat|1 h|1 h||
 |Möte|Presentation|Ej påbörjat|2 h|2 h||
-|**Sammanlagt**|||**20 h**|**19 (22) h**||
+|**Sammanlagt**|||**20 h**|**20 (23) h**||
 |…|…|…|…|…|…|
