@@ -64,10 +64,12 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Implementation|Nya tester validering|Klart|1 timme|1 timme||
 |Implementation|Utbildningar t användare|Påbörjat|3 timmar|3 timmar|[2.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Implementation|Seeds/Faker t systemet|Klart|1 timme|1 timme||
-|Implementation|Statistik-cms|Ej påbörjat|4 timmar||[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|1 timmar|1 timme|
-|Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Påbörjat|4 timmar|2 timmar||
-|**Sammanlagt**|||**20 timmar**|**15 timmar**|
+|Implementation|Satistik|Ej påbörjat|4 timmar||[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Implementation|Kalender|Påbörjat|2 timmar||[2.3](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Implementation|Merge-konfilkt|Klart|Oväntat|2 timmar|2 timmar|
+|Front-end|Hjälpa till och uppdatera mig om designen|Kalrt|1 timmar|1 timme|
+|Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Klart|2 timmar|2 timmar||
+|**Sammanlagt**|||**20 timmar**|**19 timmar**|
 
 Under veckans gång har det varit viktigt för mig att komma in i implementationen utav koden. Jag har därför bevakat Kristoffers och Alex arbete och flikat in där jag kände att jag kunde bidra. På fredagen satte jag mig tillsammans med Alex och Mattias och påbörjade statistik-funktionen.
 
