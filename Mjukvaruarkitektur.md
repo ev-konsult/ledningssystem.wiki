@@ -20,5 +20,5 @@ Gems bla bla bla. "Under construction"
 | ---- |:-------------:| -----:|-----:|-----:|
 | gem  |'bootstrap-sass', '~> 3.3.6'| HTML/CSS/JS-ramverk för frontend | https://github.com/twbs/bootstrap-sass | 
 | gem  |'faker', '1.6.1'| Random "fake" användare i databasen| https://github.com/stympy/faker |
-| gem  |'tinymce-rails'| | https://github.com/spohlenz/tinymce-rails |
+| gem  |'tinymce-rails'| Texteditor | https://github.com/spohlenz/tinymce-rails |
 | gem  |'puma',           '2.11.1'| Server | https://github.com/puma/puma | 
