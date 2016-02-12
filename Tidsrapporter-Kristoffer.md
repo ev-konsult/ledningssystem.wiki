@@ -68,3 +68,13 @@ Denna vecka var tanken att jag huvudsakligen skulle jobba med "kom ihåg mig"-fu
 Hade lite problem med att få till kontaktpersonen på ett snyggt sätt. Det var svårt att få valideringen att fungera bra med nästlade resurser, men det löste sig till sist. Stötte på ett problem med valideringen i formuläret för utbildningar. Jag hade gjort det som ett AJAX-formulär och en bugg uppstod där fel JavaScript exekverades vid valideringsfel. En del tid har lagts på att försöka fixa det.
 
 Tanken var att vi skulle komma igång med statistiken denna vecka. Det var en del som behövde ändras och fixas med användarna, så tiden gick åt till detta istället, och statistiken skjuts till en kommande iteration.
+
+## Vecka 7
+
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|------|----|-------|------|----------:|----------:|
+|-|Möte|Handledning|Ej påbörjat|1 timme| |
+|-|Möte|Kundmöte|Ej påbörjat|2 timmar| |
+|1.7 - Uppgifts-CMS|Implementation|Implementation av uppgifter (tasks)|Ej påbörjat|9 timmar| |
+|1.7 - Uppgifts-CMS|Testning|Testning av uppgifter (tasks)|Ej påbörjat|8 timmar| |
+|**Sammanlagt**|||**20 timmar**|**20.5 timmar**|
