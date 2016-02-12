@@ -3,7 +3,8 @@
 |----|-------|------|
 |1 (v.4)|20 timmar|20.5 timmar|
 |2 (v.5)|20 timmar| 19.5 timmar|
-|Sammanlagt||**40 timmar**|
+|3 (v.6)|20 timmar| 20.5 timmar|
+|Sammanlagt||**60.5 timmar**|
 
 Jag delar ansvar över tekniken på backend med Alex. Det innebär att jag huvudsakligen jobbar med Ruby och skriver kod på serversidan. Jag har också ansvar över testerna. Det innebär att jag ser till så att arbetsflödet med tester fungerar så smidigt som möjligt, och håller ett extra öga på applikationens testsvit.
 
