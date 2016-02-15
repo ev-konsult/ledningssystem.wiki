@@ -61,7 +61,7 @@ Den här veckan hade vi tänkt påbörja ett CMS för statistik. Det fick dock l
 ## Vecka 6
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
-|-|Implementation|Uppgifts-cms|Påbörjad|3 timmar |3 timmar |
+|-|Implementation|Uppgifts-cms|Påbörjad|3 timmar |3.5 timmar |
 ||Implementation|Översättning vid felmeddelande|Klart|1 timme |1 timme |
 |**Sammanlagt**|||**27.5 timmar**|**25 timmar**|
 |…|…|…|…|…| 
