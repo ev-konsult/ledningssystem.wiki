@@ -56,9 +56,25 @@ Nästa vecka är det tänkt att lägga mycket tid på implementation utav CSS oc
 |Möte|Gruppmöte|Klart|2 h| 2 h||
 |Studera|[Ruby Tutorial](https://www.railstutorial.org/book)|Löpande|2 h| 2 h||
 |Studera|SASS|Löpande|2 h| 2 h ||
-|Implementation|CSS/JavaScript|Klart|12 h|12 h||
+|Implementation|CSS/JavaScript|Klart|12 h|6 h||
+|Felsökning|Problem med Git/GitHub|Klart|- h|6 h||
 |Dokumentation|Egen tidsrapport V.5|Klart |1 h|1 h||
 |**Sammanlagt**|||**20 h**|**20 h**||
 |…|…|…|…|…|…|
-Inget kundmöte denna veckan.
+Denna veckan försökte vi komma fram till vilken template vi skulle använda för applikationen. Det var svårare är tänkt. det ändrades några gånger. Men nu verkar det vara löst. 
+Jag hade mycket problem med GitHub och det tog många timmar innan det var löst och jag kunde inte arbeta så länge jag inte kunde skicka upp mitt arbete dit, tanken är ju att göra commits ofta under utvecklingens gång. Det var heller inget kundmöte denna veckan.
+
+##_Iterationer 3_ _Vecka 7_
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Klart|1 h| -||
+|Möte|Gruppmöte|Klart|2 h| -||
+|Studera|[Ruby Tutorial](https://www.railstutorial.org/book)|Löpande|2 h| -||
+|Studera|SASS|Löpande|2 h| - ||
+|Implementation|CSS/JavaScript|Klart|12 h|-||
+|Dokumentation|Egen tidsrapport V.5|Klart |1 h|-||
+|**Sammanlagt**|||**20 h**|**-**||
+|…|…|…|…|…|…|
+
+
 
