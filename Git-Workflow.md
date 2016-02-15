@@ -28,6 +28,11 @@ Vi har skapat en organisation som kallas för ev-konsult med ett centralt reposi
     git pull upstream master
 ```
 
+Se även till att din utvecklings-databas är uppdaterad med senaste datat. seeds.rb kan ha ändrats, men det speglas inte i din databas!
+```sh
+   rake db:reset
+```
+
 ### När du är klar med en ändring
 **1.** Se till att alla nya filer är med
 ```sh
