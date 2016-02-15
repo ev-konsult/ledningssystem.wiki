@@ -45,10 +45,14 @@ Den här veckan har jag jobbat mindre än planerat. Implementation av nyhets-CMS
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
 |-|Implementation|Nya fält/information till användare|Klart|2 timmar| 2.5 timmar|
+|-|Testning|Nya fält/information till användare|Klart|2 timmar|3.5 timmar |
 | - | Möte |Handledningsmöte| Klart |0.5 timmar| 0.5 timmar |
-|-| Implementation |Utbildningar till användare|Påbörjat|5 timmar| 2 timmar |
-|-| Implementation |Kontaktperson för användare |Ej påbörjat|2 timmar| |
+|-| Implementation |Utbildningar till användare|Påbörjat|5 timmar| 3 timmar |
+|-| Implementation |Kontaktperson för användare |Ej påbörjat|2 timmar| 5.5 timmar |
 |1.6 - Skapa ny statistik | Implementering | Jobba med skapande av statistik | Ej påbörjat |6 timmar|  |
 |1.7 - Statistik CMS | Implementering | Jobba med statistik-CMS | Ej påbörjat |4 timmar||
-|1.7 - Statistik CMS|Testning|Klart|3 timmar||
-|**Sammanlagt**|||**20 timmar**||      
+|1.7 - Statistik CMS|Testning|Ej påbörat |3 timmar||
+|-|Dokumentation|Tidsrapport etc|Klart| 1 timme | 1 timme| 
+|2.3|Implementation|Kalender, fixat merge-conflicts osv|Klart| Oplanerat| 2 timmar|
+|**Sammanlagt**|||**20 timmar**|**18 timmar**|
+Den här veckan hade vi tänkt påbörja ett CMS för statistik. Det fick dock läggas på is på grund av oväntade problem. Först strulade Active Record när vi skulle byta namn på ContactPeople till ContactPerson. På något sätt så döptes inte tabellen i databasen om. Sedan har det varit mycket fix med versionshantering på grund av merge-konflikter.      
