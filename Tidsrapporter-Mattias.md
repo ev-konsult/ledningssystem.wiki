@@ -62,4 +62,4 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Implementation|Uppgifts-cms|Klart|3 timmar |3.5 timmar |
 ||Implementation|Översättning vid felmeddelande|Klart|1 timme |1 timme |
 ||Front-end|Hjälpa till med design|Ej påbörjad|2 timmar||
-||         |       | **Totalt**  | timmar |11.15 timmar  |
+||         |       | **Totalt**  | timmar| timmar|
