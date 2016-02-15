@@ -2,7 +2,6 @@
 |Uppgift|Status|
 | -------------:|:-------|
 | Handledningsmöte |Ej påbörjat|
-| Skicka tekniskdokumentation t Emil |Ej påbörjat|
 | Kundmöte |Ej påbörjat|
 | Skicka material t referentgrupp |Ej påbörjat|
 | Uppdatera dok. (projektplan, risker, krav, tester osv) | Ej påbörjat |
