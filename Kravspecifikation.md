@@ -39,6 +39,7 @@
 |3.6|Design för arkivsida|Klart|Baskrav|Medel|2.2|
 |3.7|Design för lista med meddelanden|Klart|Baskrav|Hög|2.9|
 |3.8|Navigering|Ej påbörjat|Baskrav|Hög|Inga beroenden|
+|3.9|Översättning|Påbörjad|Baskrav|Hög|Inga beroenden|
 
 ### 4. Säkerhets krav
 |ID|Krav|Status|Referenser|Testbart|Prio.|Beroenden|
