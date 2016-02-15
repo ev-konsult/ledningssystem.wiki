@@ -55,13 +55,13 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ## Vecka 6
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |----|-------|--------|------|----------:|----------:|
-|    |Möte   |Handledning|Klart|1 timme|Sjuk   |
-||Teknik |Research och beslut om teknik|Klart|1 timme|2 timmar|
-||Möte|Kundmöte|Klart|1 timme|2.5 timmar|
-||Egen tid|Inläsning på ledningssystem|Klart|1 timme|1 timme|
-||Egen tid|Inläsning på Iso-standarder|Klart|1 timme|1 timme|
-||Dokumentation|Egen tidsrapport|Klart|0.5 timme|0.5 timme|
-||Dokumentation|Vision och risklista| Klart|3 timmar|2.5 timmar|
-||Dokumentation|Kravlista| Klart| 1 timme| 1 timme |
-||Implementation| Genomgång av kod| Klart| 1 timmar |45 minuter|
+|    |Möte   |Handledning|Klart|1 timme|1 timme|
+||Möte|Kundmöte|Ej påbörjat|1 timme||
+||Egen tid||Klart|1 timme||
+||Egen tid||Klart|1 timme||
+||Dokumentation|Egen tidsrapport|Påbörjat|1 timme|0.5 timme|
+||Dokumentation|| |3 timmar||
+||Dokumentation|| | 1 timme||
+||Implementation|| |1 timmar |
+||Front-end|Hjälpa till med design|Ej påbörjad|2 timmar||
 ||         |       | **Totalt**  | timmar |11.15 timmar  |
