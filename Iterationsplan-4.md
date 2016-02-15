@@ -18,11 +18,11 @@ Fokus denna veckan ligger, enligt projektuppgifter på kursens webbplats, på te
 | -------------| ------------|-------|
 |Rebecca|Dokumentation, planering|-|
 ||Presentation|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-||Uppgfits-cms|[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Kristoffer|Uppgfits-cms|[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Alex|Uppgfits-cms|[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Uppgifts-cms|[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Kristoffer|Uppgifts-cms|[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Alex|Uppgifts-cms|[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Mattias|Presentation|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-||Uppgfits-cms|[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Uppgifts-cms|[1.7](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Joakim|Administrationssida|[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||Dashborad|[3.4, 3.5, 3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||(EXTRA) Bekräftelse vid tex borttagning|[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
