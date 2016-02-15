@@ -38,8 +38,8 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Möte|Handledning|Klart|1 timme|1 timme|
 ||Implementation|Städning av inloggningskod och förbättringar|Klart|2 timmar|1.5 timmar|
 ||Egen tid|Vidarebefordra uppgifter till kund, och diskussion med kund|Klart|1.5 timme|1 timme|
-||Dokumentation|Tidsrapport|Påbörjat|1 timme|1 timme|
-||Dokumentation|Kravlista(länk och förbättring)|påbörjat|1 timme||
+||Dokumentation|Tidsrapport|Klart|1 timme|1 timme|
+||Dokumentation|Kravlista(länk och förbättring)|Klart|1 timme|2 timmar |
 ||Dokumentation|Påbörja mjukvaruarkitektur/systemdesign|Klart|2 timmar|1 timme|
 ||Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Klart|2 timmar|3 timmar|
 ||Implementation|Användarens utbildningar|Klart|2 timmar|3 timmar|
@@ -48,7 +48,7 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Implementation|(*)Kalender och påbörjande av tasks|Klart|1 timme|2.5 timmar|
 ||Implementation|Seeds/faker|Klart|1 timme|0.5 timmar|
 ||Dokumentation|Uppdaterat dokumentation|Klart|0.5 timmar|1 timme|
-||         |       | **Totalt**  |21 timmar | timmar 21 |
+||         |       | **Totalt**  |20 timmar | timmar 23 |
 
 * Fick problem med github, och merge conflicts. Fick ta bort och börja om detta förstörde mycket arbete..
 
