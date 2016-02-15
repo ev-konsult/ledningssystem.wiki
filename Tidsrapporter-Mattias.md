@@ -57,11 +57,8 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 |----|-------|--------|------|----------:|----------:|
 |    |Möte   |Handledning|Klart|1 timme|1 timme|
 ||Möte|Kundmöte|Ej påbörjat|1 timme||
-||Egen tid||Klart|1 timme||
-||Egen tid||Klart|1 timme||
-||Dokumentation|Egen tidsrapport|Påbörjat|1 timme|0.5 timme|
-||Dokumentation|| |3 timmar||
-||Dokumentation|| | 1 timme||
-||Implementation|Uppgifts-cms|Påbörjad|3 timmar |1 timmar |
+||Presentation|Skapa presentation|Ej påbörjat|2 timmar||
+||Dokumentation|Egen tidsrapport|Påbörjat|1 timme|1 timme|
+||Implementation|Uppgifts-cms|Klart|3 timmar |3.5 timmar |
 ||Front-end|Hjälpa till med design|Ej påbörjad|2 timmar||
 ||         |       | **Totalt**  | timmar |11.15 timmar  |
