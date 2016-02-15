@@ -14,11 +14,12 @@ Här är en bild som visar hur arkitekturen ser ut i Ruby on Rails:
   
 ![Rails MVC](http://i.imgur.com/xkqYfOf.png)
 
-Gems bla bla bla. "Under construction"
+Gems som vi använder oss av i vårt projekt.
 
 | Gem  | Namn  | Användning  | GitHub  |
 | ---- |:-------------:| -----:|-----:|-----:|
 | gem  |'bootstrap-sass', '~> 3.3.6'| HTML/CSS/JS-ramverk för frontend | https://github.com/twbs/bootstrap-sass | 
 | gem  |'faker', '1.6.1'| Random "fake" användare i databasen| https://github.com/stympy/faker |
 | gem  |'tinymce-rails'| Texteditor | https://github.com/spohlenz/tinymce-rails |
-| gem  |'puma',           '2.11.1'| Server | https://github.com/puma/puma | 
+| gem  |'puma',           '2.11.1'| Server |https://github.com/puma/puma | 
+| gem  |'simple_calendar', "~> 2.0"| Server |https://github.com/excid3/simple_calendar| 
