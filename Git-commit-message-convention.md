@@ -1,7 +1,13 @@
 ## Commit message convention
 För att få en bra överblick över vad vi har gjort och hur projektet växer fram bör vi från och med nu följa en tydlig konvention för våra commits. Meddelanden skrivs alltid på engelska. Comitta ofta! Mallen för detta är:
 ```bash
-    type: message
+    git commit -am "type: message"
+```
+
+Om ni har suttit och kodat tillsammans vid samma dator, lägg till vilka som har varit med i meddelandet.
+Exempel:  
+```bash
+   git commit -am "feat w/@ad222kr, @mj223dg: Started implementation of the news CMS. Can add and remove articles"
 ```
 
 ### Type  
