@@ -81,6 +81,8 @@ Under veckans gång har det varit viktigt för mig att komma in i implementation
 |Dokumentation|Rutiner för testning|Ej påbörjat|2 h| h||
 |Dokumentation|Peer Review|Ej påbörjat|2 h| h||
 |Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Ej påbörjat|2 h| h||
-|Implementation|Statistik-cms|Ej påbörjat|9 h| h|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Påbörjat|3 h| h||
+|Implementation|Uppgifts-cms|Ej påbörjat|6 h| h|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Presentation|Skapa presentation|Påbörjat|2 h| h||
+|Presentation|Kolla på presentationer|Påbörjat|2 h| h||
+|Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Påbörjat|2 h| h||
 |**Sammanlagt**|||**20 h**|** h**|
