@@ -45,4 +45,5 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 |Möte|Handledning|Ej påbörjat|1 h| h|
 |Möte|Kundmöte|Ej påbörjat|1 h| h|
 |Dokumentation|Rutin för tester|Ej påbörjat|1 h| h|
-|Sammanlagt|||3 timmar| timmar|
+|Presentation|Kolla presentationer|Ej påbörjat|2 h| h|
+|Sammanlagt|||5 timmar| timmar|
