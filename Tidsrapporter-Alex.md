@@ -44,6 +44,7 @@ Den här veckan har jag jobbat mindre än planerat. Implementation av nyhets-CMS
 ## Vecka 6
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
+|-|Implementation|Uppgifts-cms|Påbörjad|3 timmar |1 timmar |
 |-|Implementation|Nya fält/information till användare|Klart|2 timmar| 2.5 timmar|
 |-|Testning|Nya fält/information till användare|Klart|2 timmar|3.5 timmar |
 | - | Möte |Handledningsmöte| Klart |0.5 timmar| 0.5 timmar |
@@ -55,4 +56,11 @@ Den här veckan har jag jobbat mindre än planerat. Implementation av nyhets-CMS
 |-|Dokumentation|Tidsrapport etc|Klart| 1 timme | 1 timme| 
 |2.3|Implementation|Kalender, fixat merge-conflicts osv|Klart| Oplanerat| 2 timmar|
 |**Sammanlagt**|||**20 timmar**|**18 timmar**|
-Den här veckan hade vi tänkt påbörja ett CMS för statistik. Det fick dock läggas på is på grund av oväntade problem. Först strulade Active Record när vi skulle byta namn på ContactPeople till ContactPerson. På något sätt så döptes inte tabellen i databasen om. Sedan har det varit mycket fix med versionshantering på grund av merge-konflikter.      
+Den här veckan hade vi tänkt påbörja ett CMS för statistik. Det fick dock läggas på is på grund av oväntade problem. Först strulade Active Record när vi skulle byta namn på ContactPeople till ContactPerson. På något sätt så döptes inte tabellen i databasen om. Sedan har det varit mycket fix med versionshantering på grund av merge-konflikter.     
+
+## Vecka 6
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|------|----|-------|------|----------:|----------:|
+|-|Implementation|Uppgifts-cms|Påbörjad|3 timmar |1 timmar |
+|**Sammanlagt**|||**27.5 timmar**|**25 timmar**|
+|…|…|…|…|…| 
