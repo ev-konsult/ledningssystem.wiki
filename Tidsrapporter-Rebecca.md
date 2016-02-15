@@ -76,13 +76,18 @@ Under veckans gång har det varit viktigt för mig att komma in i implementation
 #Iteration 4 v. 7 **Elaboration**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Möte|Handledning|Ej påbörjat|1 h| h||
-|Front-end|Hjälpa till och uppdatera mig om designen|Ej påbörjat|1 h| h|
+|Möte|Handledning|Klart|1h| 1h||
+|Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|1 h| 0.5h|
 |Dokumentation|Rutiner för testning|Ej påbörjat|2 h| h||
 |Dokumentation|Peer Review|Ej påbörjat|2 h| h||
-|Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Ej påbörjat|2 h| h||
-|Implementation|Uppgifts-cms|Ej påbörjat|6 h| h|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Påbörjat|2 h| 0.5h||
+|Implementation|Uppgifts-cms|Påbörjat|6 h| 3.5h|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Skapa ny modell "Task", migrera db|Klart|↑Uppgifts-cms| 1.5h||
+||Uppdatera seeds|Klart|↑Uppgifts-cms| 0.5h||
+||Validering för ny modell|Klart|↑Uppgifts-cms| 0.5h||
+||Skriva nya tester för "Task"|Klart|↑Uppgifts-cms| 0.5h||
+||Eng->sv i vyn|Klart|↑Uppgifts-cms| 0.5h||
 |Presentation|Skapa presentation|Påbörjat|2 h| h||
 |Presentation|Kolla på presentationer|Påbörjat|2 h| h||
 |Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Påbörjat|2 h| h||
-|**Sammanlagt**|||**20 h**|** h**|
+|**Sammanlagt**|||**20 h**|**5.5 h**|
