@@ -45,6 +45,23 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Implementation|Användarens utbildningar|Klart|2 timmar|3 timmar|
 ||Implementation|Användarens information|Klart|2 timmar|2.5 timmar|
 ||Implementation|Validering och grundläggande tester för utbildningsformulär även grundläggande tester för kontaktperson |Klart|2 timmar|3 timmar|
+||Implementation|(*)Kalender och påbörjande av tasks|Klart|1 timme|2.5 timmar|
 ||Implementation|Seeds/faker|Klart|1 timme|0.5 timmar|
-||Front-end|Hjälpa till med design|Ej påbörjad|2 timmar||
-||         |       | **Totalt**  |19 timmar | timmar  |
+||Dokumentation|Uppdaterat dokumentation|Klart|0.5 timmar|1 timme|
+||         |       | **Totalt**  |21 timmar | timmar 21 |
+
+* Fick problem med github, och merge conflicts. Fick ta bort och börja om detta förstörde mycket arbete..
+
+## Vecka 6
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|----|-------|--------|------|----------:|----------:|
+|    |Möte   |Handledning|Klart|1 timme|Sjuk   |
+||Teknik |Research och beslut om teknik|Klart|1 timme|2 timmar|
+||Möte|Kundmöte|Klart|1 timme|2.5 timmar|
+||Egen tid|Inläsning på ledningssystem|Klart|1 timme|1 timme|
+||Egen tid|Inläsning på Iso-standarder|Klart|1 timme|1 timme|
+||Dokumentation|Egen tidsrapport|Klart|0.5 timme|0.5 timme|
+||Dokumentation|Vision och risklista| Klart|3 timmar|2.5 timmar|
+||Dokumentation|Kravlista| Klart| 1 timme| 1 timme |
+||Implementation| Genomgång av kod| Klart| 1 timmar |45 minuter|
+||         |       | **Totalt**  | timmar |11.15 timmar  |
