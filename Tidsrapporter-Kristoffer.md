@@ -75,7 +75,7 @@ Tanken var att vi skulle komma igång med statistiken denna vecka. Det var en de
 |------|----|-------|------|----------:|----------:|
 |-|Möte|Handledning|Klart|0.5 timme| |
 |-|Möte|Kundmöte|Ej påbörjat|2 timmar| |
-|1.7 - Uppgifts-CMS|Implementation|Implementation av uppgifter (tasks)|Påbörjat|9 timmar|3.5 timmar|
+|1.7 - Uppgifts-CMS|Implementation|Implementation av uppgifter (tasks)|Påbörjat|9 timmar|6.5 timmar|
 |1.7 - Uppgifts-CMS|Testning|Testning av uppgifter (tasks)|Ej påbörjat|8 timmar| |
 |-|Buggfix|Fix med översättning/lokalisering|Klar|Spontant|1 timme|
 |**Sammanlagt**|||**20 timmar**|**20.5 timmar**|
