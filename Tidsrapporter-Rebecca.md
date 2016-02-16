@@ -92,4 +92,4 @@ Under veckans gång har det varit viktigt för mig att komma in i implementation
 |Presentation|Skapa presentation|Påbörjat|2 h| 2 h||
 |Presentation|Kolla på presentationer|Påbörjat|2 h| h||
 |Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Påbörjat|2 h| h||
-|**Sammanlagt**|||**20 h**|**6.5 h**|
+|**Sammanlagt**|||**20 h**|**8.5 h**|
