@@ -78,7 +78,7 @@ Under veckans gång har det varit viktigt för mig att komma in i implementation
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1h| 1h||
 |Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|1 h| 0.5h|
-|Dokumentation|Rutiner för testning|Ej påbörjat|2 h| h||
+|Dokumentation|Rutiner för testning|Ej påbörjat|2 h| h|0.5h|
 |Dokumentation|Peer Review|Ej påbörjat|2 h| h||
 |Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Påbörjat|2 h| 0.5h||
 |Implementation|Uppgifts-cms|Påbörjat|6 h| 3.5h|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
@@ -87,6 +87,7 @@ Under veckans gång har det varit viktigt för mig att komma in i implementation
 ||Validering för ny modell|Klart|↑Uppgifts-cms| 0.5h||
 ||Skriva nya tester för "Task"|Klart|↑Uppgifts-cms| 0.5h||
 ||Eng->sv i vyn|Klart|↑Uppgifts-cms| 0.5h||
+|Design, implementation|Fungerande logout-knapp|Klart|Oväntat|0.5h||
 |Presentation|Skapa presentation|Påbörjat|2 h| h||
 |Presentation|Kolla på presentationer|Påbörjat|2 h| h||
 |Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Påbörjat|2 h| h||
