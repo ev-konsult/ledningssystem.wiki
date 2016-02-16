@@ -77,9 +77,10 @@ Under veckans gång har det varit viktigt för mig att komma in i implementation
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1h| 1h||
+|Möte|Kundmöte|Ej påbörjat|2 h| h||
 |Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|1 h| 0.5h|
-|Dokumentation|Rutiner för testning|Ej påbörjat|2 h| h|0.5h|
-|Dokumentation|Peer Review|Ej påbörjat|2 h| h||
+|Dokumentation|Rutiner för testning|Klart|1 h| 0.5h||
+|Dokumentation|Peer Review|Ej påbörjat|1 h| h||
 |Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Påbörjat|2 h| 0.5h||
 |Implementation|Uppgifts-cms|Påbörjat|6 h| 3.5h|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||Skapa ny modell "Task", migrera db|Klart|↑Uppgifts-cms| 1.5h||
@@ -91,4 +92,4 @@ Under veckans gång har det varit viktigt för mig att komma in i implementation
 |Presentation|Skapa presentation|Påbörjat|2 h| h||
 |Presentation|Kolla på presentationer|Påbörjat|2 h| h||
 |Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Påbörjat|2 h| h||
-|**Sammanlagt**|||**20 h**|**5.5 h**|
+|**Sammanlagt**|||**20 h**|**6.5 h**|
