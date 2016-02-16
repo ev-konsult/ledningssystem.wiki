@@ -3,9 +3,9 @@ _Här skrivs alla uppgifter Rebecca varit med på under iterationerna._
 |Iteration(vecka)|Skattad tid|Verklig tid|
 |----|-------|------|
 |1 (v.4)|20 timmar|20 timmar|
-|2 (v.5)|20 timmar|21.25 timmar|
+|2 (v.5)|20 timmar|21.5 timmar|
 |3 (v.6)|20 timmar|19 timmar|
-|Sammanlagt||**60.25 timmar**|
+|Sammanlagt||**60.5 timmar**|
 
 Min främsta uppgift jag har är att planera veckans arbete utefter iterationerna, på så sätt kan jag fördela upp arbetetsuppgifter till mina arbetskamrater.
 Ännu en viktig uppgift jag har är att se till att all dokumentation utförs korrekt. Jag är ansvarig för att se till att alla mina gruppmedlemmar utför deras till delade uppgifter och att dem försöker få in deras 20 timmars arbete i veckan. 
@@ -41,7 +41,7 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Möte|Handledning|Klart|1 timme| 0.75 timme||
 |Dokumentation|Dela ut krav|Klar|2 timme|2 timmar||
 |Dokumentation|Färdigställa egen tidsrapport|Påbörjat|1 timme|1.25 timme||
-|Dokumentation|Färdigställa visionen|Klar|1 timme| 1.25 timme||
+|Dokumentation|Färdigställa visionen|Klar|1 timme| 1.5 timme||
 |Dokumentation|Projektplanen fylls på|Klart|0.5 timme|1 timme||
 |Dokumentation|Kravspecifikationen fylls på|Klart|1 timme|0.5 timme||
 |Dokumentation|Risklista fylls på|Klart|0.5 timme| 1 timme||
@@ -51,7 +51,7 @@ Denna veckan var det mycket arbete med dokumentationen och att komma igång med 
 |Presentation|Kolla presentationer|Klart|2 timmar|3 timmar||
 |Dokumentation|Dela ut krav v 6|Klart|0.5 timmar|1 timme||
 |Möte|Kundmöte|Klart|2.5 timmar|3 timmar||
-|**Sammanlagt**|||**20 timmar**|**21.25 timmar**|
+|**Sammanlagt**|||**20 timmar**|**21.5 timmar**|
 
 #Iteration 3 v. 6 **Elaboration**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
