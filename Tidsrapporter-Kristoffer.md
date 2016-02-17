@@ -80,4 +80,5 @@ Tanken var att vi skulle komma igång med statistiken denna vecka. Det var en de
 |1.7 - Uppgifts-CMS|Testning|Testning av uppgifter (tasks)|Ej påbörjat|8 timmar| |
 |-|Buggfix|Fix med översättning/lokalisering|Klar|Spontant|1 timme|
 |-|Fix|Fix med navigering/routes|Klar|Spontant|1 timme|
+|-|Publicering|Löste problem med statiska resurser på heroku|Klar|Spontant|1.5 timme|
 |**Sammanlagt**|||**20 timmar**|**20.5 timmar**|
