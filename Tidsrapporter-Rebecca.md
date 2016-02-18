@@ -77,19 +77,20 @@ Under veckans gång har det varit viktigt för mig att komma in i implementation
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1h| 1h||
-|Möte|Kundmöte|Ej påbörjat|2 h| h||
-|Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|1 h| 0.5h|
-|Dokumentation|Rutiner för testning|Klart|1 h| 0.5h||
-|Dokumentation|Peer Review|Ej påbörjat|1 h| h||
-|Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Påbörjat|2 h| 0.5h||
-|Implementation|Uppgifts-cms|Påbörjat|6 h| 3.5h|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-||Skapa ny modell "Task", migrera db|Klart|↑Uppgifts-cms| 1.5h||
+|Möte|Kundmöte|Klart|2 h|2 h||
+|Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|1 h| 1 h|
+|Dokumentation|Rutiner för testning|Klart|1 h| 1h||
+|Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Klart|2 h| 1h||
+|Implementation|Uppgifts-cms|Påbörjat|7 h| 4h|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Skapa ny modell "Task", migrera db|Klart|↑Uppgifts-cms| 2h||
 ||Uppdatera seeds|Klart|↑Uppgifts-cms| 0.5h||
 ||Validering för ny modell|Klart|↑Uppgifts-cms| 0.5h||
 ||Skriva nya tester för "Task"|Klart|↑Uppgifts-cms| 0.5h||
 ||Eng->sv i vyn|Klart|↑Uppgifts-cms| 0.5h||
-|Design, implementation|Fungerande logout-knapp|Klart|Oväntat|0.5h||
-|Presentation|Skapa presentation|Påbörjat|2 h| 2 h||
+|Design, implementation|Fungerande logout-knapp|Klart|Oväntat|1h||
+|Presentation|Skapa presentation|Klart|2 h| 4 h||
 |Presentation|Kolla på presentationer|Påbörjat|2 h| h||
 |Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Påbörjat|2 h| h||
-|**Sammanlagt**|||**20 h**|**8.5 h**|
+|**Sammanlagt**|||**20 h**|**15 h**|
+
+Denna veckan har jag varit tvungen att lägga mer tid på den kursen som jag går samtisigt som denna. Därför har timmarna denna veckan blivit något mindre än vanligt. Men implementationen går jättebra och det är så roligt med par-programmering.
