@@ -1,12 +1,12 @@
 ##Iteration 3 **Elaboration**
 |Uppgift|Status|
 | -------------:|:-------|
-| Handledningsmöte |Ej påbörjat|
-| Kundmöte |Ej påbörjat|
-| Skicka material t referentgrupp |Ej påbörjat|
-| Uppdatera dok. (projektplan, risker, krav, tester osv) | Ej påbörjat |
-| Skriva rutin för tester | Ej påbörjat |
-| Presentation | Ej påbörjat |
+| Handledningsmöte |Klart|
+| Kundmöte |Klart|
+| Skicka material t referentgrupp |Klart|
+| Uppdatera dok. (projektplan, risker, krav, tester osv) | Klart|
+| Skriva rutin för tester | Klart|
+| Presentation | Klart|
 
 ###Fokus
 Fokus denna veckan ligger, enligt projektuppgifter på kursens webbplats, på testdokumentationen. Men då vi redan kommit in i vårt arbetsflömde med tester och testdokumentation väljer vi att fokusera på implementationen utav systemet. Front-end har börjat komma ikapp back-end och så vill vi att det ska ligga resten utav projektets veckor. Efter denna veckan börjar Construction-fasen och då väljer vi att redan nu börja implementera de hög-prioriterade kraven. Vi har redan bockat av 4 utav våra 9 baskrav. Vi har då bara 3 st hög-prioriterade baskrav kvar. Så om vi fokuserar att få uppgifts-funktionalliteten påbörjad, och kanske färdig, denna veckan ligger vi väldigt bra till i planeringen. Front-end ska fortsätta arbeta med css på de sidorna vi har, och börja lägga in mer javascript för de olika funktionerna.
