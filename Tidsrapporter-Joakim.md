@@ -60,3 +60,21 @@
 |Möte|Presentation|Ej påbörjat|2 h|2 h||
 |**Sammanlagt**|||**20 h**|**20 (23) h**||
 |…|…|…|…|…|…|
+
+#Iteration 4 v. 7
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Klart|1 h|1 h||
+|Studera|Ruby on Rails|Löpande|(16 h)|-||
+|Studera|SASS|Löpande|(6 h)|-||
+|Studera|Bootstrap|Löpande|(6 h)|-||
+|Front-End|Styling: ikon för profilbild|Klart|1 h|1.5 h||
+|Front-End|Styling: meny user|Pågående|5 h|3 h||
+|Front-End|Fix: Skilj på admin och user|Pågående|5 h|2 h||
+|Buggfix|Issue: Sidmenyns responsiva bugg|Klart|1 h|0.5 h||
+|Buggfix|Issue: Togglemenyn försvinner vid touch|Pågående|2 h|-||
+|Möte|Kundmöte|Ej påbörjat|2 h|-||
+|Möte|Peer-review|Ej påbörjat|1 h|-||
+|Möte|Presentation|Ej påbörjat|2 h|-||
+|**Sammanlagt**|||**20 h**|**20 (23) h**||
+|…|…|…|…|…|…|
