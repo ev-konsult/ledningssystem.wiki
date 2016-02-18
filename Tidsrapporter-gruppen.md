@@ -1,4 +1,12 @@
 Här samlas rapporter över arbetad tid för hela gruppen per iteration.
+# Sammanlagd tid för hela gruppen
+|Vecka|Rebecca|Kristoffer|Alex|Mattias|Joakim|Martin|
+|---|-------------:| ------------:|-------:|-------------:| ------------:|-------:|
+|4|20h|20.5h|11h|11.5h|15h|20.5|
+|5|21.5h|19.5h|20h|26h|19h|20|
+|6|19h|20.5h|18h|23h|20h|20|
+|Sammanlagt|för|hela|gruppen|...|...|**295.5**|
+|...|...|...|...|...|...|...|
 
 # Iteration 0 (uppstart) v. 3
 | Task           | Spenderad tid i timmar | Datum |
@@ -42,8 +50,16 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 # Iteration 4 v. 7
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |----|-------|------|----------:|----------:|
-|Möte|Handledning|Ej påbörjat|1 h| h|
-|Möte|Kundmöte|Ej påbörjat|1 h| h|
+|Möte|Handledning|Klart|1 h| h|
+|Möte|Kundmöte|Klart|1 h| h|
 |Dokumentation|Rutin för tester|Ej påbörjat|1 h| h|
 |Presentation|Kolla presentationer|Ej påbörjat|2 h| h|
 |Sammanlagt|||5 timmar| timmar|
+
+# Iteration 5 v. 8
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|----|-------|------|----------:|----------:|
+|Möte|Handledning|Ej påbörjat|1 h| h|
+|Möte|Kundmöte|Ej påbörjat|1 h| h|
+|Dokumentation|Peer review|Ej påbörjat|1 h| h|
+|Sammanlagt|||3 timmar| timmar|
