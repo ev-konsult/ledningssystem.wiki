@@ -2,6 +2,7 @@
 |Uppgift|Status|
 | -------------:|:-------|
 | Handledningsmöte |Ej påbörjat|
+| Kundmöte |Ej påbörjat|
 | Peer review |Ej påbörjat|
 | Uppdatera dok m. feedback |Ej påbörjat|
 | Uppdatera tester |Ej påbörjat|
