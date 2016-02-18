@@ -79,7 +79,7 @@ Under veckans gång har det varit viktigt för mig att komma in i implementation
 |Möte|Handledning|Klart|1h| 1h||
 |Möte|Kundmöte|Klart|2 h|2 h||
 |Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|1 h| 1 h|
-|Dokumentation|Rutiner för testning|Klart|1 h| 1h||
+|Dokumentation|Rutiner för testning|Klart|1 h| 0.5h||
 |Dokumentation|Uppdatera dok. (projektplan, risker, krav, tester osv)|Klart|2 h| 1h||
 |Implementation|Uppgifts-cms|Påbörjat|7 h| 4h|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||Skapa ny modell "Task", migrera db|Klart|↑Uppgifts-cms| 2h||
@@ -90,7 +90,7 @@ Under veckans gång har det varit viktigt för mig att komma in i implementation
 |Design, implementation|Fungerande logout-knapp|Klart|Oväntat|1h||
 |Presentation|Skapa presentation|Klart|2 h| 4 h||
 |Presentation|Kolla på presentationer|Påbörjat|2 h| h||
-|Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Påbörjat|2 h| h||
-|**Sammanlagt**|||**20 h**|**15 h**|
+|Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Påbörjat|2 h| 2h||
+|**Sammanlagt**|||**20 h**|**16.5 h**|
 
 Denna veckan har jag varit tvungen att lägga mer tid på den kursen som jag går samtisigt som denna. Därför har timmarna denna veckan blivit något mindre än vanligt. Men implementationen går jättebra och det är så roligt med par-programmering.
