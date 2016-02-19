@@ -77,7 +77,7 @@ Tanken var att vi skulle komma igång med statistiken denna vecka. Det var en de
 |-|Möte|Kundmöte|Deltog ej|2 timmar|-|
 |1.7 - Uppgifts-CMS|Implementation|Implementation av uppgifter (tasks)|Påbörjat|9 timmar|7.5 timmar|
 |1.7 - Uppgifts-CMS|Implementation|jQuery-sök av användare när man lägger till task|Klart|Spontant|2 timmar|
-|1.7 - Uppgifts-CMS|Testning|Testning av uppgifter (tasks)|Ej påbörjat|8 timmar| |
+|1.7 - Uppgifts-CMS|Testning|Testning av uppgifter (tasks)|Ej påbörjat|8 timmar| 2.5 timmar |
 |-|Buggfix|Fix med översättning/lokalisering|Klar|Spontant|1 timme|
 |-|Fix|Fix med navigering/routes|Klar|Spontant|1 timme|
 |-|Fix|Fixat issues med flashmeddelanden|Klar|Spontant|1 timme|
