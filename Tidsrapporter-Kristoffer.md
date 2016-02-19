@@ -76,10 +76,12 @@ Tanken var att vi skulle komma igång med statistiken denna vecka. Det var en de
 |-|Möte|Handledning|Klart|0.5 timme|0.5 timme|
 |-|Möte|Kundmöte|Deltog ej|2 timmar|-|
 |1.7 - Uppgifts-CMS|Implementation|Implementation av uppgifter (tasks)|Påbörjat|9 timmar|7.5 timmar|
-|1.7 - Uppgifts-CMS|Implementation|jQuery-sök av användare när man lägger till task|Klart|Spontant|2 timmar|
-|1.7 - Uppgifts-CMS|Testning|Testning av uppgifter (tasks)|Ej påbörjat|8 timmar| 2.5 timmar |
+|1.7 - Uppgifts-CMS|Implementation|jQuery-sök av användare när man lägger till task|Klart|Spontant|3.5 timmar|
+|1.7 - Uppgifts-CMS|Testning|Testning av uppgifter (tasks)|Ej påbörjat|8 timmar| 3.5 timmar |
 |-|Buggfix|Fix med översättning/lokalisering|Klar|Spontant|1 timme|
 |-|Fix|Fix med navigering/routes|Klar|Spontant|1 timme|
 |-|Fix|Fixat issues med flashmeddelanden|Klar|Spontant|1 timme|
 |-|Publicering|Löste problem med statiska resurser på heroku|Klar|Spontant|1.5 timme|
 |**Sammanlagt**|||**20 timmar**|**20.5 timmar**|
+
+Under denna iteration har jag framförallt jobbat med implementering och testning av uppgifts-modulen. Det tog en del tid, speciellt med noggrann testning, men jag fick ändå en del tid över. Jag passade på att göra en liten sökningsfunktion bland användarna när man skapar en uppgift, så att jag kunde bidra med runt 20 timmar ändå.
