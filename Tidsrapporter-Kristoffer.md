@@ -4,7 +4,8 @@
 |1 (v.4)|20 timmar|20.5 timmar|
 |2 (v.5)|20 timmar| 19.5 timmar|
 |3 (v.6)|20 timmar| 20.5 timmar|
-|Sammanlagt||**60.5 timmar**|
+|4 (v.7)|20 timmar| 19.5 timmar|
+|Sammanlagt||**80 timmar**|
 
 Jag delar ansvar över tekniken på backend med Alex. Det innebär att jag huvudsakligen jobbar med Ruby och skriver kod på serversidan. Jag har också ansvar över testerna. Det innebär att jag ser till så att arbetsflödet med tester fungerar så smidigt som möjligt, och håller ett extra öga på applikationens testsvit.
 
@@ -82,6 +83,8 @@ Tanken var att vi skulle komma igång med statistiken denna vecka. Det var en de
 |-|Fix|Fix med navigering/routes|Klar|Spontant|1 timme|
 |-|Fix|Fixat issues med flashmeddelanden|Klar|Spontant|1 timme|
 |-|Publicering|Löste problem med statiska resurser på heroku|Klar|Spontant|1.5 timme|
-|**Sammanlagt**|||**20 timmar**|**20.5 timmar**|
+|**Sammanlagt**|||**20 timmar**|**19.5 timmar**|
 
 Under denna iteration har jag framförallt jobbat med implementering och testning av uppgifts-modulen. Det tog en del tid, speciellt med noggrann testning, men jag fick ändå en del tid över. Jag passade på att göra en liten sökningsfunktion bland användarna när man skapar en uppgift, så att jag kunde bidra med runt 20 timmar ändå.
+  
+Jag missade tyvärr kundmötet, men har blivit uppdaterad om vilken feedback vi fick där. Har också lagt lite tid på att fixa buggar och små problem denna vecka, så att applikationen känns mer stabil.
