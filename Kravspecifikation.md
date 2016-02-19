@@ -27,6 +27,7 @@
 |2.8|Rapportera händelse|Ej påbörjat|Ej påbörjat|Hög|1.7|
 |2.9|Användarens meddelanden|Ej påbörjat|Ej påbörjat|Hög|1.7|
 |2.10|Signera dokument|Ej påbörjat|Ej påbörjat|Medel|2.2|
+|2.11|Kontaktperson åt användare|Klart|Klart|Medel|1.1|
 
 ### 3. Användarvänlighet och designkrav
 |ID|Krav|Status|Referenser|Prio.|Beroenden|
