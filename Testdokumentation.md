@@ -1,5 +1,21 @@
 # Enhetstester
 
+## Kontaktpersonsmodellen
+
+- Finns i filen test/models/contact_person_test.rb  
+- Körs med "rake test:models"  
+
+| Krav | Resultat | Metodnamn | Testar |
+|----|-------|---------|-----|
+| 2.11 - Kontaktperson åt användare | ✓ | emailrequired | Testar att kontaktpersoner inte kan skapas utan email |
+| 2.11 - Kontaktperson åt användare | ✓ | emailwrongformat | Testar att man inte kan skapa kontaktperson med felformatterad email |
+| 2.11 - Kontaktperson åt användare | ✓ | emailrightformat | Testar att man kan skapa kontaktperson med rätt formaterad email |
+| 2.11 - Kontaktperson åt användare | ✓ | namerequired | Testar att man inte kan skapa kontaktperson utan namn |
+| 2.11 - Kontaktperson åt användare | ✓ | namelength | Testar att man inte kan skapa ett för långt namn för kontaktpersoner |
+| 2.11 - Kontaktperson åt användare | ✓ | phonerequired | Testar att man inte kan skapa kontaktperson utan telefon |
+| 2.11 - Kontaktperson åt användare| ✓ | phonewrongformat | Testar att man inte kan skapa kontaktperson med fel formaterad telefon |
+| 2.11 - Kontaktperson åt användare | ✓ | phonerightformat | Testar att man kan skapa kontaktperson med rätt formaterad telefon |
+
 ## Användarmodellen
 
 - Finns i filen test/models/user_test.rb  
@@ -21,8 +37,8 @@
 | 1.1 - Skapa inloggningssystem | ✓ | phonerequired | Telefonnummer krävs |
 | 1.1 - Skapa inloggningssystem | ✓ | phone wrong format | Telefonnummer måste formateras som ett telefonnummer |
 | 1.1 - Skapa inloggningssystem | ✓ | phone right format | Telefonnummer kan skapas med rätt format |
-| 3.1 - Hashade lösenord till användarna | ✓ | should hash password with bcrypt | Lösenord måste hashas med bcrypt |
-| 1.4 - Administrationsgränssnitt | ✓ | search should filter result | Admin kan söka på användares namn |
+| 4.1 - Hashade lösenord till användarna | ✓ | should hash password with bcrypt | Lösenord måste hashas med bcrypt |
+| 1.3 - Administrationsverktyg | ✓ | search should filter result | Admin kan söka på användares namn |
 
 
 ## Artikelmodellen
@@ -32,25 +48,41 @@
 
 | Krav | Resultat | Metodnamn | Testar |
 |----|-------|---------|-----|
-| 1.5 - Nyhets-CMS | ✓ | create article without title, should not be valid | Artiklar kan inte skapas utan titel |
-| 1.5 - Nyhets-CMS | ✓ | create article without body, should not be valid | Artiklar kan inte skapas utan innehåll |
-| 1.5 - Nyhets-CMS | ✓ | create a valid article | Artiklar kan skapas |
-| 1.5 - Nyhets-CMS | ✓ | create an article with to long title | Artiklar med 256 tecken långa titlar kan inte skapas |
-| 1.5 - Nyhets-CMS | ✓ | create an article with to short title | Artiklar med titlar under 10 tecken kan inte skapas |
-| 1.5 - Nyhets-CMS | ✓ | create an article with to short body | Artiklar med innehåll under 10 tecken kan inte skapas |
+| 1.4 - Nyhets-CMS | ✓ | create article without title, should not be valid | Artiklar kan inte skapas utan titel |
+| 1.4 - Nyhets-CMS | ✓ | create article without body, should not be valid | Artiklar kan inte skapas utan innehåll |
+| 1.4 - Nyhets-CMS | ✓ | create a valid article | Artiklar kan skapas |
+| 1.4 - Nyhets-CMS | ✓ | create an article with to long title | Artiklar med 256 tecken långa titlar kan inte skapas |
+| 1.4 - Nyhets-CMS | ✓ | create an article with to short title | Artiklar med titlar under 10 tecken kan inte skapas |
+| 1.4 - Nyhets-CMS | ✓ | create an article with to short body | Artiklar med innehåll under 10 tecken kan inte skapas |
 
-## Artikelcontrollern
+## Taskmodellen
 
-- Finns i filen test/controllers/articles_controller_test.rb
-- Körs med "rake test:controllers"
+- Finns i filen test/models/task_test.rb
+- Körs med "rake test:models"
 
 | Krav | Resultat | Metodnamn | Testar |
 |----|-------|---------|-----|
-| 1.5 - Nyhets-CMS | ✓ | make sure valid article is saved | Artiklar kan skapas och sparas |
-| 1.5 - Nyhets-CMS | ✓ | make sure invalid article is not saved | Felhantering vid "dålig" artikel |
-| 1.5 - Nyhets-CMS | ✓ | make sure article is destroyed | Artiklar kan tas bort |
-| 1.5 - Nyhets-CMS | ✓ | successful edit | Integrationstest av scenario för framgångsrik ändring av artiklar |
-| 1.5 - Nyhets-CMS | ✓ | unsuccessful edit | Integrationstest av scenario för icke framgångsrik ändring av artiklar |
+| 1.7 - Nyhets-CMS | ✓ | should not be valid without start-date | Task måste ha ett startdatum |
+| 1.7 - Nyhets-CMS | ✓ | should not be valid without title | Task måste ha en titel |
+| 1.7 - Nyhets-CMS | ✓ | should not be valid with too short title | Titeln får inte vara kortare än 4 tecken |
+| 1.7 - Nyhets-CMS | ✓ | should not be valid with too long title | Titeln får inte vara längre än 255 tecken |
+| 1.7 - Nyhets-CMS | ✓ | should not be valid without description | Task måste ha en beskrivning |
+| 1.7 - Nyhets-CMS | ✓ | should not be valid with too short description | Beskrivningen får inte vara kortare än 4 tecken |
+| 1.7 - Nyhets-CMS | ✓ | should not be valid without end-date | Task måste ha en deadline |
+| 1.7 - Nyhets-CMS | ✓ | should not be valid with start-date in the past | Startdatumet måste vara i framtiden |
+| 1.7 - Nyhets-CMS | ✓ | should not be valid with end-date before start-date | Deadline får inte vara innan startdatumet |
+
+## Educationcontrollern
+
+- Finns i filen test/models/education_test.rb
+- Körs med "rake test:models"
+
+| Krav | Resultat | Metodnamn | Testar |
+|----|-------|---------|-----|
+| 2.7 - Nyhets-CMS | ✓ | namerequired | Utbildningen måste ha ett namn |
+| 2.7 - Nyhets-CMS | ✓ | namelength | Utbildningens namn får inte vara för långt |
+| 2.7 - Nyhets-CMS | ✓ | schoolrequired | Utbildningen måste ha en skola |
+| 2.7 - Nyhets-CMS | ✓ | schoollength | Skolans namn får inte vara för långt |
 
 ## Användarcontrollern
 
@@ -61,9 +93,9 @@
 |----|-------|---------|-----|
 | 1.1 - Skapa inloggningssystem | ✓ | create user | Testar att användare skapas, att redirecten blir rätt, och att flashmeddelandet stämmer |
 | 1.1 - Skapa inloggningssystem | ✓ | non admins should not be able to create users | Testar att ickeadmins inte kan skapa användare |
-| 1.4 - Administrationsgränssnitt | ✓ | destroy user | Testar att admins kan ta bort användare |
-| 1.4 - Administrationsgränssnitt | ✓ | non admins should not be able to destroy users | Testar att ickeadmins inte kan ta bort användare |
-| 1.4 - Administrationsgränssnitt | ✓ | admin page should list users | Testar att användare listas i administrationsgränssnittet |
+| 1.3 - Administrationsverktyg | ✓ | destroy user | Testar att admins kan ta bort användare |
+| 1.3 - Administrationsverktyg | ✓ | non admins should not be able to destroy users | Testar att ickeadmins inte kan ta bort användare |
+| 1.3 - Administrationsverktyg | ✓ | admin page should list users | Testar att användare listas i administrationsgränssnittet |
 
 ## Sessionscontrollern
 
@@ -73,9 +105,20 @@
 | Krav | Resultat | Metodnamn | Testar |
 |----|-------|---------|-----|
 | 1.1 - Skapa inloggningssystem | ✓ | should successfully log in | Testar att användaren är inloggad efter inloggningsförsök med rätt uppgifter |
-| 1.1 - Skapa inloggningssystem | ✓ | non admins should not be able to create users | Testar att användare inte är inloggade efter inloggningsförsök med fel uppgifter |
-| 1.3 - Kom ihåg-funktion | ✓ | log in with remember me | Testar att inloggad användare sparas i en cookie om man klickar i "kom ihåg mig" |
-| 1.3 - Kom ihåg-funktion | ✓ | log in without remember me | Testar att inloggad användare inte sparas i en cookie om man inte klickar i "kom ihåg mig" |
+| 1.1 - Skapa inloggningssystem | ✓ | should not log in with wrong password | Testar att användaren inte loggas in med fel lösenord |
+| 2.1 - Kom ihåg-funktion | ✓ | log in with remember me | Testar att inloggad användare sparas i en cookie om man klickar i "kom ihåg mig" |
+| 2.1 - Kom ihåg-funktion | ✓ | log in without remember me | Testar att inloggad användare inte sparas i en cookie om man inte klickar i "kom ihåg mig" |
+
+## Taskcontrollern
+
+- Finns i filen test/controllers/task_controllers_test.rb  
+- Körs med "rake test:controllers" 
+
+| Krav | Resultat | Metodnamn | Testar |
+|----|-------|---------|-----|
+| 1.7 - Uppgifts-CMS | ✓ | index | Testar att uppgifter kan listas |
+| 1.1 - Skapa inloggningssystem | ✓ | show | Testar att specifik uppgift kan visas |
+| 2.1 - Kom ihåg-funktion | ✓ | should create task | Testar att uppgift kan skapas |
 
 # Integrationstester
 
