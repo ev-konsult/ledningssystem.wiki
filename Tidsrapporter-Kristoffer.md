@@ -88,3 +88,14 @@ Tanken var att vi skulle komma igång med statistiken denna vecka. Det var en de
 Under denna iteration har jag framförallt jobbat med implementering och testning av uppgifts-modulen. Det tog en del tid, speciellt med noggrann testning, men jag fick ändå en del tid över. Jag passade på att göra en liten sökningsfunktion bland användarna när man skapar en uppgift, så att jag kunde bidra med runt 20 timmar ändå.
   
 Jag missade tyvärr kundmötet, men har blivit uppdaterad om vilken feedback vi fick där. Har också lagt lite tid på att fixa buggar och små problem denna vecka, så att applikationen känns mer stabil.
+
+## Vecka 8
+
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|------|----|-------|------|----------:|----------:|
+|-|Möte|Handledning|Ej påbörjat|0.5 timme||
+|-|Möte|Kundmöte|Deltog ej|2 timmar||
+|1.7 - Uppgifts-CMS|Implementation|Slutföra uppgifts-CMS|Påbörjat|9 timmar||
+||Dokumentation|Skriva peer-review|Ej påbörjat|2 timmar||
+||Placeholder|Dno..|Ej påbörjat|7 timmar||
+|**Sammanlagt**|||**20 timmar**|**19.5 timmar**|
