@@ -75,7 +75,7 @@
 |Front-End|Styling: meny user|Pågående|5 h|4.5 h||
 |Buggfix|Issue: Sidmenyns responsiva bugg|Klart|1 h|1 h||
 |Buggfix|Issue: Togglemenyn försvinner vid touch|Pågående|2 h|0.5h||
-|Front-End|Styling: Dashboard|Pågående|3 h|-||
+|Front-End|Styling: Dashboard|Pågående|3 h|0.5h||
 |Möte|Kundmöte|Klart|2 h|-||
 |Möte|Peer-review|Klart|1 h|-||
 |Möte|Presentation|Klart|2 h|-||
