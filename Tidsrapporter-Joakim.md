@@ -5,7 +5,7 @@
 |1 (v.4)|20 h|15 (22) h|
 |2 (v.5)|20 h|19 (22) h|
 |3 (v.6)|20 h|20 (23) h|
-|4 (v.7)|20 h|10 (10) h|
+|4 (v.7)|20 h|13 (13) h|
 |Sammanlagt||**22 timmar**|
 *Tid i parentes är tid inkluderat med studier*
 
@@ -71,13 +71,13 @@
 |Studera|Bootstrap|Löpande|(6 h)|-||
 |Möte|Handledning|Klart|1 h|1 h||
 |Front-End|Styling: ikon för profilbild|Klart|1 h|2 h||
-|Front-End|Fix: Skilj på admin och user|Pågående|5 h|2 h||
+|Front-End|Fix: Skilj på admin och user|Pågående|5 h|3 h||
 |Front-End|Styling: meny user|Pågående|5 h|4.5 h||
-|Buggfix|Issue: Sidmenyns responsiva bugg|Klart|1 h|1 h||
+|Buggfix|Issue: Sidmenyns responsiva bugg|Klart|1 h|1.5 h||
 |Buggfix|Issue: Togglemenyn försvinner vid touch|Pågående|2 h|0.5h||
 |Front-End|Styling: Dashboard|Pågående|3 h|0.5h||
 |Möte|Kundmöte|Klart|2 h|-||
 |Möte|Peer-review|Klart|1 h|-||
 |Möte|Presentation|Klart|2 h|-||
-|**Sammanlagt**|||**20 h**|**11 (11) h**||
+|**Sammanlagt**|||**20 h**|**13 (13) h**||
 |…|…|…|…|…|…|
