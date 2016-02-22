@@ -89,8 +89,21 @@ Under veckans gång har det varit viktigt för mig att komma in i implementation
 ||Eng->sv i vyn|Klart|↑Uppgifts-cms| 0.5h||
 |Design, implementation|Fungerande logout-knapp|Klart|Oväntat|1h||
 |Presentation|Skapa presentation|Klart|2 h| 4 h||
-|Presentation|Kolla på presentationer|Påbörjat|2 h| h||
-|Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Påbörjat|2 h| 2h||
-|**Sammanlagt**|||**20 h**|**16.5 h**|
+|Presentation|Kolla på presentationer|Påbörjat|2 h| 2h||
+|Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Klart|2 h| 3h||
+|**Sammanlagt**|||**20 h**|**19.5 h**|
 
-Denna veckan har jag varit tvungen att lägga mer tid på den kursen som jag går samtisigt som denna. Därför har timmarna denna veckan blivit något mindre än vanligt. Men implementationen går jättebra och det är så roligt med par-programmering.
+
+#Iteration 5 v. 8 **Construction**
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Ej påbörjat|1h| h||
+|Front-end|Hjälpa till och uppdatera mig om designen|Ej påbörjat|1 h|  h|
+|Implementation|Uppgifts-cms|Ej påbörjat|7 h| h|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Peer review|Feedback till Grupp 3|Ej påbörjat|3 h| h||
+|Dokumentation|Uppdatera dok. från feedback|Ej påbörjat| 3h| h||
+|Dokumentation|Uppdatera tidsrapport|Ej påbörjat| 3h| h||
+|Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Ej påböjrat|3h| h||
+|**Sammanlagt**|||**20 h**|**19.5 h**|
+
+Denna veckan började jag  med att diskutera tidsrapporterna med mina arbetskamrater. Jag hade några synpunkter på deras tidsrapporter och vill att de skriver mer detaljerad information om vad som gjorts i veckan. 
