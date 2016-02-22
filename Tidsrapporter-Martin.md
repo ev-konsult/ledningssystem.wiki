@@ -67,13 +67,14 @@ Jag hade mycket problem med GitHub och det tog många timmar innan det var löst
 ##_Iterationer 4_ _Vecka 7_
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Möte|Handledning|Ej klart|1 h| -||
-|Möte|Gruppmöte|Ej klart|2 h| -||
-|Studera|[Ruby Tutorial](https://www.railstutorial.org/book)|Löpande|2 h| -||
-|Studera|SASS|Löpande|2 h| - ||
-|Implementation|CSS/JavaScript|Ej klart|12 h|-||
-|Dokumentation|Egen tidsrapport V.5|Ej klart |1 h|-||
-|**Sammanlagt**|||**20 h**|**-**||
+|Möte|Handledning|Klart|1 h| 1 h||
+|Möte|Kundmöte|Klart|1 h| 0,5 h||
+|Möte|Gruppmöte|Klart|2 h| 3 h||
+|Studera|[Ruby Tutorial](https://www.railstutorial.org/book)|Löpande|2 h| 2 h||
+|Studera|SASS|Löpande|2 h| 1 h ||
+|Implementation|CSS/JavaScript|Ej klart|12 h| 12 h||
+|Dokumentation|Egen tidsrapport V.5|Ej klart |1 h| 1 h ||
+|**Sammanlagt**|||**20 h**|**20,5 h**||
 |…|…|…|…|…|…|
 
 
