@@ -82,7 +82,7 @@
 |**Sammanlagt**|||**20 h**|**13 (13) h**||
 |…|…|…|…|…|…|
 
-#Iteration 4 v. 7
+#Iteration 5 v. 8
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h|1 h||
