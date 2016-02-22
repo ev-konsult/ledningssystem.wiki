@@ -93,9 +93,10 @@ Jag missade tyvärr kundmötet, men har blivit uppdaterad om vilken feedback vi 
 
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
-|-|Möte|Handledning|Ej påbörjat|0.5 timme||
-|-|Möte|Kundmöte|Deltog ej|2 timmar||
-|1.7 - Uppgifts-CMS|Implementation|Slutföra uppgifts-CMS|Påbörjat|9 timmar||
-||Dokumentation|Skriva peer-review|Ej påbörjat|2 timmar||
+|-|Möte|Handledning|Klart|0.5 timmar|0.5 timmar|
+|-|Dokumentation|Skriva peer-review|Klart|2 timmar|2 timmar|
+|-|Möte|Kundmöte|Ej påbörjat|2 timmar||
+|1.1 - Inloggningssystem|Implementation|Säkra åtkomst av resurser från oinloggade|Ej påbörjat|2 timmar||
+|1.8 - Ge uppgifter|Implementation|Fylla i checkboxar vid editering av uppgiftar|Ej påbörjat|2 timmar||
 ||Placeholder|Dno..|Ej påbörjat|7 timmar||
 |**Sammanlagt**|||**20 timmar**|**19.5 timmar**|
