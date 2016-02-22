@@ -19,9 +19,9 @@ Denna veckan skall iallafall Uppgifts-cms vara klart och fungera utan problem. D
 ||Uppgifts-cms|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Kristoffer|Uppgifts-cms|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Alex|Uppgifts-cms|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Martin|Uppgifts-cms|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Joakim|Användartester||
-||Dashborad|[3.4, 3.5, 3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Mattias|Uppgifts-cms|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Användartester||
+|Joakim|Dashborad|[3.4, 3.5, 3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||Hambugarmeny-hover bug|Issue #118|
 ||Labels för kontakt-persion är för stora|Issue #102|
 |Martin|Användartester||
