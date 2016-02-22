@@ -57,7 +57,7 @@ Nästa vecka är det tänkt att lägga mycket tid på implementation utav CSS oc
 |Möte|Gruppmöte|Klart|2 h| 2 h||
 |Studera|[Ruby Tutorial](https://www.railstutorial.org/book)|Löpande|2 h| 2 h||
 |Studera|SASS|Löpande|2 h| 2 h ||
-|Implementation|CSS/JavaScript|Klart|12 h|6 h||
+|Implementation|Styling utav dashboard|Klart|12 h|6 h|[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation), [3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Felsökning|Problem med Git/GitHub|Klart|- h|6 h||
 |Dokumentation|Egen tidsrapport V.5|Klart |1 h|1 h||
 |**Sammanlagt**|||**20 h**|**20 h**||
@@ -72,11 +72,27 @@ Jag hade mycket problem med GitHub och det tog många timmar innan det var löst
 |Möte|Kundmöte|Klart|1 h| 0,5 h||
 |Möte|Gruppmöte|Klart|2 h| 3 h||
 |Studera|[Ruby Tutorial](https://www.railstutorial.org/book)|Löpande|2 h| 2 h||
-|Studera|SASS|Löpande|2 h| 1 h ||
-|Implementation|CSS/JavaScript|Ej klart|12 h| 12 h||
+|Studera|SASS|Löpande|2 h| 2 h ||
+|Implementation|Styling utav dashboard|Ej klart|12 h| 8 h|[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation), [3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Dokumentation|Egen tidsrapport V.5|Ej klart |1 h| 1 h ||
-|**Sammanlagt**|||**20 h**|**20,5 h**||
+|**Sammanlagt**|||**20 h**|**17,5 h**||
 |…|…|…|…|…|…|
+Under fjärde veckan har jag implementerat css och JavaScript och även fortsatt kolla på olika klipp om Ruby och SASS för att få bättre förståelse. Vi hade även ett kundmöte.   
 
+##_Iterationer 5_ _Vecka 8_
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Klart|1 h| 1 h||
+|Möte|Kundmöte|Ej klart|1 h|-||
+|Möte|Gruppmöte|Ej klart|3 h| -||
+|Möte|Peer-Review|Ej klart|3 h| 2 h ||
+|Implementation|Styling utav dashboard|Ej klart|5 h| - |[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation), [3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Användartest|Läsa på om heuristisk utvärdering|Ej klart|2 h| - ||
+|Användartest|Test med utomstående|Ej klart|2 h| - ||
+|Användartest|Dokumentation|Ej klart|2 h| -||
+|Dokumentation|Egen tidsrapport V.5|Ej klart |1 h| - ||
+|**Sammanlagt**|||**20 h**|**-**||
+|…|…|…|…|…|…|
+Denna veckan började vi med att göra en Peer-review på grupp 3. Jag har tänkt att fortsätta med implementationen utav baskrav nummer 3.2 och 3.8. Sen är tanken att ordna med användartest och även titta på det som kallas heuristisk test för att få en bättre inblick i hur det fungerar.
 
 
