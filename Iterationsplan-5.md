@@ -22,6 +22,7 @@ Denna veckan skall iallafall Uppgifts-cms vara klart och fungera utan problem. D
 |Mattias|Uppgifts-cms|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||Användartester||
 |Joakim|Dashborad|[3.4, 3.5, 3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Heuristisk utvärdering||
 ||Hambugarmeny-hover bug|Issue #118|
 ||Labels för kontakt-persion är för stora|Issue #102|
 |Martin|Användartester||
