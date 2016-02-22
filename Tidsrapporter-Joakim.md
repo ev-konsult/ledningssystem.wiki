@@ -72,12 +72,26 @@
 |Möte|Handledning|Klart|1 h|1 h||
 |Front-End|Styling: ikon för profilbild|Klart|1 h|2 h||
 |Front-End|Fix: Skilj på admin och user|Pågående|5 h|3 h||
-|Front-End|Styling: meny user|Pågående|5 h|4.5 h||
+|Front-End|Styling: meny user|Klart|5 h|4.5 h||
 |Buggfix|Issue: Sidmenyns responsiva bugg|Klart|1 h|1.5 h||
 |Buggfix|Issue: Togglemenyn försvinner vid touch|Pågående|2 h|0.5h||
 |Front-End|Styling: Dashboard|Pågående|-|0.5h||
 |Möte|Kundmöte|Klart|2 h|-||
 |Möte|Peer-review|Klart|1 h|-||
 |Möte|Presentation|Klart|2 h|-||
+|**Sammanlagt**|||**20 h**|**13 (13) h**||
+|…|…|…|…|…|…|
+
+#Iteration 4 v. 7
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Klart|1 h|1 h||
+|Möte|Peer-review|Klart|2 h|2 h||
+|Front-End|Fix: Skilj på admin och user|Pågående|5 h|-||
+|Front-End|Scripting: välkomnstmeddelande|Ej påbörjat|5 h|4.5 h||
+|Buggfix|Issue: Togglemenyn försvinner vid touch|Pågående|2 h|-||
+|Front-End|Styling: Dashboard|Pågående|5 h|-||
+|Test|Heuristisk utvärdering|Ej påbörjad|2 h|-||
+|Möte|Kundmöte|Klart|2 h|-||
 |**Sammanlagt**|||**20 h**|**13 (13) h**||
 |…|…|…|…|…|…|
