@@ -91,7 +91,7 @@
 |Research|Touch simulator (Xcode component)|Klart|-|3.5 h||
 |Front-End|Fix: Skilj på admin och user|Pågående|5 h|-||
 |Front-End|Scripting: välkomnstmeddelande|Ej påbörjat|5 h|4.5 h||
-|Buggfix|Issue: Togglemenyn försvinner vid touch|Pågående|2 h|-||
+|Buggfix|Issue: Togglemenyn försvinner vid touch|Klart|2 h|1.5 h||
 |Front-End|Styling: Dashboard|Pågående|5 h|-||
 |Test|Heuristisk utvärdering|Ej påbörjad|2 h|-||
 |Möte|Kundmöte|Klart|2 h|-||
