@@ -86,9 +86,9 @@ Under fjärde veckan har jag implementerat css och JavaScript och även fortsatt
 |Möte|Kundmöte|Ej klart|1 h|-||
 |Möte|Gruppmöte|Ej klart|3 h| -||
 |Möte|Peer-Review|Klart|3 h| 2 h ||
-|Implementation|Styling utav dashboard|Ej klart|4 h| - |[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation), [3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Implementation|Styling utav dashboard|Ej klart|3 h| - |[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation), [3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Användartest|Läsa på om heuristisk utvärdering|Ej klart|2 h| - ||
-|Användartest|Läsa på om användartestning|Ej klart|1 h| - ||
+|Användartest|Läsa på om användartestning|Ej klart|2 h| - ||
 |Användartest|Test med utomstående|Ej klart|2 h| - ||
 |Användartest|Dokumentation|Ej klart|2 h| -||
 |Dokumentation|Egen tidsrapport V.5|Ej klart |1 h| - ||
