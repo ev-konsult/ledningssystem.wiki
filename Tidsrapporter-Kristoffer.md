@@ -100,5 +100,6 @@ Jag missade tyvärr kundmötet, men har blivit uppdaterad om vilken feedback vi 
 |1.8 - Ge uppgifter|Implementation|Fylla i checkboxar vid editering av uppgifter|Klart|2 timmar|0.5 timme|
 |1.8 - Ge uppgifter|Implementation|Göra om sökning av användare i taskvy så att checkboxarna kan vara ifyllda|Klart|2 timmar|1.5 timme|
 |1.7 - Uppgifts-CMS|Implementation|Färdigställa editering av tasks|Klart|Spontant|1.5 timmar|
+|1.7 - Uppgifts-CMS|Testa|Färdigställa testning av tasks|Klart|1.5|2 timmar|
 ||Placeholder|Dno..|Ej påbörjat|7 timmar||
 |**Sammanlagt**|||**20 timmar**|**19.5 timmar**|
