@@ -95,5 +95,5 @@
 |Front-End|Styling: Dashboard|Pågående|5 h|-||
 |Test|Heuristisk utvärdering|Ej påbörjad|2 h|-||
 |Möte|Kundmöte|Klart|2 h|-||
-|**Sammanlagt**|||**20 h**|**13 (13) h**||
+|**Sammanlagt**|||**20 h**|**16 h**||
 |…|…|…|…|…|…|
