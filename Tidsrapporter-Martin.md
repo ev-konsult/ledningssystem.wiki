@@ -85,14 +85,14 @@ Under fjärde veckan har jag implementerat css och JavaScript och även fortsatt
 |Möte|Handledning|Klart|1 h| 1 h||
 |Möte|Kundmöte|Ej klart|1 h|-||
 |Möte|Gruppmöte|Ej klart|3 h| -||
-|Möte|Peer-Review|Ej klart|3 h| 2 h ||
-|Implementation|Styling utav dashboard|Ej klart|5 h| - |[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation), [3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Möte|Peer-Review|Klart|3 h| 2 h ||
+|Implementation|Styling utav dashboard|Ej klart|4 h| - |[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation), [3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Användartest|Läsa på om heuristisk utvärdering|Ej klart|2 h| - ||
+|Användartest|Läsa på om användartestning|Ej klart|1 h| - ||
 |Användartest|Test med utomstående|Ej klart|2 h| - ||
 |Användartest|Dokumentation|Ej klart|2 h| -||
 |Dokumentation|Egen tidsrapport V.5|Ej klart |1 h| - ||
 |**Sammanlagt**|||**20 h**|**-**||
 |…|…|…|…|…|…|
-Denna veckan började vi med att göra en Peer-review på grupp 3. Jag har tänkt att fortsätta med implementationen utav baskrav nummer 3.2 och 3.8. Sen är tanken att ordna med användartest och även titta på det som kallas heuristisk test för att få en bättre inblick i hur det fungerar.
-
+Denna veckan började vi med att göra en Peer-review på grupp 3. Jag har tänkt att fortsätta med implementationen utav baskrav nummer 3.2 och 3.8 **men** prioritering för mig denna veckan ligger på att ordna med användartest och även titta på det som kallas heuristisk test för att få en bättre inblick i hur det fungerar.
 
