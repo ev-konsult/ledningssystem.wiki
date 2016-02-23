@@ -117,8 +117,10 @@
 | Krav | Resultat | Metodnamn | Testar |
 |----|-------|---------|-----|
 | 1.7 - Uppgifts-CMS | ✓ | index | Testar att uppgifter kan listas |
-| 1.1 - Skapa inloggningssystem | ✓ | show | Testar att specifik uppgift kan visas |
-| 2.1 - Kom ihåg-funktion | ✓ | should create task | Testar att uppgift kan skapas |
+| 1.7 - Uppgifts-CMS | ✓ | show | Testar att specifik uppgift kan visas |
+| 1.7 - Uppgifts-CMS | ✓ | should create task | Testar att uppgift kan skapas |
+| 1.7 - Uppgifts-CMS | ✓ | should edit task | Testar att specifik uppgift kan editeras |
+| 1.7 - Uppgifts-CMS | ✓ | should not add duplicate users to task | Testar att en användare inte kan få en task 2 gånger |
 
 # Integrationstester
 
