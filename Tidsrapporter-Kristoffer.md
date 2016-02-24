@@ -102,5 +102,5 @@ Jag missade tyvärr kundmötet, men har blivit uppdaterad om vilken feedback vi 
 |1.7 - Uppgifts-CMS|Implementation|Färdigställa editering av tasks|Klart|Spontant|1.5 timmar|
 |1.7 - Uppgifts-CMS|Test|Färdigställa testning av tasks|Klart|1.5 timmar|2 timmar|
 |1.3 - Administrationsverktyg, 1.4 - Nyhets-CMS |Test|Integrationstest av admin och artiklar|Klart|2 timmar|2 timmar|
-||Placeholder|Dno..|Ej påbörjat|7 timmar||
+|1.3 - Administrationsverktyg |Test|Integrationstest av admin som söker användare|Klart|2 timmar|1 timme|
 |**Sammanlagt**||||**20 timmar**|**19.5 timmar**|
