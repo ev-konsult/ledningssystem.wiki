@@ -130,6 +130,7 @@
 - Finns i: test/integration/admin_article_test.rb  
 - Testmetod: "admin logs in adds article edits it and deletes it"
 - Sekvens: Admin loggar in -> skapar en artikel -> ändrar artikeln -> tar bort artikeln -> loggar ut
+- Status: :panda_face:
 
 # Användartester
 
