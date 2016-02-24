@@ -91,9 +91,10 @@
 |Research|Touch simulator (Xcode component)|Klart|-|2 h||
 |Front-End|Fix: Skilj på admin och user|Pågående|5 h|-||
 |Front-End|Javascript: välkomnstmeddelande ändras beroende av tid på dygnet|Klart|5 h|1.5 h||
-|Front-End|Fix: Byta ut ikoner från Glyphs.co med glyphicons som erbjuds av Bootstrap|Klart|1 h|2.5 h||
+|Front-End|Fix: Byta ut ikoner från Glyphs.co med glyphicons som erbjuds av Bootstrap|Klart|-|2.5 h||
 |Fix|Issue: Togglemenyn försvinner vid touch|Klart|2 h|1.5 h||
 |Fix|Issue: Fixa så att knappen för menyn visas korrekt|Klart|1 h|1 h||
+|Fix|Issue: Fixa labels för kontaktperson|Klart|-|0.5 h||
 |Front-End|Styling: Dashboard|Pågående|5 h|-||
 |Test|Heuristisk utvärdering|Ej påbörjad|2 h|-||
 |Möte|Kundmöte|Klart|2 h|-||
