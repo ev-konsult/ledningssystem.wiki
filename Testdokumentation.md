@@ -130,7 +130,15 @@
 - Finns i: test/integration/admin_article_test.rb  
 - Testmetod: "admin logs in adds article edits it and deletes it"
 - Sekvens: Admin loggar in -> skapar en artikel -> ändrar artikeln -> tar bort artikeln -> loggar ut
-- Status: :panda_face:
+- Status: :ok:
+
+##### admin_search_user_test
+
+- Krav: 1.3 - Administrationsverktyg
+- Finns i: test/integration/admin_search_user_test.rb  
+- Testmetod: "admin searches for a user"
+- Sekvens: Admin loggar in -> söker på användare som finns -> söker på användare som inte finns
+- Status: :ok:
 
 # Användartester
 
