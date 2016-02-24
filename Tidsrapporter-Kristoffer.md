@@ -45,7 +45,7 @@ Vecka 4 var den första veckan som vi kunde börja implementera. Vi hade lite sv
 |-|Presentation|Inception milstolpspresentation|Klart|2 timmar|2 timmar|
 |-|Dokumentation|Skriva klart vision + annan dokumentation|Klart|1 timme|1 timme |
 |-|Dokumentation|Peer review|Typ klart|1 timme|1.5 timmar|
-|**Sammanlagt**|||**20 timmar**|**19.5 timmar**|
+|**Sammanlagt**||||**20 timmar**|**19.5 timmar**|
 
 Denna vecka var tanken att jag huvudsakligen skulle jobba med "kom ihåg mig"-funktionen och nyhetssystemet. Det gick väldigt smidigt med nyheterna, och det tog därför kortare tid än planerat. Jag lade lite mer tid på "kom ihåg mig"-funktionen för att få det så stabilt som möjligt, och testade det ordentligt. Det fanns också en del dokumentation att skriva denna vecka, som vi gemensamt i gruppen jobbade med.
 
@@ -64,7 +64,7 @@ Denna vecka var tanken att jag huvudsakligen skulle jobba med "kom ihåg mig"-fu
 |1.6 - Skapa ny statistik | Implementering | Jobba med skapande av statistik | Ej påbörjat |6 timmar|-|
 |1.7 - Statistik CMS | Implementering | Jobba med statistik-CMS | Ej påbörjat |4 timmar|-|
 |1.7 - Statistik CMS|Testning| Testa statistik-cms|3 timmar|-|
-|**Sammanlagt**|||**20 timmar**|**20.5 timmar**|
+|**Sammanlagt**||||**20 timmar**|**20.5 timmar**|
 
 Hade lite problem med att få till kontaktpersonen på ett snyggt sätt. Det var svårt att få valideringen att fungera bra med nästlade resurser, men det löste sig till sist. Stötte på ett problem med valideringen i formuläret för utbildningar. Jag hade gjort det som ett AJAX-formulär och en bugg uppstod där fel JavaScript exekverades vid valideringsfel. En del tid har lagts på att försöka fixa det.
 
@@ -83,7 +83,7 @@ Tanken var att vi skulle komma igång med statistiken denna vecka. Det var en de
 |-|Fix|Fix med navigering/routes|Klar|Spontant|1 timme|
 |-|Fix|Fixat issues med flashmeddelanden|Klar|Spontant|1 timme|
 |-|Publicering|Löste problem med statiska resurser på heroku|Klar|Spontant|1.5 timme|
-|**Sammanlagt**|||**20 timmar**|**19.5 timmar**|
+|**Sammanlagt**||||**20 timmar**|**19.5 timmar**|
 
 Under denna iteration har jag framförallt jobbat med implementering och testning av uppgifts-modulen. Det tog en del tid, speciellt med noggrann testning, men jag fick ändå en del tid över. Jag passade på att göra en liten sökningsfunktion bland användarna när man skapar en uppgift, så att jag kunde bidra med runt 20 timmar ändå.
   
@@ -103,4 +103,4 @@ Jag missade tyvärr kundmötet, men har blivit uppdaterad om vilken feedback vi 
 |1.7 - Uppgifts-CMS|Test|Färdigställa testning av tasks|Klart|1.5 timmar|2 timmar|
 |1.3 - Administrationsverktyg, 1.4 - Nyhets-CMS |Test|Integrationstest av admin och artiklar|Klart|2 timmar|2 timmar|
 ||Placeholder|Dno..|Ej påbörjat|7 timmar||
-|**Sammanlagt**|||**20 timmar**|**19.5 timmar**|
+|**Sammanlagt**||||**20 timmar**|**19.5 timmar**|
