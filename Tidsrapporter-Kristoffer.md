@@ -23,8 +23,8 @@ Jag delar ansvar över tekniken på backend med Alex. Det innebär att jag huvud
 |----|Teknik|Skapa projekt, skriva guide för installation|Klart|1 timme|1 timme|
 | 1.1 |Implementation|Inloggningssystem| Klart|6 timmar|3 timmar|
 | 1.1 |Testning|Inloggningssystem|Klart|4 timmar|2.5 timmar|
-| 1.4 |Implementation|Administrationsgränssnitt| Klart |1 timme|1.5 timmar|
-| 1.4 |Testning|Administrationsgränssnitt| Klart |1.5 timmar| 2 timmar |
+| 1.3 |Implementation|Administrationsgränssnitt| Klart |1 timme|1.5 timmar|
+| 1.3 |Testning|Administrationsgränssnitt| Klart |1.5 timmar| 2 timmar |
 |----|Teknik|Publicering av första iterationen (heroku)|Klart|4 timmar| 1 timme|
 |----|Teknik|Research om många-till-många relationer i rails|Klart| 1.5 timmar | 1.5 timmar |
 |----|Teknik|Research om XSS i rails| Klart | 1 timme | 1 timme |
@@ -37,10 +37,10 @@ Vecka 4 var den första veckan som vi kunde börja implementera. Vi hade lite sv
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
 |-|Möte|Handledning|Klart|0.5 timme| 0.5 timme|
-|1.3 - Kom ihåg mig-funktion | Implementation |Skapa kom ihåg mig funktionalitet|Klar|5 timmar| 6 timmar |
-|1.3 - Kom ihåg mig-funktion | Testning |Enhetstester för kom ihåg mig |Klar|2 timmar| 3 timmar |
-|1.6 - Nyhets CMS | Implementering | Skapa uppladdning + editering av nyheter | Klart |6.5 timmar| 3 timmar |
-|1.6 - Nyhets CMS | Testning | Testa uppladdning av nyheter | Klart |3 timmar|1 timme|
+|2.1 - Kom ihåg mig-funktion | Implementation |Skapa kom ihåg mig funktionalitet|Klar|5 timmar| 6 timmar |
+|2.1 - Kom ihåg mig-funktion | Testning |Enhetstester för kom ihåg mig |Klar|2 timmar| 3 timmar |
+|1.4 - Nyhets CMS | Implementering | Skapa uppladdning + editering av nyheter | Klart |6.5 timmar| 3 timmar |
+|1.4 - Nyhets CMS | Testning | Testa uppladdning av nyheter | Klart |3 timmar|1 timme|
 |-|Möte|Kundmöte|Klart|2 timmar|1 timme|
 |-|Presentation|Inception milstolpspresentation|Klart|2 timmar|2 timmar|
 |-|Dokumentation|Skriva klart vision + annan dokumentation|Klart|1 timme|1 timme |
@@ -100,6 +100,7 @@ Jag missade tyvärr kundmötet, men har blivit uppdaterad om vilken feedback vi 
 |1.8 - Ge uppgifter|Implementation|Fylla i checkboxar vid editering av uppgifter|Klart|2 timmar|0.5 timme|
 |1.8 - Ge uppgifter|Implementation|Göra om sökning av användare i taskvy så att checkboxarna kan vara ifyllda|Klart|2 timmar|1.5 timme|
 |1.7 - Uppgifts-CMS|Implementation|Färdigställa editering av tasks|Klart|Spontant|1.5 timmar|
-|1.7 - Uppgifts-CMS|Testa|Färdigställa testning av tasks|Klart|1.5|2 timmar|
+|1.7 - Uppgifts-CMS|Test|Färdigställa testning av tasks|Klart|1.5 timmar|2 timmar|
+|1.3 - Administrationsverktyg, 1.4 - Nyhets-CMS |Test|Integrationstest av admin och artiklar|Klart|2 timmar|2 timmar|
 ||Placeholder|Dno..|Ej påbörjat|7 timmar||
 |**Sammanlagt**|||**20 timmar**|**19.5 timmar**|
