@@ -58,13 +58,23 @@ Den här veckan har jag jobbat mindre än planerat. Implementation av nyhets-CMS
 |**Sammanlagt**|||**20 timmar**|**18 timmar**|
 Den här veckan hade vi tänkt påbörja ett CMS för statistik. Det fick dock läggas på is på grund av oväntade problem. Först strulade Active Record när vi skulle byta namn på ContactPeople till ContactPerson. På något sätt så döptes inte tabellen i databasen om. Sedan har det varit mycket fix med versionshantering på grund av merge-konflikter.     
 
-## Vecka 6
+## Vecka 7
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
-|1.7|Implementation|Uppgifts-cms|Påbörjad|9 timmar |6,5 timmar |
-|1.7|Testning|Testning av uppgift-cms| Ej påbörjat| 8 timmar||
+|1.7|Implementation|Uppgifts-cms|Påbörjad|9 timmar |7,5 timmar |
+|1.7|Testning|Testning av uppgift-cms| Ej påbörjat| 8 timmar|3.5 timmar |
 ||Implementation|Översättning vid felmeddelande|Klart|1 timme |1 timme |
 |-|Möte         |Handledning|Klart|0.5 timmar|0.5 timme|
-|-|Möte  |Kundmöte|Ej påbörjat|2 timmar| - |
-||**Sammanlagt**|||**20.5**|****|
+|-|Möte  |Kundmöte|Ej påbörjat|2 timmar| 1 timme |
+||**Sammanlagt**|||**20.5**|**13.5**|
 |…|…|…|…|…| 
+ Den här iterationen fick lida lite tidsmässigt på grund av den andra kursen. Uppgiftsmodulen tog dock rätt så mycket tid, samt testerna för den. Hade tid över att sitta och pilla med issues men jag valde att lägga tiden på den andra kursen.
+
+## Vecka 8
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|------|----|-------|------|----------:|----------:|
+|-|Möte|Handledning|Klart|0.5 timmar|0.5 timmar|
+|-|Dokumentation|Skriva peer-review|Klart|2 timmar|2 timmar|
+|-|Möte|Kundmöte|Ej påbörjat|2 timmar| |
+|1.1|Implementation|Säkra åtkomst av resurser från oinloggade|Klart|2 timmar|1 timme|
+||**Sammanlagt**|||****|****|
