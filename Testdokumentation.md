@@ -124,7 +124,12 @@
 
 # Integrationstester
 
-Bla bla bla
+##### admin_article_test
+
+- Krav: 1.3 - Administrationsverktyg, 1.4 - Nyhets-CMS
+- Finns i: test/integration/admin_article_test.rb  
+- Testmetod: "admin logs in adds article edits it and deletes it"
+- Sekvens: Admin loggar in -> skapar en artikel -> ändrar artikeln -> tar bort artikeln -> loggar ut
 
 # Användartester
 
