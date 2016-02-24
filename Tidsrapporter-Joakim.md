@@ -87,7 +87,7 @@
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h|1 h||
 |Möte|Peer-review|Klart|2 h|2 h||
-|Design|Admin hantering användare/nyheter|Pågående|4 h|3.5 h||
+|Design|Wireframes: Hantering av användare/nyheter (Admin)|Klart|4 h|3.5 h||
 |Research|Touch simulator (Xcode component)|Klart|-|2 h||
 |Front-End|Fix: Skilj på admin och user|Pågående|5 h|-||
 |Front-End|Javascript: välkomnstmeddelande ändras beroende av tid på dygnet|Klart|5 h|1.5 h||
