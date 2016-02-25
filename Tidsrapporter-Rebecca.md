@@ -105,10 +105,10 @@ Under veckans gång har det varit viktigt för mig att komma in i implementation
 |Implementation|Rättigheter|Påbörjat|3 h| 3h|[1.9](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Implementation|Cache-buster för tillbaka-knapp i webbläsaren|Klart|1 h| 1h||
 |Peer review|Feedback till Grupp 3|Ej påbörjat|3 h| 3h||
-|Dokumentation|Uppdatera dok. från feedback|Ej påbörjat| 3h| h||
-|Dokumentation|Uppdatera tidsrapport|Ej påbörjat| 3h| 1h||
-|Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Ej påböjrat|3h| h||
-|**Sammanlagt**|||**20 h**|**12 h**|
+|Dokumentation|Uppdatera dok. från feedback|Ej påbörjat| 3h| 1h||
+|Dokumentation|Uppdatera tidsrapport|Ej påbörjat| 3h| 2h||
+|Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Ej påböjrat|3h| 1h||
+|**Sammanlagt**|||**20 h**|**15 h**|
 
 Denna veckan började jag  med att diskutera tidsrapporterna med mina arbetskamrater. Jag hade några synpunkter på deras tidsrapporter och vill att de skriver mer detaljerad information om vad som gjorts i veckan. 
 
