@@ -96,7 +96,9 @@
 |Fix|Issue: Fixa så att knappen för menyn visas korrekt|Klart|1 h|1 h||
 |Fix|Issue: Fixa labels för kontaktperson|Klart|-|0.5 h||
 |Front-End|Styling: Dashboard|Pågående|5 h|-||
+|-**-|Styling: Förtydliga när menyknappen är aktiv och inaktiv |Klart|-|1 h||
+|-**-|Styling: Responsivitet av användarens dropdown-meny |Klart|-|1 h||
 |Test|Heuristisk utvärdering|Ej påbörjad|2 h|-||
 |Möte|Kundmöte|Klart|2 h|-||
-|**Sammanlagt**|||**20 h**|**14.5 h**||
+|**Sammanlagt**|||**20 h**|**22.5 h**||
 |…|…|…|…|…|…|
