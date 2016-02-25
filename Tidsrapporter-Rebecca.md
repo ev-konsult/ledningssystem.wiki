@@ -5,6 +5,7 @@ _Här skrivs alla uppgifter Rebecca varit med på under iterationerna._
 |1 (v.4)|20 timmar|20 timmar|
 |2 (v.5)|20 timmar|21.5 timmar|
 |3 (v.6)|20 timmar|19 timmar|
+|4 (v.7)|20 timmar|19.5 timmar|
 |Sammanlagt||**60.5 timmar**|
 
 Min främsta uppgift jag har är att planera veckans arbete utefter iterationerna, på så sätt kan jag fördela upp arbetetsuppgifter till mina arbetskamrater.
@@ -97,13 +98,20 @@ Under veckans gång har det varit viktigt för mig att komma in i implementation
 #Iteration 5 v. 8 **Construction**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Möte|Handledning|Ej påbörjat|1h| h||
-|Front-end|Hjälpa till och uppdatera mig om designen|Ej påbörjat|1 h|  h|
-|Implementation|Uppgifts-cms|Ej påbörjat|7 h| h|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Peer review|Feedback till Grupp 3|Ej påbörjat|3 h| h||
+|Möte|Handledning|Klart|1h| 1h||
+|Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|1 h|  1h|
+|Implementation|Uppgifts-cms|Påbörjat|3 h| 1h|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+||Uppgifts tester|Klart|↑Uppgifts-cms| 1h||
+|Implementation|Rättigheter|Påbörjat|3 h| 3h|[1.9](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Implementation|Cache-buster för tillbaka-knapp i webbläsaren|Klart|1 h| 1h||
+|Peer review|Feedback till Grupp 3|Ej påbörjat|3 h| 3h||
 |Dokumentation|Uppdatera dok. från feedback|Ej påbörjat| 3h| h||
-|Dokumentation|Uppdatera tidsrapport|Ej påbörjat| 3h| h||
+|Dokumentation|Uppdatera tidsrapport|Ej påbörjat| 3h| 1h||
 |Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Ej påböjrat|3h| h||
-|**Sammanlagt**|||**20 h**|**19.5 h**|
+|**Sammanlagt**|||**20 h**|**12 h**|
 
 Denna veckan började jag  med att diskutera tidsrapporterna med mina arbetskamrater. Jag hade några synpunkter på deras tidsrapporter och vill att de skriver mer detaljerad information om vad som gjorts i veckan. 
+
+Vi hade lite problem med våra tester vid implementationen utav rättigheter som gjorde att detta tog längre tid. Dock fortfarande inom tids-ramen.
+
+Mina timmar denna veckan har blivit något mindre då kursen som jag läser samtidigt har tagit mer utav min tid.
