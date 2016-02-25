@@ -6,17 +6,20 @@
 * [Kravspecifikation](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)
 * [Användningsfall](https://github.com/ev-konsult/ledningssystem/wiki/Use-Cases)
 * [Mjukvaruarkitektur ](https://github.com/ev-konsult/ledningssystem/wiki/Mjukvaruarkitektur)
-
+* [Mötesdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/M%C3%B6tesdokumentation)
+* [Tekniskspecifikation](https://github.com/ev-konsult/ledningssystem/wiki/Teknisk-specifikation)
 
 ##Iterationsplaner
 1. [Iterationsplan 1 - v4](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-1)
 2. [Iterationsplan 2 - v5](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-2)
 3. [Iterationsplan 3 - v6](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-3)
 4. [Iterationsplan 4 - v7](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-4)
+5. [Iterationsplan 5 - v8](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-5)
 
 ##Tester
 * [Testrutin](https://github.com/ev-konsult/ledningssystem/wiki/Testrutin)  
-* [Testdokumentation](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)  
+* [Enhetstester, Integrationstester](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)  
+* [Användartester](https://github.com/ev-konsult/ledningssystem/wiki/Användartester)  
 
 ##Domänmodell
 [Länk till domänmodell](https://drive.google.com/file/d/0B2OtudWg_NWrQjJadnB3UVM5cW8/view?usp=sharing)
@@ -38,3 +41,8 @@
 * [Alex tidsrapport](https://github.com/ev-konsult/ledningssystem/wiki/Tidsrapporter-Alex)
 
 * [Mattias tidsrapport](https://github.com/ev-konsult/ledningssystem/wiki/Tidsrapporter-Mattias)
+
+##Github och kod
+* [Workflow](https://github.com/ev-konsult/ledningssystem/wiki/Git-Workflow)
+* [Messages](https://github.com/ev-konsult/ledningssystem/wiki/Git-commit-message-convention)
+* [Kodstandard](https://github.com/ev-konsult/ledningssystem/wiki/Stilguide---Kodstandard)
