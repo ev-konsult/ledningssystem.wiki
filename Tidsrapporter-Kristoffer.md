@@ -105,4 +105,7 @@ Jag missade tyvärr kundmötet, men har blivit uppdaterad om vilken feedback vi 
 |1.3 - Administrationsverktyg |Test|Integrationstest av admin som söker användare|Klart|2 timmar|1 timme|
 |Issue #147|Fix|Översättning för enums|Klart|1 timme|1.5 timme|
 |1.7 - Uppgifts-CMS|Buggfix|Fixade bugg med tillägning av task|Klart|Spontant|2 timmar|
+|1.7 - Uppgifts-CMS, 1.1 - Inloggningssystem|Test|Integrationstest av admin som hanterar tasks|Klart|0.5 timmar|2 timmar|
 |**Sammanlagt**||||**20 timmar**|**19.5 timmar**|
+
+Jag hittade en bugg vid det sista integrationstestet, där man inte kunde ta bort användare som är kopplade till en uppgift. Därför tog det lite längre tid än planerat, då tiden för fixandet av buggen räknades med.
