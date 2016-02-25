@@ -1,11 +1,11 @@
 ##Iteration 5 **Construction**
 |Uppgift|Status|
 | -------------:|:-------|
-| Handledningsmöte |Ej påbörjat|
+| Handledningsmöte |Klart|
 | Kundmöte |Ej påbörjat|
-| Peer review |Ej påbörjat|
+| Peer review |Klart|
 | Uppdatera dok m. feedback |Ej påbörjat|
-| Uppdatera tester |Ej påbörjat|
+| Uppdatera tester |Klart|
 
 ###Fokus
 Nu kommer vi in i Construction-fasen. Det är nu implementationen verkligen skall sätta igång. Vi ligger något före med implementationen. Så under construction-fasen skall vi ha klart alla bas-kraven och ha ett färdigt system som vår kund är nöjd med. Veckorna efter denna fasen kan man fortsätta med implementation utav extra-kraven om tiden räcker till.
