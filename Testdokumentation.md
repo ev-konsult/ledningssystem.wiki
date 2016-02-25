@@ -140,6 +140,15 @@
 - Sekvens: Admin loggar in -> söker på användare som finns -> söker på användare som inte finns
 - Status: :ok:
 
+##### admin_assigns_task_test
+
+- Krav: 1.7 - Uppgifts-CMS, 1.8 - Ge uppgifter
+- Finns i: test/integration/admin_assigns_task_test.rb  
+- Testmetod: "admin creates task, assigns users to it and marks it as complete"
+- Sekvens: Admin loggar in -> skapar en uppgift -> ändrar vilka användare som är kopplade till uppgiften  
+           -> markerar uppgiften som klar
+- Status: :ok:
+
 # Användartester
 
 Bla bla bla
