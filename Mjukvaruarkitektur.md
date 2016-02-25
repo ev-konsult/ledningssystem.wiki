@@ -10,6 +10,10 @@ Rails MVC-struktur gör det också lättare för oss att hålla isär ansvarsomr
   
 En ytterligare fördel är testning av applikationen. Det är lätt att skriva och köra tester för specifika områden av applikationen när man har en bra MVC-struktur. Vi kom snabbt in i en rutin där vi testar kod som vi producerar.
   
+Databasmodell
+![Databasemodel](https://github.com/ev-konsult/ledningssystem/blob/master/databasmodell.png)
+
+
 Här är en bild som visar hur arkitekturen ser ut i Ruby on Rails:
   
 ![Rails MVC](http://i.imgur.com/xkqYfOf.png)
