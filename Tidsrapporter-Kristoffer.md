@@ -125,5 +125,6 @@ Under kundmötet kom det fram att kunden vill att vi ska prioritera hanteringen 
 |2.2 - Dokumenthantering|Implementation|Tillägning av dokument|Ej påbörjat|3 timmar||
 |2.2 - Dokumenthantering|Implementation|Filtrering av dokument|Ej påbörjat|3 timmar||
 |2.2 - Dokumenthantering|Testning|Testning av tillägning av dokument|Ej påbörjat|2 timmar||
-
 |**Sammanlagt**||||**20 timmar**|**19.5 timmar**|
+
+Övrig tidsplanering får fyllas i på måndag då jag inte är helt säker på vad som ska prioriteras högst.
