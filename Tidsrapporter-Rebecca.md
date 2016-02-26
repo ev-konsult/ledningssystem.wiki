@@ -91,7 +91,7 @@ Under veckans gång har det varit viktigt för mig att komma in i implementation
 |Design, implementation|Fungerande logout-knapp|Klart|Oväntat|1h||
 |Presentation|Skapa presentation|Klart|2 h| 4 h||
 |Presentation|Kolla på presentationer|Påbörjat|2 h| 2h||
-|Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Klart|2 h| 3h||
+|Dokumentation|Planera v8 (Iterationsplan, tidsrapporter)|Klart|2 h| 3h||
 |**Sammanlagt**|||**20 h**|**19.5 h**|
 
 
@@ -100,14 +100,14 @@ Under veckans gång har det varit viktigt för mig att komma in i implementation
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1h| 1h||
 |Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|1 h|  1h|
-|Implementation|Uppgifts-cms|Påbörjat|3 h| 1h|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Implementation|Uppgifts-cms|Klart|3 h| 1h|[1.5](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||Uppgifts tester|Klart|↑Uppgifts-cms| 1h||
 |Implementation|Rättigheter|Påbörjat|3 h| 3h|[1.9](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Implementation|Cache-buster för tillbaka-knapp i webbläsaren|Klart|1 h| 1h||
-|Peer review|Feedback till Grupp 3|Ej påbörjat|3 h| 3h||
-|Dokumentation|Uppdatera dok. från feedback|Ej påbörjat| 3h| 1h||
-|Dokumentation|Uppdatera tidsrapport|Ej påbörjat| 3h| 2h||
-|Dokumentation|Planera v7 (Iterationsplan, tidsrapporter)|Ej påböjrat|3h| 1h||
+|Peer review|Feedback till Grupp 3|Klart|3 h| 3h||
+|Dokumentation|Uppdatera dok. från feedback|Klart| 3h| 1h||
+|Dokumentation|Uppdatera tidsrapport|Klart| 3h| 2h||
+|Dokumentation|Planera v9 (Iterationsplan, tidsrapporter)|Påböjrat|3h| 1h||
 |**Sammanlagt**|||**20 h**|**15 h**|
 
 Denna veckan började jag  med att diskutera tidsrapporterna med mina arbetskamrater. Jag hade några synpunkter på deras tidsrapporter och vill att de skriver mer detaljerad information om vad som gjorts i veckan. 
