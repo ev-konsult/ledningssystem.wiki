@@ -111,3 +111,19 @@ Jag missade tyvärr kundmötet, men har blivit uppdaterad om vilken feedback vi 
 |**Sammanlagt**||||**20 timmar**|**19.5 timmar**|
 
 Jag hittade en bugg vid det sista integrationstestet, där man inte kunde ta bort användare som är kopplade till en uppgift. Därför tog det lite längre tid än planerat, då tiden för fixandet av buggen räknades med.
+
+I övrigt har jag jobbat mycket med integrationstester, och buggfixar som har uppkommit vid testningen.
+
+Under kundmötet kom det fram att kunden vill att vi ska prioritera hanteringen av dokument, för styrdokument och liknande. Därför blir vecka 9 antagligen lite annorlunda än planerat, då vi hade tänkt att spendera mycket tid på att jobba med rollsystemet.
+
+## Vecka 9
+
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|------|----|-------|------|----------:|----------:|
+|-|Möte|Handledning|Ej påbörjat|0.5 timmar||
+|-|Möte|Kundmöte|Ej påbörjat|2 timmar||
+|2.2 - Dokumenthantering|Implementation|Tillägning av dokument|Ej påbörjat|3 timmar||
+|2.2 - Dokumenthantering|Implementation|Filtrering av dokument|Ej påbörjat|3 timmar||
+|2.2 - Dokumenthantering|Testning|Testning av tillägning av dokument|Ej påbörjat|2 timmar||
+
+|**Sammanlagt**||||**20 timmar**|**19.5 timmar**|
