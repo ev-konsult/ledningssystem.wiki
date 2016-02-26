@@ -5,7 +5,8 @@
 |2 (v.5)|20 timmar| 19.5 timmar|
 |3 (v.6)|20 timmar| 20.5 timmar|
 |4 (v.7)|20 timmar| 19.5 timmar|
-|Sammanlagt||**80 timmar**|
+|5 (v.8)|20 timmar| 19.5 timmar|
+|Sammanlagt||**99.5 timmar**|
 
 Jag delar ansvar över tekniken på backend med Alex. Det innebär att jag huvudsakligen jobbar med Ruby och skriver kod på serversidan. Jag har också ansvar över testerna. Det innebär att jag ser till så att arbetsflödet med tester fungerar så smidigt som möjligt, och håller ett extra öga på applikationens testsvit.
 
@@ -95,7 +96,7 @@ Jag missade tyvärr kundmötet, men har blivit uppdaterad om vilken feedback vi 
 |------|----|-------|------|----------:|----------:|
 |-|Möte|Handledning|Klart|0.5 timmar|0.5 timmar|
 |-|Dokumentation|Skriva peer-review|Klart|2 timmar|2 timmar|
-|-|Möte|Kundmöte|Ej påbörjat|2 timmar||
+|-|Möte|Kundmöte|Klart|2 timmar|1 timme|
 |1.1 - Inloggningssystem|Implementation|Säkra åtkomst av resurser från oinloggade|Klart|2 timmar| 1 timme |
 |1.8 - Ge uppgifter|Implementation|Fylla i checkboxar vid editering av uppgifter|Klart|2 timmar|0.5 timme|
 |1.8 - Ge uppgifter|Implementation|Göra om sökning av användare i taskvy så att checkboxarna kan vara ifyllda|Klart|2 timmar|1.5 timme|
@@ -105,6 +106,7 @@ Jag missade tyvärr kundmötet, men har blivit uppdaterad om vilken feedback vi 
 |1.3 - Administrationsverktyg |Test|Integrationstest av admin som söker användare|Klart|2 timmar|1 timme|
 |Issue #147|Fix|Översättning för enums|Klart|1 timme|1.5 timme|
 |1.7 - Uppgifts-CMS|Buggfix|Fixade bugg med tillägning av task|Klart|Spontant|2 timmar|
+|1.7 - Uppgifts-CMS|Buggfix|Länkar och access control|Klart|Spontant|1 timme|
 |1.7 - Uppgifts-CMS, 1.1 - Inloggningssystem|Test|Integrationstest av admin som hanterar tasks|Klart|0.5 timmar|2 timmar|
 |**Sammanlagt**||||**20 timmar**|**19.5 timmar**|
 
