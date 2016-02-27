@@ -100,6 +100,6 @@
 |Front-End|Dashboard|Pågående|5 h|-||
 |↑|Fix: Skilj på admin och user|Pågående|5 h|-||
 |Test|Heuristisk utvärdering|Ej påbörjad|2 h|-||
-|Möte|Kundmöte|Klart|2 h|-||
-|**Sammanlagt**|||**20 h**|**22.5 h**||
+|Möte|Kundmöte|Klart|2 h|1 h||
+|**Sammanlagt**|||**20 h**|**23.5 h**||
 |…|…|…|…|…|…|
