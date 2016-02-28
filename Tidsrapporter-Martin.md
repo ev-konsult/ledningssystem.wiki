@@ -3,9 +3,10 @@
 |----|-------|------|
 |1 (v.4)|20 h|20,5 h|
 |2 (v.5)|20 h|20 h|
-|3 (v.5)|20 h|-|
-|4 (v.5)|20 h|-|
-|Sammanlagt||**20,5 h**|
+|3 (v.6)|20 h|20 h|
+|4 (v.7)|20 h|17,5 h|
+|5 (v.8)|20 h|16 h|
+|Sammanlagt||**94 h**|
 
 ##_Iteration 1_ _Vecka 4_
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
@@ -83,16 +84,27 @@ Under fjärde veckan har jag implementerat css och JavaScript och även fortsatt
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h| 1 h||
-|Möte|Kundmöte|Ej klart|1 h|-||
-|Möte|Gruppmöte|Ej klart|3 h| -||
+|Möte|Kundmöte|Klart|1 h|1 h||
+|Möte|Gruppmöte|Klart|3 h| 3 h||
 |Möte|Peer-Review|Klart|3 h| 2 h ||
-|Implementation|Styling utav dashboard|Ej klart|3 h| - |[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation), [3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Användartest|Läsa på om heuristisk utvärdering|Pågår|2 h| - ||
-|Användartest|Läsa på om användartestning|Pågår|2 h| - ||
+|Implementation|Styling utav dashboard|Pågår|3 h| 1 h |[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation), [3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Användartest|Läsa på om heuristisk utvärdering|Klart|2 h| 2 h ||
+|Användartest|Läsa på om användartestning|Klart|2 h| 2 h ||
 |Användartest|Test med utomstående|Klart|2 h| 1 h ||
-|Användartest|Dokumentation|Pågår|2 h| -||
-|Dokumentation|Egen tidsrapport V.5|Ej klart |1 h| - ||
-|**Sammanlagt**|||**20 h**|**-**||
+|Användartest|Dokumentation|Klart|2 h| 2 h||
+|Dokumentation|Egen tidsrapport V.5|Klart |1 h| 1 h ||
+|**Sammanlagt**|||**20 h**|**16 h**||
 |…|…|…|…|…|…|
 Denna veckan började vi med att göra en Peer-review på grupp 3. Jag har tänkt att fortsätta med implementationen utav baskrav nummer 3.2 och 3.8 **men** prioritering för mig denna veckan ligger på att ordna med användartest och även titta på det som kallas heuristisk test för att få en bättre inblick i hur det fungerar.
 
+##_Iterationer 6_ _Vecka 9_
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Ej klart|1 h| - ||
+|Möte|Kundmöte|Ej klart|1 h| - ||
+|Möte|Gruppmöte|Ej klart|3 h| - ||
+|Implementation|Styling utav dashboard|Pågår|5 h| - | |
+|Dokumentation|Egen tidsrapport V.5|Klart |1 h| - ||
+|**Sammanlagt**|||**20 h**|**-**||
+|…|…|…|…|…|…|
+Denna veckan är tanken att jobba vidare med implementation utav dashbord...
