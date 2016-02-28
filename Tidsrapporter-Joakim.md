@@ -95,11 +95,24 @@
 |Front-End|Layout|Pågående|5 h|-||
 |↑|Javascript: välkomnstmeddelande ändras beroende av tid på dygnet|Klart|-|1.5 h||
 |↑|Fix: Byta ut ikoner från Glyphs.co med glyphicons som erbjuds av Bootstrap|Klart|-|2.5 h||
-|↑|Styling: Förtydliga när menyknappen är aktiv och inaktiv |Klart|-|1 h||
-|↑|Styling: Responsivitet av användarens dropdown-meny |Klart|-|1 h||
-|Front-End|Dashboard|Pågående|5 h|-||
-|↑|Fix: Skilj på admin och user|Pågående|5 h|-||
+|↑|Styling: Förtydliga när menyknappen är aktiv och inaktiv |Klart|-|1.5 h||
+|↑|Styling: Responsivitet av användarens dropdown-meny |Klart|-|2.5 h||
+|Front-end|Fix: Skilj på nyheter, uppgifter och användare (admin)|Pågående|2 h|-||
 |Test|Heuristisk utvärdering|Ej påbörjad|2 h|-||
 |Möte|Kundmöte|Klart|2 h|1 h||
-|**Sammanlagt**|||**20 h**|**23.5 h**||
+|**Sammanlagt**|||**20 h**|**20.5 h**||
+|…|…|…|…|…|…|
+
+#Iteration 6 v. 9
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Ej påbörjad|1 h|-||
+|Möte|Peer-review|Ej påbörjad|2 h|-||
+|Test|Heuristisk utvärdering|Ej påbörjad|2 h|-||
+|Front-end|Styling: Användarens vy nyheter|Ej påbörjat|5 h|-||
+|Front-end|Styling: Användarens vy uppgifter|Ej påbörjat|5 h|-||
+|Front-end|Fix: användarmenyn och sidomenyn ska kunna visas samtidigt|Ej påbörjat|2 h|-||
+|Front-end|Implementering: Statistik (från lumino template)|Ej påbörjat|2 h|-||
+|Möte|Kundmöte|Klart|1 h|1 h||
+|**Sammanlagt**|||**20 h**|**-**||
 |…|…|…|…|…|…|
