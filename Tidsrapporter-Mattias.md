@@ -52,14 +52,19 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 
 * Fick problem med github, och merge conflicts. Fick ta bort och börja om detta förstörde mycket arbete..
 
-## Vecka 6
+## Vecka 7
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |----|-------|--------|------|----------:|----------:|
 |    |Möte   |Handledning|Klart|1 timme|1 timme|
-||Möte|Kundmöte|Ej påbörjat|1 timme||
-||Presentation|Skapa presentation|Ej påbörjat|2 timmar||
-||Dokumentation|Egen tidsrapport|Påbörjat|1 timme|1 timme|
-||Implementation|Uppgifts-cms|Klart|3 timmar |3.5 timmar |
-||Implementation|Översättning vid felmeddelande|Klart|1 timme |1 timme |
-||Front-end|Hjälpa till med design|Ej påbörjad|2 timmar||
-||         |       | **Totalt**  | timmar| timmar|
+||Möte|Kundmöte|Klart|2 timmar|2 timmar|
+||Presentation|Skapa presentation|Klart|2 timmar|3 timmar|
+||Presentation|Kolla på presentationer|Klart|2 timmar|2 timmar|
+||Dokumentation|Egen tidsrapport|Klart|1 timme|1.5 timme|
+||Dokumentation|Uppdatera mjukvaruarkitekturen|Klart|1 timme|1.5 timme|
+||Implementation|Skapa ny modell "Task", migrera db|Klart|2 timmar|0,5 timme|
+||Implementation|Uppdatera seeds|Klart| 0.5 timme|0,5 timme|
+||Implementation|Validering för ny modell|Klart|0.5 timme|0,5 timme|
+||Implementation|Skriva nya tester för "Task"|Klart|0.5h|2 timmar|
+||Implementation|Eng->sv i vyn|Klart|0.5h|1 timme|
+||Front-end|Hjälpa till med design|Klar|2 timmar|2 timmar|
+||         |       | **Totalt**  |20 timmar|17,5 timmar|
