@@ -5,8 +5,9 @@
 |1 (v.4)|20 h|15 (22) h|
 |2 (v.5)|20 h|19 (22) h|
 |3 (v.6)|20 h|20 (23) h|
-|4 (v.7)|20 h|13 (13) h|
-|Sammanlagt||**22 timmar**|
+|4 (v.7)|20 h|13 h|
+|5 (v.8)|20 h|20,5 h||6 (v.9)|20 h| h|
+|Sammanlagt||**74,5 (100,5) h**|
 *Tid i parentes är tid inkluderat med studier*
 
 #Iteration 1 v. 4
@@ -66,9 +67,6 @@
 #Iteration 4 v. 7
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Studera|Ruby on Rails|Löpande|(16 h)|-||
-|Studera|SASS|Löpande|(6 h)|-||
-|Studera|Bootstrap|Löpande|(6 h)|-||
 |Möte|Handledning|Klart|1 h|1 h||
 |Front-End|Styling: ikon för profilbild|Klart|1 h|2 h||
 |Front-End|Fix: Skilj på admin och user|Pågående|5 h|3 h||
@@ -79,7 +77,7 @@
 |Möte|Kundmöte|Klart|2 h|-||
 |Möte|Peer-review|Klart|1 h|-||
 |Möte|Presentation|Klart|2 h|-||
-|**Sammanlagt**|||**20 h**|**13 (13) h**||
+|**Sammanlagt**|||**20 h**|**13 h**||
 |…|…|…|…|…|…|
 
 #Iteration 5 v. 8
