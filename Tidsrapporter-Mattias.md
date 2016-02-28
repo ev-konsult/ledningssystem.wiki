@@ -68,3 +68,17 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Implementation|Eng->sv i vyn|Klart|0.5h|1 timme|
 ||Front-end|Hjälpa till med design|Klar|2 timmar|2 timmar|
 ||         |       | **Totalt**  |20 timmar|17,5 timmar|
+
+
+## Vecka 8
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|----|-------|--------|------|----------:|----------:|
+||Möte |Handledning|Klart|1 timme|1 timme|
+||Möte|Kundmöte|Klart|2 timmar|2 timmar|
+||Dokumentation|Egen tidsrapport|Klart|1 timme|1.5 timme|
+||Dokumentation|Peer-review|Klart|2 timme|2 timme|
+||Dokumentation|Uppdatera mjukvaruarkitekturen och risklistan|Klart|1 timme|2 timmar|
+||Implementation|Uppgifts-cms|Klart|3 timmar|1,5 timmar|
+||Implementation|Rättigheter|påbörjat|3 timmar|3 timmar|
+||Implementation|cache-buster för tillbaka knappen|Klart|1 timme|1 timme|
+||         |       | **Totalt**  |20 timmar|14,5 timmar|
