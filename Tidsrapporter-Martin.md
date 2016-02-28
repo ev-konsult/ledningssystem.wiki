@@ -108,3 +108,4 @@ Denna veckan började vi med att göra en Peer-review på grupp 3. Jag har tänk
 |**Sammanlagt**|||**20 h**|**-**||
 |…|…|…|…|…|…|
 Denna veckan är tanken att jobba vidare med implementation utav dashbord...
+Övriga 9 h får tillkomma på måndag då jag inte vet just nu vad jag ska göra.
