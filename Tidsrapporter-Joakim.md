@@ -104,11 +104,10 @@
 #Iteration 6 v. 9
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Möte|Handledning|Ej påbörjad|1 h|-||
-|Möte|Peer-review|Ej påbörjad|2 h|-||
+|Möte|Handledning|Klart|1 h|0.5 h||
 |Test|Heuristisk utvärdering|Ej påbörjad|2 h|-||
-|Front-end|Styling: Användarens vy nyheter|Ej påbörjat|5 h|-||
-|Front-end|Styling: Användarens vy uppgifter|Ej påbörjat|5 h|-||
+|Front-end|Styling: Användarens vy nyheter|Ej påbörjat|6 h|-||
+|Front-end|Styling: Användarens vy uppgifter|Ej påbörjat|6 h|-||
 |Front-end|Fix: användarmenyn och sidomenyn ska kunna visas samtidigt|Ej påbörjat|2 h|-||
 |Front-end|Implementering: Statistik (från lumino template)|Ej påbörjat|2 h|-||
 |Möte|Kundmöte|Klart|1 h|-||
