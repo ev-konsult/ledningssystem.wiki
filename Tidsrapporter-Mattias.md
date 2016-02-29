@@ -6,6 +6,7 @@
 |3 (v.6)|20 timmar|23 timmar|
 |4 (v.7)|20 timmar|17,5 timmar|
 |5 (v.8)|20 timmar|14,5 timmar|
+|6 (v.9)|20 timmar|? timmar|
 |Sammanlagt||**92,15 timmar**|
 
 ## Vecka 4
@@ -92,3 +93,14 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Implementation|Rättigheter|påbörjat|3 timmar|3 timmar|
 ||Implementation|cache-buster för tillbaka knappen|Klart|1 timme|1 timme|
 ||         |       | **Totalt**  |20 timmar|14,5 timmar|
+
+## Vecka 9
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|----|-------|--------|------|----------:|----------:|
+||Möte |Handledning|Klart|1 timme|1 timme|
+||Möte|Kundmöte|Ej påbörjat|2 timmar||
+||Dokumentation|Egen tidsrapport|Påbörjat|1 timme||
+||Dokumentation|Uppdatera mjukvaruarkitekturen|Påbörjat|1.5 timme||
+||Implementation|Dokument hantering|Påbörjat|3 timmar||
+||Implementation|Rättigheter|påbörjat|4 timmar||
+||         |       | **Totalt**  |20 timmar| ? timmar|
