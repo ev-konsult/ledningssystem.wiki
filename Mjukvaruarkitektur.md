@@ -9,6 +9,11 @@ Varje modul kan hanteras av en "resurs" som har en dedikerad modell, controller,
 Rails MVC-struktur gör det också lättare för oss att hålla isär ansvarsområden. Vyerna är till exempel separerade från controllers och modeller, och personerna som jobbar med dem behöver därför inte oroa sig över att förstöra något som andra gruppmedlemmar arbetar på.
   
 En ytterligare fördel är testning av applikationen. Det är lätt att skriva och köra tester för specifika områden av applikationen när man har en bra MVC-struktur. Vi kom snabbt in i en rutin där vi testar kod som vi producerar.
+
+*Gems
+Vi har med gems som en av våra topp risker på grund av att eftersom vi använder oss av olika gems i projektet så finns det alltid en chans att det dessa skapar problem. Det kan vara allt från att de måste hållas uppdaterade och gör man ej detta så kan stora delar av vår applikation krascha. Åtgärden för detta är att vi inte till 100 % litar på våra gems utan dubbel kollar ofta så att alla är uppdaterade och fungerar som de ska. 
+
+*Nedan kan du se de gem som vi själva har lagt till för användning i vår applikation.
   
 Databasmodell
 ![Databasemodel](https://github.com/ev-konsult/ledningssystem/blob/master/databasmodell.png)
@@ -18,7 +23,7 @@ Här är en bild som visar hur arkitekturen ser ut i Ruby on Rails:
   
 ![Rails MVC](http://i.imgur.com/xkqYfOf.png)
 
-Gems som vi använder oss av i vårt projekt.
+*Gems som vi använder oss av i vårt projekt.
 
 | Gem  | Namn  | Användning  | GitHub  |
 | ---- |:-------------:| -----:|-----:|-----:|
