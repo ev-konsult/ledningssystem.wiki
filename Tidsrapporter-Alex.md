@@ -1,9 +1,13 @@
 #Sammanlagd tid
 |Iteration(vecka)|Skattad tid|Verklig tid|
 |----|-------|------|
-|1 (v.4)|20 timmar|11|
+|1 (v.4)|20 timmar|11 timmar|
 |2 (v.5)|20 timmar|20 timmar|
-|Sammanlagt||**31 timmar**|
+|3 (v.6)|20| 18 timmar|
+|4 (v.7)|20| 13.5 timmar |
+|5 (v.8)|20 | 8 timmar |
+|6 (v.9)|   |         |
+|Sammanlagt||**70.5 timmar**|
 
 ## Vecka 4
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
@@ -75,6 +79,24 @@ Den här veckan hade vi tänkt påbörja ett CMS för statistik. Det fick dock l
 |------|----|-------|------|----------:|----------:|
 |-|Möte|Handledning|Klart|0.5 timmar|0.5 timmar|
 |-|Dokumentation|Skriva peer-review|Klart|2 timmar|2 timmar|
-|-|Möte|Kundmöte|Ej påbörjat|2 timmar| |
+|-|Möte|Kundmöte|Ej påbörjat|2 timmar|1 timme |
 |1.1|Implementation|Säkra åtkomst av resurser från oinloggade|Klart|2 timmar|1 timme|
-||**Sammanlagt**|||****|****|
+|1.7|Implementation|Färdigställning av editering av tasks|Klart|Spontan|1.5 timme|
+|   |Implementation|Fixa Issues|Ej påbörjat|14.5 timmar | 0 timmar|
+||**Sammanlagt**|||**20**|**8 timmar**|
+Den här iterationen har fått lida lite, både planeringen och den verkliga tiden. Mycket av detta är på grund av den andra kursen samt externa orsaker. Väldigt dålig vecka, nästa får det bli skärpning!
+
+# Vecka 9
+
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|------|----|-------|------|----------:|----------:|
+|-|Möte|Handledning|Ej påbörjat|0.5 timmar||
+|-|Möte|Kundmöte|Ej påbörjat|2 timmar||
+|2.2 - Dokumenthantering|Implementation|Tillägning av dokument|Ej påbörjat|3 timmar||
+|2.2 - Dokumenthantering|Implementation|Filtrering av dokument|Ej påbörjat|3 timmar||
+|2.2 - Dokumenthantering|Testning|Testning av tillägning av dokument|Ej påbörjat|2 timmar||
+|1.9 - Befattningar | Implementation| Roller för användare i systemet|Ej påbörjat| 3 timmar||
+|1.9 - Befattningar | Tester        | Tester av olika roller         |EJ påbörjat| 3 timmar||
+|**Sammanlagt**||||**16.5 timmar**||
+
+Eva tyckte på mötet att styrdokument skulle prioriteras den här veckan. 
