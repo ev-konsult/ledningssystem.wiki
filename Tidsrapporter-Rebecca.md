@@ -6,7 +6,8 @@ _Här skrivs alla uppgifter Rebecca varit med på under iterationerna._
 |2 (v.5)|20 timmar|21.5 timmar|
 |3 (v.6)|20 timmar|19 timmar|
 |4 (v.7)|20 timmar|19.5 timmar|
-|Sammanlagt||**80 timmar**|
+|5 (v.8)|20 timmar|17 timmar|
+|Sammanlagt||**97 timmar**|
 
 Min främsta uppgift jag har är att planera veckans arbete utefter iterationerna, på så sätt kan jag fördela upp arbetetsuppgifter till mina arbetskamrater.
 Ännu en viktig uppgift jag har är att se till att all dokumentation utförs korrekt. Jag är ansvarig för att se till att alla mina gruppmedlemmar utför deras till delade uppgifter och att dem försöker få in deras 20 timmars arbete i veckan. 
@@ -107,8 +108,8 @@ Under veckans gång har det varit viktigt för mig att komma in i implementation
 |Peer review|Feedback till Grupp 3|Klart|3 h| 3h||
 |Dokumentation|Uppdatera dok. från feedback|Klart| 3h| 1h||
 |Dokumentation|Uppdatera tidsrapport|Klart| 3h| 2h||
-|Dokumentation|Planera v9 (Iterationsplan, tidsrapporter)|Påböjrat|3h| 1h||
-|**Sammanlagt**|||**20 h**|**15 h**|
+|Dokumentation|Planera v9 (Iterationsplan, tidsrapporter)|Klart|3h| 3h||
+|**Sammanlagt**|||**20 h**|**17 h**|
 
 Denna veckan började jag  med att diskutera tidsrapporterna med mina arbetskamrater. Jag hade några synpunkter på deras tidsrapporter och vill att de skriver mer detaljerad information om vad som gjorts i veckan. 
 
