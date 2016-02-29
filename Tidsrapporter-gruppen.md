@@ -62,7 +62,7 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 # Iteration 5 v. 8
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |----|-------|------|----------:|----------:|
-|Möte|Handledning|Ej påbörjat|1 h| h|
-|Möte|Kundmöte|Ej påbörjat|1 h| h|
-|Dokumentation|Peer review|Ej påbörjat|1 h| h|
-|Sammanlagt|||3 timmar| timmar|
+|Möte|Handledning|Klart|1 h| 1h|
+|Möte|Kundmöte|Klart|1 h| 1h|
+|Dokumentation|Peer review|KlartT|1 h| 2h|
+|Sammanlagt|||3 timmar| 4timmar|
