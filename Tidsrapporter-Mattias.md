@@ -1,3 +1,13 @@
+#Sammanlagd tid
+|Iteration(vecka)|Skattad tid|Verklig tid|
+|----|-------|------|
+|1 (v.4)|20 timmar|11,15 timmar|
+|2 (v.5)|22 timmar|26 timmar|
+|3 (v.6)|20 timmar|23 timmar|
+|4 (v.7)|20 timmar|17,5 timmar|
+|5 (v.8)|20 timmar|14,5 timmar|
+|Sammanlagt||**92,15 timmar**|
+
 ## Vecka 4
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |----|-------|--------|------|----------:|----------:|
@@ -10,7 +20,7 @@
 ||Dokumentation|Vision och risklista| Klart|3 timmar|2.5 timmar|
 ||Dokumentation|Kravlista| Klart| 1 timme| 1 timme |
 ||Implementation| Genomgång av kod| Klart| 1 timmar |45 minuter|
-||         |       | **Totalt**  | timmar |11.15 timmar  |
+||         |       | **Totalt**  |20 timmar |11.15 timmar  |
 
 Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. Får jobba ifatt detta kommande vecka.
 
