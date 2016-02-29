@@ -26,4 +26,5 @@ Gems som vi använder oss av i vårt projekt.
 | gem  |'faker', '1.6.1'| Random "fake" användare i databasen| https://github.com/stympy/faker |
 | gem  |'tinymce-rails'| Texteditor | https://github.com/spohlenz/tinymce-rails |
 | gem  |'puma',           '2.11.1'| Server |https://github.com/puma/puma | 
-| gem  |'simple_calendar', "~> 2.0"| Server |https://github.com/excid3/simple_calendar| 
+| gem  |'simple_calendar', "~> 2.0"| Server |https://github.com/excid3/simple_calendar|
+| gem  |'paperclip', "~> 4.3"| bild och pdf uppladdning|https://github.com/thoughtbot/paperclip| 
