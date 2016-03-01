@@ -106,9 +106,11 @@
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h|0.5 h||
 |Test|Heuristisk utvärdering|Ej påbörjad|2 h|-||
-|Front-end|Styling: Användarens vy nyheter|Ej påbörjat|6 h|-||
+|Front-end|Styling: Användarens vy nyheter|Påbörjat|6 h|1 h||
 |Front-end|Styling: Användarens vy uppgifter|Ej påbörjat|6 h|-||
 |Front-end|Fix: användarmenyn och sidomenyn ska kunna visas samtidigt|Ej påbörjat|2 h|-||
+|Front-end|Fix: problem med profilmenyn|Klart|-|0.5 h||
+|Front-end|Styling: separerade användarnamn och dropdown-togglen i sidomenyn (user)|Klart|-|1.5 h||
 |Front-end|Implementering: Statistik (från lumino template)|Ej påbörjat|2 h|-||
 |Möte|Kundmöte|Klart|1 h|-||
 |**Sammanlagt**|||**20 h**|**-**||
