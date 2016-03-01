@@ -116,3 +116,13 @@ Denna veckan började jag  med att diskutera tidsrapporterna med mina arbetskamr
 Vi hade lite problem med våra tester vid implementationen utav rättigheter som gjorde att detta tog längre tid. Dock fortfarande inom tids-ramen.
 
 Mina timmar denna veckan har blivit något mindre då kursen som jag läser samtidigt har tagit mer utav min tid.
+
+#Iteration 6 v. 9 **Construction**
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|1 h|  h|
+|Implementation|Rättigheter|Påbörjat|7h| 3h|[1.9](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Implementation|Tooltip|Ej påbörjat|6h| h|[Issue #168](https://github.com/ev-konsult/ledningssystem/issues/168)|
+|Dokumentation|Uppdatera dok. (Tidsrapporter, iterationsplaner osv.)|Ej påbörjat| 3h| h||
+|Dokumentation|Planera v9 (Iterationsplan, tidsrapporter)|Ej påbörjat|3h| h||
+|**Sammanlagt**|||**20 h**|** h**|
