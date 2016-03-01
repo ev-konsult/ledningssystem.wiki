@@ -15,6 +15,7 @@
 3. [Iterationsplan 3 - v6](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-3)
 4. [Iterationsplan 4 - v7](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-4)
 5. [Iterationsplan 5 - v8](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-5)
+6. [Iterationsplan 6 - v9](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-6)
 
 ##Tester
 * [Testrutin](https://github.com/ev-konsult/ledningssystem/wiki/Testrutin)  
