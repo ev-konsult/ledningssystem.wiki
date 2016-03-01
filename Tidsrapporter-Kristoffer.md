@@ -128,6 +128,7 @@ Under kundmötet kom det fram att kunden vill att vi ska prioritera hanteringen 
 |1.9 - Roller|Implementering|Modeller och migrationer för roller|Klart|1.5 timmar|1.5 timmar|
 |1.9 - Roller|Implementering|Ändringar i vy och controller för roller|Klart|1 timme|1.5 timme|
 |1.9 - Roller|Fix|Fixa buggar och testfel som uppstod med rollerna|Klart|1 timme|1 timme|
+|David Grenmyr!|Implementering|AJAX-sortering av användare|Klart|Spontant|2.5 timmar|
 |**Sammanlagt**||||**20 timmar**||
 
 Övrig tidsplanering får fyllas i på måndag då jag inte är helt säker på vad som ska prioriteras högst.
