@@ -4,7 +4,7 @@
 | Handledningsmöte |Klart|
 | Kundmöte |Klart|
 | Peer review |Klart|
-| Uppdatera dok m. feedback |Ej påbörjat|
+| Uppdatera dok m. feedback |Klart|
 | Uppdatera tester |Klart|
 
 ###Fokus
