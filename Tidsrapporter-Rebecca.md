@@ -120,9 +120,9 @@ Mina timmar denna veckan har blivit något mindre då kursen som jag läser samt
 #Iteration 6 v. 9 **Construction**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|1 h|  h|
-|Implementation|Rättigheter|Påbörjat|7h| 3h|[1.9](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Implementation|Tooltip|Ej påbörjat|6h| h|[Issue #168](https://github.com/ev-konsult/ledningssystem/issues/168)|
-|Dokumentation|Uppdatera dok. (Tidsrapporter, iterationsplaner osv.)|Ej påbörjat| 3h| h||
+|Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|2 h|  1h|
+|Implementation|Rättigheter|Påbörjat|6h| 3h|[1.9](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Implementation|Tooltip|Ej påbörjat|4h| 2h|[Issue #168](https://github.com/ev-konsult/ledningssystem/issues/168)|
+|Dokumentation|Uppdatera dok. (Tidsrapporter, iterationsplaner osv.)|Ej påbörjat| 5h| h||
 |Dokumentation|Planera v9 (Iterationsplan, tidsrapporter)|Ej påbörjat|3h| h||
-|**Sammanlagt**|||**20 h**|** h**|
+|**Sammanlagt**|||**20 h**|** 6h**|
