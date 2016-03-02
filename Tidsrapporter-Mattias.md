@@ -102,5 +102,6 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Dokumentation|Egen tidsrapport|Påbörjat|1 timme||
 ||Dokumentation|Uppdatera mjukvaruarkitekturen|Påbörjat|1.5 timme||
 ||Implementation|Dokument hantering|Påbörjat|3 timmar||
-||Implementation|Rättigheter|påbörjat|4 timmar||
+||Implementation|Rättigheter|påbörjat|4 timmar|4 timmar|
+||Implementation|Tooltips för välja roll|4 timmar|2 timmar|
 ||         |       | **Totalt**  |20 timmar| ? timmar|
