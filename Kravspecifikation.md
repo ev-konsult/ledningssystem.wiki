@@ -11,7 +11,7 @@
 |1.6|Skapa ny Statistik|Ej påbörjat|Ej påbörjat|Låg|1.7|
 |1.7|Uppgifts-cms|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|1.1|
 |1.8|Ge uppgifter|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|1.1, 1.7, 1.9|
-|1.9|Befattningar/roller i systemet|Ej påbörjat|Ej påbörjat|Hög|Alla baskrav|
+|1.9|Befattningar/roller i systemet|Påbörjat|[Påbörjat](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|Alla baskrav|
 
 
 ### 2. Funktionella **extrakrav**
