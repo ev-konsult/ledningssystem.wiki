@@ -1,6 +1,6 @@
 #Mjukvaruarkitektur 
 
-När kunden beskrev applikationen och dess baskrav för oss, visade det sig att applikationen som hon ville ta fram är uppdelad i olika delar för ett skräddarsytt system som hanterar specifika områden. Exempelvis en del som hanterar nyhetsinlägg, en del som hanterar statistik, och en del som hanterar uppgifter som ska färdigställas av dem anställda.
+När kunden beskrev applikationen och dess baskrav för oss, visade det sig att applikationen som hon ville ta fram är uppdelad i olika delar för ett skräddarsytt system som hanterar specifika områden. Exempelvis en del som hanterar nyhetsinlägg, en del som hanterar statistik, och en del som hanterar uppgifter som ska färdigställas av de anställda.
   
 Detta blev en drivande faktor i beslutet av teknik och arkitektur för applikationen. Vi valde ramverket Ruby on Rails, på grund av att det ramverket använder en Model-View-Controller arkitektur som passar bra för att arbeta med denna typ av grundkrav.
  
