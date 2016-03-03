@@ -130,7 +130,7 @@ Under kundmötet kom det fram att kunden vill att vi ska prioritera hanteringen 
 |1.9 - Roller|Implementering|Ändringar i vy och controller för roller|Klart|1 timme|1.5 timme|
 |1.9 - Roller|Fix|Fixa buggar och testfel som uppstod med rollerna|Klart|1 timme|1 timme|
 |1.9 - Roller|Test|Test av rollers privilegier|Klart|1 timme|1 timme|
-|1.9 - Roller|Design|Checkboxar istället för dropdown för roller|Klart|Spontant|1 timme|
+|1.9 - Roller|Design|Checkboxar istället för dropdown för roller|Klart|Spontant|1.5 timmar|
 |1.9 - Roller|Design|Tooltips för att förklara roller|Klart|Spontant|1 timme|
 |1.9 - Roller|Fix|Fixa tester, seeds och access control efter rollerna|Klart|Panikspontant|1.5 timmar|
 |David Grenmyr!|Implementering|AJAX-sortering av användare|Klart|Spontant|2.5 timmar|
