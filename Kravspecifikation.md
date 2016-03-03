@@ -48,8 +48,8 @@
 |----|-------|---------|----------|----------|----|----------:|
 |4.1|Hashadelösenord till användarna|Klart|Baskrav|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|2.1, 1.1|
 |4.2|Trafiken går över HTTPS|Klart|x-krav|Klart|Hög|Inga beroenden|
-|4.3|CSRF-säkert|Ej påbörjat|x-krav|Ej påbörjat|Hög|1.1|
-|4.4|XSS-säkert|Ej påbörjat|x-krav|Ej påbörjat|Hög|1.1|
+|4.3|CSRF-säkert|Klart|x-krav|Ej påbörjat|Hög|1.1|
+|4.4|XSS-säkert|Klart|x-krav|Ej påbörjat|Hög|1.1|
 
 ### 5. Icke-funktionella krav
 |ID|Krav|Status|Ref.|Testbart|Prio.|Beroenden|
