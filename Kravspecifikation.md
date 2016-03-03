@@ -23,11 +23,11 @@
 |2.4|Ta sig till tidsrapportering|Ej påbörjat|Ej påbörjat|Hög|Inga beroenden|
 |2.5|Användare kommer åt alla roller|Påbörjat|[Påbörjat](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Medel|1.9|
 |2.6|Användare Kan lägga upp/ändra profilbild|Ej påbörjat|Ej påbörjat|Medel|1.1|
-|2.7|Användare har utbildning tillagd|Påbörjat|Ej påbörjat|Hög|Inga beroenden|
+|2.7|Användare har utbildning tillagd|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|Inga beroenden|
 |2.8|Rapportera händelse|Ej påbörjat|Ej påbörjat|Hög|1.7|
 |2.9|Användarens meddelanden|Ej påbörjat|Ej påbörjat|Hög|1.7|
 |2.10|Signera dokument|Ej påbörjat|Ej påbörjat|Medel|2.2|
-|2.11|Kontaktperson åt användare|Klart|Klart|Medel|1.1|
+|2.11|Kontaktperson åt användare|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Medel|1.1|
 
 ### 3. Användarvänlighet och designkrav
 |ID|Krav|Status|Referenser|Prio.|Beroenden|
