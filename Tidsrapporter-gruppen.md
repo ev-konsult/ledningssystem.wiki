@@ -6,9 +6,9 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 |5|21.5h|19.5h|20h|26h|19h|20|
 |6|19h|20.5h|18h|23h|20h|20|
 |7|19h|19.5h|13h|17.5h|13h|17.5h|
-|8|17h|19.5h|h|14.5h|20.5h|16h|
-|Sammanlagt /person|97h|99.5h|...|...|74.5h|94h|
-|Sammanlagt|för|hela|gruppen|...|...|**295.5**|
+|8|17h|19.5h|8h|14.5h|20.5h|16h|
+|Sammanlagt /person|97h|99.5h|70.5|92.25|74.5h|94h|
+|Sammanlagt|för|hela|gruppen|...|...|**527.75**|
 |...|...|...|...|...|...|...|
 
 # Iteration 0 (uppstart) v. 3
@@ -66,3 +66,10 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 |Möte|Kundmöte|Klart|1 h| 1h|
 |Dokumentation|Peer review|KlartT|1 h| 2h|
 |Sammanlagt|||3 timmar| 4timmar|
+
+# Iteration 6 v. 9
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|----|-------|------|----------:|----------:|
+|Möte|Handledning|Klart|1 h| 1h|
+|Dokumentation|Feedback från tobias|KlartT|1 h| 2h|
+|Sammanlagt|||2 timmar| 3timmar|
