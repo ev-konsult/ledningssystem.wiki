@@ -122,6 +122,7 @@ Under kundmötet kom det fram att kunden vill att vi ska prioritera hanteringen 
 |------|----|-------|------|----------:|----------:|
 |-|Möte|Handledning|Klar|0.5 timmar|1 timme|
 |-|Möte|Kundmöte|Ej påbörjat|2 timmar||
+|-|Dokumentation|Fixa dokumentation efter tobbes feedback|Klart|1.5 timmar||
 |2.2 - Dokumenthantering|Implementation|Tillägning av dokument|Ej påbörjat|3 timmar||
 |2.2 - Dokumenthantering|Implementation|Filtrering av dokument|Ej påbörjat|3 timmar||
 |2.2 - Dokumenthantering|Testning|Testning av tillägning av dokument|Ej påbörjat|2 timmar||
@@ -129,6 +130,9 @@ Under kundmötet kom det fram att kunden vill att vi ska prioritera hanteringen 
 |1.9 - Roller|Implementering|Ändringar i vy och controller för roller|Klart|1 timme|1.5 timme|
 |1.9 - Roller|Fix|Fixa buggar och testfel som uppstod med rollerna|Klart|1 timme|1 timme|
 |1.9 - Roller|Test|Test av rollers privilegier|Klart|1 timme|1 timme|
+|1.9 - Roller|Design|Checkboxar istället för dropdown för roller|Klart|Spontant|1 timme|
+|1.9 - Roller|Design|Tooltips för att förklara roller|Klart|Spontant|1 timme|
+|1.9 - Roller|Fix|Fixa tester, seeds och access control efter rollerna|Klart|Panikspontant|1.5 timmar|
 |David Grenmyr!|Implementering|AJAX-sortering av användare|Klart|Spontant|2.5 timmar|
 |**Sammanlagt**||||**20 timmar**||
 
