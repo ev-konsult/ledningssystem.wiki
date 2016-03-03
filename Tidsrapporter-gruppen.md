@@ -8,6 +8,7 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 |7|19h|19.5h|13h|17.5h|13h|17.5h|
 |8|17h|19.5h|8h|14.5h|20.5h|16h|
 |Sammanlagt /person|97h|99.5h|70.5|92.25|74.5h|94h|
+|...|...|Guldstjärna|Effektivast|...|...|...|
 |Sammanlagt|för|hela|gruppen|...|...|**527.75**|
 |...|...|...|...|...|...|...|
 
