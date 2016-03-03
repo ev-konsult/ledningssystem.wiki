@@ -122,7 +122,7 @@ Mina timmar denna veckan har blivit något mindre då kursen som jag läser samt
 |----|-------|------|----------:|----------:|---:|
 |Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|2 h|  1h|
 |Implementation|Rättigheter|Påbörjat|6h| 3h|[1.9](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Implementation|Tooltip|Ej påbörjat|4h| 2h|[Issue #168](https://github.com/ev-konsult/ledningssystem/issues/168)|
-|Dokumentation|Uppdatera dok. (Tidsrapporter, iterationsplaner osv.)|Ej påbörjat| 5h| h||
+|Implementation|Tooltip|Påbörjat|4h| 2h|[Issue #168](https://github.com/ev-konsult/ledningssystem/issues/168)|
+|Dokumentation|Uppdatera dok. (Tidsrapporter, iterationsplaner osv.)|Påbörjat| 5h| 2h||
 |Dokumentation|Planera v9 (Iterationsplan, tidsrapporter)|Ej påbörjat|3h| h||
-|**Sammanlagt**|||**20 h**|** 6h**|
+|**Sammanlagt**|||**20 h**|** 8h**|
