@@ -106,7 +106,7 @@
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h|0.5 h||
 |Test|Heuristisk utvärdering|Ej påbörjad|2 h|-||
-|Front-end|Styling: Användarens vy nyheter|Påbörjat|6 h|1 h||
+|Front-end|Styling: Användarens vy nyheter|Klart|6 h|4 h||
 |Möte|Gruppmöte: Feedback från Tobbe|Klart|-|1.5 h||
 |Front-end|Styling: Användarens vy uppgifter|Ej påbörjat|6 h|-||
 |Front-end|Fix: användarmenyn och sidomenyn ska kunna visas samtidigt|Ej påbörjat|2 h|-||
