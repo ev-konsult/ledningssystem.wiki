@@ -21,7 +21,7 @@ Databasmodell
 
 Här är en bild som visar hur arkitekturen ser ut i Ruby on Rails:
   
-![Rails MVC](http://i.imgur.com/xkqYfOf.png)
+![Rails MVC](http://adrianmejia.com/images/rails_arch.png)
 
 *Gems som vi använder oss av i vårt projekt.
 
