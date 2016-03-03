@@ -8,6 +8,10 @@
 |Kopplingen mellan font och back|Alla|6|8|Många små möten, Use casen|Scrum-master|Kontinuerlig|2016-01-28|
 
 Gruppen fungerar bra tillsammans men det förekommer ofta konflikter när front-end och back-end har olika idéer om systemets arkitektur.
+
+Gems Vi har med gems som en av våra topp risker på grund av att eftersom vi använder oss av olika gems i projektet så finns det alltid en chans att det dessa skapar problem. Det kan vara allt från att de måste hållas uppdaterade och gör man ej detta så kan stora delar av vår applikation krascha. Åtgärden för detta är att vi inte till 100 % litar på våra gems utan dubbel kollar ofta så att alla är uppdaterade och fungerar som de ska.
+
+I [Mjukvaruarktekturen](https://github.com/ev-konsult/ledningssystem/wiki/Mjukvaruarkitektur) kan du se de gem som vi själva har lagt till för användning i vår applikation.
   
 ##Riskspecifikation
 |Risk|Krav|Riskfaktor|Påverkan|Åtgärd|Ansvarig|Status|Datum|
