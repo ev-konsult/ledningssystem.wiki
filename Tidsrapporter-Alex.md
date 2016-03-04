@@ -90,13 +90,16 @@ Den här iterationen har fått lida lite, både planeringen och den verkliga tid
 
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
-|-|Möte|Handledning|Ej påbörjat|0.5 timmar||
+|-|Möte|Handledning|Ej påbörjat|0.5 timmar|1 timme|
 |-|Möte|Kundmöte|Ej påbörjat|2 timmar||
 |2.2 - Dokumenthantering|Implementation|Tillägning av dokument|Ej påbörjat|3 timmar||
 |2.2 - Dokumenthantering|Implementation|Filtrering av dokument|Ej påbörjat|3 timmar||
 |2.2 - Dokumenthantering|Testning|Testning av tillägning av dokument|Ej påbörjat|2 timmar||
-|1.9 - Befattningar | Implementation| Roller för användare i systemet|Ej påbörjat| 3 timmar||
-|1.9 - Befattningar | Tester        | Tester av olika roller         |EJ påbörjat| 3 timmar||
+|1.9 - Roller|Implementering|Modeller och migrationer för roller|Klart|1.5 timmar|1.5 timmar|
+|1.9 - Roller|Implementering|Ändringar i vy och controller för roller|Klart|1 timme|1.5 timme|
+|1.9 - Roller|Fix|Fixa buggar och testfel som uppstod med rollerna|Klart|1 timme|1 timme|
+|1.9 - Roller|Test|Test av rollers privilegier|Klart|1 timme|1 timme|
+|1.9 - Roller|Design|Tooltips för att förklara roller|Klart|Spontant|1 timme|
 |**Sammanlagt**||||**16.5 timmar**||
 
 Eva tyckte på mötet att styrdokument skulle prioriteras den här veckan. 
