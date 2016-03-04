@@ -123,6 +123,7 @@ Under kundmötet kom det fram att kunden vill att vi ska prioritera hanteringen 
 |-|Möte|Handledning|Klar|0.5 timmar|1 timme|
 |-|Möte|Kundmöte|Ej påbörjat|2 timmar||
 |-|Dokumentation|Fixa dokumentation efter tobbes feedback|Klart|1.5 timmar||
+|-|Dokumentation|Klassdiagram i UML|Klart|1.5 timmar|2 timmar|
 |2.2 - Dokumenthantering|Implementation|Tillägning av dokument|Ej påbörjat|3 timmar||
 |2.2 - Dokumenthantering|Implementation|Filtrering av dokument|Ej påbörjat|3 timmar||
 |2.2 - Dokumenthantering|Testning|Testning av tillägning av dokument|Ej påbörjat|2 timmar||
