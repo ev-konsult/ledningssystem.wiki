@@ -136,6 +136,7 @@ Under kundmötet kom det fram att kunden vill att vi ska prioritera hanteringen 
 |1.9 - Roller|Fix|Fixa tester, seeds och access control efter rollerna|Klart|Panikspontant|1.5 timmar|
 |4.4 - XSS-säkert|Test|Manuellt XSS-test|Klart|Spontant|1.5 timmar|
 |David Grenmyr!|Implementering|AJAX-sortering av användare|Klart|Spontant|2.5 timmar|
+|-|Deployment|Fixa problem med heroku och statiska resurser|Klart|Spontant|2 timmar|
 |**Sammanlagt**||||**20 timmar**||
 
 Övrig tidsplanering får fyllas i på måndag då jag inte är helt säker på vad som ska prioriteras högst.
