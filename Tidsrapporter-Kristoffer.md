@@ -6,7 +6,8 @@
 |3 (v.6)|20 timmar| 20.5 timmar|
 |4 (v.7)|20 timmar| 19.5 timmar|
 |5 (v.8)|20 timmar| 19.5 timmar|
-|Sammanlagt||**99.5 timmar**|
+|6 (v.9)|20 timmar| 20.5 timmar|
+|Sammanlagt||**120 timmar**|
 
 Jag delar ansvar över tekniken på backend med Alex. Det innebär att jag huvudsakligen jobbar med Ruby och skriver kod på serversidan. Jag har också ansvar över testerna. Det innebär att jag ser till så att arbetsflödet med tester fungerar så smidigt som möjligt, och håller ett extra öga på applikationens testsvit.
 
@@ -138,6 +139,8 @@ Under kundmötet kom det fram att kunden vill att vi ska prioritera hanteringen 
 |David Grenmyr!|Implementering|AJAX-sortering av användare|Klart|Spontant|2.5 timmar|
 |-|Deployment|Fixa problem med heroku och statiska resurser|Klart|Spontant|2 timmar|
 |-|Test|Förbättrat och lagt till nya modelltest|Klart|Spontant|1.5 timmar|
-|**Sammanlagt**||||**20 timmar**||
+|**Sammanlagt**||||**20 timmar**|**20.5 timmar**|
 
-Övrig tidsplanering får fyllas i på måndag då jag inte är helt säker på vad som ska prioriteras högst.
+Vi löste rollsystemet utan några problem, så jag har haft en del tid över denna iteration, till att fixa med testerna så att systemet är så stabilt och testat som möjligt. Jag har lagt tid på att göra både enhetstester och ett manuellt XSS-test. Jag passade också på att göra en AJAX-sortering på användarnas indexsida, baserat på feedback från vår handledare.
+
+Kundmötet ställdes in, på grund av att vi inte hade något speciellt att diskutera med henne. Vi har också haft problem med att kunden skulle skicka mallar på hur styrdokument ska se ut, men detta har hon inte gjort. Därför har mindre tid än planerat lagts på dokumenthantering i systemet.
