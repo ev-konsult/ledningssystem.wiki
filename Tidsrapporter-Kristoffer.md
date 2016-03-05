@@ -137,6 +137,7 @@ Under kundmötet kom det fram att kunden vill att vi ska prioritera hanteringen 
 |4.4 - XSS-säkert|Test|Manuellt XSS-test|Klart|Spontant|1.5 timmar|
 |David Grenmyr!|Implementering|AJAX-sortering av användare|Klart|Spontant|2.5 timmar|
 |-|Deployment|Fixa problem med heroku och statiska resurser|Klart|Spontant|2 timmar|
+|-|Test|Förbättrat och lagt till nya modelltest|Klart|Spontant|1.5 timmar|
 |**Sammanlagt**||||**20 timmar**||
 
 Övrig tidsplanering får fyllas i på måndag då jag inte är helt säker på vad som ska prioriteras högst.
