@@ -121,11 +121,11 @@ Under kundmötet kom det fram att kunden vill att vi ska prioritera hanteringen 
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
 |-|Möte|Handledning|Klar|0.5 timmar|1 timme|
-|-|Möte|Kundmöte|Ej påbörjat|2 timmar||
-|-|Dokumentation|Fixa dokumentation efter tobbes feedback|Klart|1.5 timmar||
+|-|Möte|Kundmöte|Inställt|2 timmar|-|
+|-|Dokumentation|Fixa dokumentation efter tobbes feedback|Klart|1.5 timmar| 1 timme|
 |-|Dokumentation|Klassdiagram i UML|Klart|1.5 timmar|2 timmar|
-|2.2 - Dokumenthantering|Implementation|Tillägning av dokument|Ej påbörjat|3 timmar||
-|2.2 - Dokumenthantering|Implementation|Filtrering av dokument|Ej påbörjat|3 timmar||
+|2.2 - Dokumenthantering|Implementation|Tillägning av dokument|Ej påbörjat|3 timmar|-|
+|2.2 - Dokumenthantering|Implementation|Filtrering av dokument|Ej påbörjat|3 timmar|-|
 |2.2 - Dokumenthantering|Testning|Testning av tillägning av dokument|Ej påbörjat|2 timmar||
 |1.9 - Roller|Implementering|Modeller och migrationer för roller|Klart|1.5 timmar|1.5 timmar|
 |1.9 - Roller|Implementering|Ändringar i vy och controller för roller|Klart|1 timme|1.5 timme|
