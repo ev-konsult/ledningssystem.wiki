@@ -2,20 +2,21 @@
 
 |Iteration(vecka)|Skattad tid|Verklig tid|
 |----|-------|------|
-|1 (v.4)|20 h|15 (22) h|
-|2 (v.5)|20 h|19 (22) h|
-|3 (v.6)|20 h|20 (23) h|
+|1 (v.4)|20 h|22 h|
+|2 (v.5)|20 h|22 h|
+|3 (v.6)|20 h|23 h|
 |4 (v.7)|20 h|13 h|
-|5 (v.8)|20 h|20,5 h||6 (v.9)|20 h| h|
-|Sammanlagt||**74,5 (100,5) h**|
+|5 (v.8)|20 h|20,5 h|
+|6 (v.9)|20 h| h|
+|Sammanlagt||**100,5 h**|
 *Tid i parentes är tid inkluderat med studier*
 
 #Iteration 1 v. 4
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h|1 h||
-|Studera|Ruby on Rails|Löpande|(16 h)|(5 h)||
-|Studera|SASS|Löpande|(6 h)|(2 h)||
+|Studera|Ruby on Rails|Löpande|(16 h)|5 h||
+|Studera|SASS|Löpande|(6 h)|2 h||
 |Möte|Kundmöte|Klart|1 h|2.5 h||
 |Dokument|Mötesdokumentation|Klart|1h|0.5 h||
 |Dokument|Kravspecifikation|Klart|2h|1 h||
@@ -37,7 +38,7 @@
 |Research|Ledningssystem|Klart|1 h|1 h||
 |Studera|Ruby on Rails|Löpande|(16 h)|-||
 |Studera|SASS|Löpande|(6 h)|-||
-|Studera|Bootstrap|Löpande|(6 h)|(3 h)||
+|Studera|Bootstrap|Löpande|(6 h)|3 h||
 |Design|Brainstorm interaktion|Klart|1 h|1 h||
 |Design|High-fidelity prototype|Pågående|10 h|8 h||
 |Möte|Grupp|Klart|2 h|2 h||
@@ -55,7 +56,7 @@
 |Möte|Handledning|Klart|1 h|1 h||
 |Studera|Ruby on Rails|Löpande|(16 h)|-||
 |Studera|SASS|Löpande|(6 h)|-||
-|Studera|Bootstrap|Löpande|(6 h)|(3 h)||
+|Studera|Bootstrap|Löpande|(6 h)|3 h||
 |Front-End|Layout/styling - Login|Klart|4 h|6 h||
 |Front-End|Layout(skelett) - System|Klart|6 h|8 h||
 |Front-End|Styling - Dashboard|Pågående|5 h|2 h||
@@ -115,5 +116,5 @@
 |Front-end|Styling: separerade användarnamn och dropdown-togglen i sidomenyn (user)|Klart|-|1.5 h||
 |Front-end|Implementering: Statistik (från lumino template)|Ej påbörjat|2 h|-||
 |Möte|Kundmöte|Klart|1 h|-||
-|**Sammanlagt**|||**20 h**|**-**||
+|**Sammanlagt**|||**20 h**|**14.5 h**||
 |…|…|…|…|…|…|
