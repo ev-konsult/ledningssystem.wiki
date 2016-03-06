@@ -108,8 +108,8 @@
 |Test|Heuristisk utvärdering|Ej påbörjad|2 h|-||
 |Front-end|Styling: Användarens vy nyheter|Klart|6 h|4 h||
 |Möte|Gruppmöte: Feedback från Tobbe|Klart|-|1.5 h||
-|Front-end|Styling: Admins vy uppgifter|Ej påbörjat|3 h|2 h||
-|Front-end|Styling: Användarens vy uppgifter|Ej påbörjat|3 h|-||
+|Front-end|Styling: Admins vy för uppgifter|Klart|3 h|2 h||
+|Front-end|Styling: Användarens vy för uppgifter|Påbörjat|3 h|4.5 h||
 |Front-end|Fix: användarmenyn och sidomenyn ska kunna visas samtidigt|Ej påbörjat|2 h|-||
 |Front-end|Fix: problem med profilmenyn|Klart|-|0.5 h||
 |Front-end|Styling: separerade användarnamn och dropdown-togglen i sidomenyn (user)|Klart|-|1.5 h||
