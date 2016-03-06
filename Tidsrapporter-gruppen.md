@@ -74,3 +74,10 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 |Möte|Handledning|Klart|1 h| 1h|
 |Dokumentation|Feedback från tobias|KlartT|1 h| 2h|
 |Sammanlagt|||2 timmar| 3timmar|
+
+# Iteration 7 v. 10
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|----|-------|------|----------:|----------:|
+|Möte|Handledning|Ej påbörjat|1 h| h|
+|Möte|Kundmöte|Ej påbörjat|2 h| h|
+|Sammanlagt|||3 timmar| timmar|
