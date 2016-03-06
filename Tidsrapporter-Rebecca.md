@@ -7,7 +7,9 @@ _Här skrivs alla uppgifter Rebecca varit med på under iterationerna._
 |3 (v.6)|20 timmar|19 timmar|
 |4 (v.7)|20 timmar|19.5 timmar|
 |5 (v.8)|20 timmar|17 timmar|
-|Sammanlagt||**97 timmar**|
+|6 (v.9)|20 timmar|14 timmar|
+|5 (v.10)|20 timmar| timmar|
+|Sammanlagt||**111 timmar**|
 
 Min främsta uppgift jag har är att planera veckans arbete utefter iterationerna, på så sätt kan jag fördela upp arbetetsuppgifter till mina arbetskamrater.
 Ännu en viktig uppgift jag har är att se till att all dokumentation utförs korrekt. Jag är ansvarig för att se till att alla mina gruppmedlemmar utför deras till delade uppgifter och att dem försöker få in deras 20 timmars arbete i veckan. 
@@ -120,9 +122,11 @@ Mina timmar denna veckan har blivit något mindre då kursen som jag läser samt
 #Iteration 6 v. 9 **Construction**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|2 h|  1h|
-|Implementation|Rättigheter|Påbörjat|6h| 3h|[1.9](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Implementation|Tooltip|Påbörjat|4h| 2h|[Issue #168](https://github.com/ev-konsult/ledningssystem/issues/168)|
-|Dokumentation|Uppdatera dok. (Tidsrapporter, iterationsplaner osv.)|Påbörjat| 5h| 2h||
-|Dokumentation|Planera v9 (Iterationsplan, tidsrapporter)|Ej påbörjat|3h| h||
-|**Sammanlagt**|||**20 h**|** 8h**|
+|Front-end|Hjälpa till och uppdatera mig om designen|Påbörjat|2 h|  2h|
+|Implementation|Rättigheter|Påbörjat|6h| 4h|[1.9](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Implementation|Tooltip|Klart|4h| 2h|[Issue #168](https://github.com/ev-konsult/ledningssystem/issues/168)|
+|Implementation|Ge roll t användare|Klart|2h| 2h|[1.9](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Design|Checkbox för roller|Klart|1h| 1h||
+|Dokumentation|Uppdatera dok. (Tidsrapporter, iterationsplaner osv.)|Påbörjat| 2h|2h||
+|Dokumentation|Planera v9 (Iterationsplan, tidsrapporter)|Ej påbörjat|3h| 2h||
+|**Sammanlagt**|||**20 h**|** 14h**|
