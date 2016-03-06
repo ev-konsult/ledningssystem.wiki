@@ -111,7 +111,7 @@
 |Möte|Gruppmöte: Feedback från Tobbe|Klart|-|1.5 h||
 |Front-end|Styling: Admins vy för uppgifter|Klart|3 h|3.5 h||
 |Front-end|Styling: Användarens vy för uppgifter|Påbörjat|3 h|4.5 h||
-|Front-end|Styling: Admins vy för användar|Påbörjat|-|3.5 h||
+|Front-end|Styling: Admins vy för användare|Påbörjat|-|3.5 h||
 |Front-end|Fix: användarmenyn och sidomenyn ska kunna visas samtidigt|Ej påbörjat|2 h|-||
 |Front-end|Fix: problem med profilmenyn|Klart|-|0.5 h||
 |Front-end|Styling: separerade användarnamn och dropdown-togglen i sidomenyn (user)|Klart|-|1.5 h||
