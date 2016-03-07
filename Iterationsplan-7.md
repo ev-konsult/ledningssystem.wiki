@@ -21,6 +21,7 @@ Då applikationen kommer användas som prototyp är utseendet viktigt för vår 
 |Kristoffer|Se nedanstående lista||
 ||Uppdatera diagram||
 |Mattias|Se nedanstående lista||
+||Användartester||
 |Joakim|Navigering|[3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||Admin user tools|[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Martin|Användartester||
