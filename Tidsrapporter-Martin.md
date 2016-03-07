@@ -107,7 +107,7 @@ Denna veckan började vi med att göra en Peer-review på grupp 3. Jag har tänk
 |Möte|Gruppmöte|Klart|3 h| 3 h ||
 |Front-End|Styling utav dashboard|Pågår|5 h| 5 h | |
 |Dokumentation|Egen tidsrapport V.9|Klart |1 h| 1 h ||
-|**Sammanlagt**|||**20 h**|**10 h**||
+|**Sammanlagt**|||**11 h**|**10 h**||
 |…|…|…|…|…|…|
 Denna veckan är tanken att jobba vidare med implementation utav dashbord...
 
