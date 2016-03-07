@@ -7,9 +7,9 @@ _Här skrivs alla uppgifter Rebecca varit med på under iterationerna._
 |3 (v.6)|20 timmar|19 timmar|
 |4 (v.7)|20 timmar|19.5 timmar|
 |5 (v.8)|20 timmar|17 timmar|
-|6 (v.9)|20 timmar|14 timmar|
+|6 (v.9)|20 timmar|15 timmar|
 |5 (v.10)|20 timmar| timmar|
-|Sammanlagt||**111 timmar**|
+|Sammanlagt||**112 timmar**|
 
 Min främsta uppgift jag har är att planera veckans arbete utefter iterationerna, på så sätt kan jag fördela upp arbetetsuppgifter till mina arbetskamrater.
 Ännu en viktig uppgift jag har är att se till att all dokumentation utförs korrekt. Jag är ansvarig för att se till att alla mina gruppmedlemmar utför deras till delade uppgifter och att dem försöker få in deras 20 timmars arbete i veckan. 
@@ -127,6 +127,23 @@ Mina timmar denna veckan har blivit något mindre då kursen som jag läser samt
 |Implementation|Tooltip|Klart|4h| 2h|[Issue #168](https://github.com/ev-konsult/ledningssystem/issues/168)|
 |Implementation|Ge roll t användare|Klart|2h| 2h|[1.9](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Design|Checkbox för roller|Klart|1h| 1h||
-|Dokumentation|Uppdatera dok. (Tidsrapporter, iterationsplaner osv.)|Påbörjat| 2h|2h||
-|Dokumentation|Planera v9 (Iterationsplan, tidsrapporter)|Ej påbörjat|3h| 2h||
-|**Sammanlagt**|||**20 h**|** 14h**|
+|Dokumentation|Uppdatera dok. (Tidsrapporter, iterationsplaner osv.)|Klart| 2h|2h||
+|Dokumentation|Planera v10 (Iterationsplan, tidsrapporter)|Klart|3h| 3h||
+|**Sammanlagt**|||**20 h**|** 15h**|
+
+Denna veckan har inte blivit lika många timmar på grund utav att jag var i Skåne och hälsade på förra helgen. Tåget hem till Kalmar blev inställt och jag var tvungen att sova en extra natt i Skåne.
+
+#Iteration 7 v. 10 **Construction**
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Klart|1h| 1.5h||
+|Möte|Kundmöte|Ej påbörjat|1h| h||
+|Implementation|Rester|Ej påbörjat|14h| h|[Se rest-lista](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-7)|
+||Länkar till statistik|Ej påbörjat|↑Rester| h||
+||Länkar till lägga till uppgifter|Ej påbörjat|↑Rester| h||
+||Uppdatera seeds|Ej påbörjat|↑Rester| h||
+||Date-picker i tasks|Ej påbörjat|↑Rester| h||
+||Bug i prioritering|Ej påbörjat|↑Rester| h||
+|Dokumentation|Uppdatera test-dokumentation|Påbörjat| 2h| 1h||
+|Dokumentation|Planera v11 (Iterationsplan, tidsrapporter)|Ej påbörjat|2h| h||
+
