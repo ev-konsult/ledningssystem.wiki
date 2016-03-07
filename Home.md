@@ -50,3 +50,5 @@
 * [Workflow](https://github.com/ev-konsult/ledningssystem/wiki/Git-Workflow)
 * [Messages](https://github.com/ev-konsult/ledningssystem/wiki/Git-commit-message-convention)
 * [Kodstandard](https://github.com/ev-konsult/ledningssystem/wiki/Stilguide---Kodstandard)
+
+## [Ordlista](https://github.com/ev-konsult/ledningssystem/wiki/Ordlista)
