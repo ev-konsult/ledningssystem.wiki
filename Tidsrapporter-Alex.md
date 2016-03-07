@@ -95,15 +95,16 @@ Den här iterationen har fått lida lite, både planeringen och den verkliga tid
 |2.2 - Dokumenthantering|Implementation|Tillägning av dokument|Ej påbörjat|3 timmar||
 |2.2 - Dokumenthantering|Implementation|Filtrering av dokument|Ej påbörjat|3 timmar||
 |2.2 - Dokumenthantering|Testning|Testning av tillägning av dokument|Ej påbörjat|2 timmar||
-|1.9 - Roller|Implementering|Modeller och migrationer för roller|Klart|1.5 timmar|1.5 timmar|
-|1.9 - Roller|Implementering|Ändringar i vy och controller för roller|Klart|1 timme|1.5 timme|
-|1.9 - Roller|Fix|Fixa buggar och testfel som uppstod med rollerna|Klart|1 timme|1 timme|
+|1.9 - Roller|Implementering|Modeller och migrationer för roller|Klart|1.5 timmar|2 timmar|
+|1.9 - Roller|Implementering|Ändringar i vy och controller för roller|Klart|1 timme|2 timme|
+|1.9 - Roller|Fix|Fixa buggar och testfel som uppstod med rollerna|Klart|1 timme|2 timme|
 |1.9 - Roller|Test|Test av rollers privilegier|Klart|1 timme|1 timme|
-|1.9 - Roller|Design|Tooltips för att förklara roller|Klart|Spontant|1 timme|
-|[Issue #167](https://github.com/ev-konsult/ledningssystem/issues/167)|Fix|Enum för rollnamn istället för hårdkodade strängar|Påbörjad|1 timme|1.5 timme |
+|1.9 - Roller|Design|Tooltips för att förklara roller|Klart|Spontant|2 timme|
+|[Issue #167](https://github.com/ev-konsult/ledningssystem/issues/167)|Fix|Enum för rollnamn istället för hårdkodade strängar|Påbörjad|1 timme|2.5 timme |
 |1.9 - Roller|Design(?)|Översättning av rollnamn till svenska|Klart|Spontant|1 timme|
-|Statistik| "Implementation"|Pie-charts för lite statistik. Några hårdkodade, någon hämtad från databasen|Påbörjad|Spontant|1 timme|
-|**Sammanlagt**||||**16.5 timmar**||
+|Statistik| "Implementation"|Pie-charts för lite statistik. Några hårdkodade, någon hämtad från databasen|Påbörjad|Spontant|2 timme|
+|Dokumentation|Uppdatera tidsrapport, se över dok. efter feedback|Klart|Spontant||3 timmar|
+|**Sammanlagt**||||**16.5 timmar**|**18.5 timmar**|
 
 Eva tyckte på mötet att styrdokument skulle prioriteras den här veckan. 
 
