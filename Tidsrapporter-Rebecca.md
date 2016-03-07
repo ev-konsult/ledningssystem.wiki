@@ -8,7 +8,7 @@ _Här skrivs alla uppgifter Rebecca varit med på under iterationerna._
 |4 (v.7)|20 timmar|19.5 timmar|
 |5 (v.8)|20 timmar|17 timmar|
 |6 (v.9)|20 timmar|15 timmar|
-|5 (v.10)|20 timmar| timmar|
+|7 (v.10)|20 timmar| timmar|
 |Sammanlagt||**112 timmar**|
 
 Min främsta uppgift jag har är att planera veckans arbete utefter iterationerna, på så sätt kan jag fördela upp arbetetsuppgifter till mina arbetskamrater.
