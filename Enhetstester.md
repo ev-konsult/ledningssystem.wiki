@@ -125,30 +125,3 @@ Enhetstester testas vid varje push till github.
 | 1.7 - Uppgifts-CMS | ✓ | should create task | Testar att uppgift kan skapas |
 | 1.7 - Uppgifts-CMS | ✓ | should edit task | Testar att specifik uppgift kan editeras |
 | 1.7 - Uppgifts-CMS | ✓ | should not add duplicate users to task | Testar att en användare inte kan få en task 2 gånger |
-
-# Integrationstester
-
-##### admin_article_test
-
-- Krav: 1.3 - Administrationsverktyg, 1.4 - Nyhets-CMS
-- Finns i: test/integration/admin_article_test.rb  
-- Testmetod: "admin logs in adds article edits it and deletes it"
-- Sekvens: Admin loggar in -> skapar en artikel -> ändrar artikeln -> tar bort artikeln -> loggar ut
-- Status: :ok:
-
-##### admin_search_user_test
-
-- Krav: 1.3 - Administrationsverktyg
-- Finns i: test/integration/admin_search_user_test.rb  
-- Testmetod: "admin searches for a user"
-- Sekvens: Admin loggar in -> söker på användare som finns -> söker på användare som inte finns
-- Status: :ok:
-
-##### admin_assigns_task_test
-
-- Krav: 1.7 - Uppgifts-CMS, 1.8 - Ge uppgifter
-- Finns i: test/integration/admin_assigns_task_test.rb  
-- Testmetod: "admin creates task, assigns users to it and marks it as complete"
-- Sekvens: Admin loggar in -> skapar en uppgift -> ändrar vilka användare som är kopplade till uppgiften -> markerar uppgiften som klar
-- Status: :ok:
-
