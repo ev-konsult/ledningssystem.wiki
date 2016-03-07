@@ -144,3 +144,13 @@ Under kundmötet kom det fram att kunden vill att vi ska prioritera hanteringen 
 Vi löste rollsystemet utan några problem, så jag har haft en del tid över denna iteration, till att fixa med testerna så att systemet är så stabilt och testat som möjligt. Jag har lagt tid på att göra både enhetstester och ett manuellt XSS-test. Jag passade också på att göra en AJAX-sortering på användarnas indexsida, baserat på feedback från vår handledare.
 
 Kundmötet ställdes in, på grund av att vi inte hade något speciellt att diskutera med henne. Vi har också haft problem med att kunden skulle skicka mallar på hur styrdokument ska se ut, men detta har hon inte gjort. Därför har mindre tid än planerat lagts på dokumenthantering i systemet.
+
+# Vecka 10
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|------|----|-------|------|----------:|----------:|
+|Implementation|Rester|Ej påbörjat|14h| h|[Se rest-lista](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-7)|
+||Länkar till statistik|Ej påbörjat|↑Rester| h||
+||Länkar till lägga till uppgifter|Ej påbörjat|↑Rester| h||
+||Uppdatera seeds|Ej påbörjat|↑Rester| h||
+||Date-picker i tasks|Ej påbörjat|↑Rester| h||
+||Bug i prioritering|Ej påbörjat|↑Rester| h||
