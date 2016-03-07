@@ -19,8 +19,10 @@
 7. [Iterationsplan 7 - v10](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-7)
 
 ##Tester
-* [Testrutin](https://github.com/ev-konsult/ledningssystem/wiki/Testrutin)  
-* [Enhetstester, Integrationstester](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)  
+* [Testdokuemntation](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation-och-testrutin)
+* [Manuellatester](https://github.com/ev-konsult/ledningssystem/wiki/Manuellatester)
+* [Enhetstester](https://github.com/ev-konsult/ledningssystem/wiki/Enhetstester)
+* [Integrationstester](https://github.com/ev-konsult/ledningssystem/wiki/Integrationstester)
 * [Användartester](https://github.com/ev-konsult/ledningssystem/wiki/Användartester)  
 
 ##Domänmodell
