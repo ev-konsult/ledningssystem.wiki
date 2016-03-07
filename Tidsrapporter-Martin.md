@@ -6,7 +6,9 @@
 |3 (v.6)|20 h|20 h|
 |4 (v.7)|20 h|17,5 h|
 |5 (v.8)|20 h|16 h|
-|Sammanlagt||**94 h**|
+|6 (v.9)|20 h|10 h|
+|7 (v.10)|20 h| - |
+|Sammanlagt||**104 h**|
 
 ##_Iteration 1_ _Vecka 4_
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
@@ -60,7 +62,7 @@ Nästa vecka är det tänkt att lägga mycket tid på implementation utav CSS oc
 |Studera|SASS|Löpande|2 h| 2 h ||
 |Implementation|Styling utav dashboard|Klart|12 h|6 h|[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation), [3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Felsökning|Problem med Git/GitHub|Klart|- h|6 h||
-|Dokumentation|Egen tidsrapport V.5|Klart |1 h|1 h||
+|Dokumentation|Egen tidsrapport V.6|Klart |1 h|1 h||
 |**Sammanlagt**|||**20 h**|**20 h**||
 |…|…|…|…|…|…|
 Denna veckan försökte vi komma fram till vilken template vi skulle använda för applikationen. Det var svårare är tänkt. det ändrades några gånger. Men nu verkar det vara löst. 
@@ -75,7 +77,7 @@ Jag hade mycket problem med GitHub och det tog många timmar innan det var löst
 |Studera|[Ruby Tutorial](https://www.railstutorial.org/book)|Löpande|2 h| 2 h||
 |Studera|SASS|Löpande|2 h| 2 h ||
 |Implementation|Styling utav dashboard|Ej klart|12 h| 8 h|[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation), [3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
-|Dokumentation|Egen tidsrapport V.5|Ej klart |1 h| 1 h ||
+|Dokumentation|Egen tidsrapport V.7|Ej klart |1 h| 1 h ||
 |**Sammanlagt**|||**20 h**|**17,5 h**||
 |…|…|…|…|…|…|
 Under fjärde veckan har jag implementerat css och JavaScript och även fortsatt kolla på olika klipp om Ruby och SASS för att få bättre förståelse. Vi hade även ett kundmöte.   
@@ -92,7 +94,7 @@ Under fjärde veckan har jag implementerat css och JavaScript och även fortsatt
 |Användartest|Läsa på om användartestning|Klart|2 h| 2 h ||
 |Användartest|Test med utomstående|Klart|2 h| 1 h ||
 |Användartest|Dokumentation|Klart|2 h| 2 h||
-|Dokumentation|Egen tidsrapport V.5|Klart |1 h| 1 h ||
+|Dokumentation|Egen tidsrapport V.8|Klart |1 h| 1 h ||
 |**Sammanlagt**|||**20 h**|**16 h**||
 |…|…|…|…|…|…|
 Denna veckan började vi med att göra en Peer-review på grupp 3. Jag har tänkt att fortsätta med implementationen utav baskrav nummer 3.2 och 3.8 **men** prioritering för mig denna veckan ligger på att ordna med användartest och även titta på det som kallas heuristisk test för att få en bättre inblick i hur det fungerar.
@@ -100,12 +102,26 @@ Denna veckan började vi med att göra en Peer-review på grupp 3. Jag har tänk
 ##_Iterationer 6_ _Vecka 9_
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Möte|Handledning|Ej klart|1 h| - ||
-|Möte|Kundmöte|Ej klart|1 h| - ||
-|Möte|Gruppmöte|Ej klart|3 h| - ||
-|Implementation|Styling utav dashboard|Pågår|5 h| - | |
-|Dokumentation|Egen tidsrapport V.5|Klart |1 h| - ||
-|**Sammanlagt**|||**20 h**|**-**||
+|Möte|Handledning|Klart|1 h| 1 h ||
+|Möte|Kundmöte|Inställt|1 h| - ||
+|Möte|Gruppmöte|Klart|3 h| 3 h ||
+|Front-End|Styling utav dashboard|Pågår|5 h| 5 h | |
+|Dokumentation|Egen tidsrapport V.9|Klart |1 h| 1 h ||
+|**Sammanlagt**|||**20 h**|**10 h**||
 |…|…|…|…|…|…|
 Denna veckan är tanken att jobba vidare med implementation utav dashbord...
-Övriga 9 h får tillkomma på måndag då jag inte vet just nu vad jag ska göra.
+
+##_Iterationer 7_ _Vecka 10_
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Klart|1 h| - ||
+|Möte|Kundmöte|Ej klart|1 h| - ||
+|Möte|Gruppmöte|Ej klart|3 h| - ||
+|Front-End|Styling utav dashboard|Ej klart|3 h| - | |
+|Användartest|Test med utomstående|Ej klart| 3 h| - ||
+|Användartest|Dokumentation|Ej klart|5 h| - ||
+|Dokumentation|Egen tidsrapport V.10|Klart |1 h| - ||
+|**Sammanlagt**|||**17 h**|**-**||
+|…|…|…|…|…|…|
+Denna veckan är tanken att jobba med implementation utav design på dashbord...
+För utom det ska jag göra en del användartester.
