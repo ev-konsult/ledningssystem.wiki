@@ -1,5 +1,7 @@
 # Enhetstester
 
+### [Test-rutiner](https://github.com/ev-konsult/ledningssystem/wiki/Testrutin)
+
 ## Kontaktpersonsmodellen
 
 - Finns i filen test/models/contact_person_test.rb  
