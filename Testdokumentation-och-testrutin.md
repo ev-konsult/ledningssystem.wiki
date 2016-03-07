@@ -3,6 +3,7 @@
 * [Manuellatester](https://github.com/ev-konsult/ledningssystem/wiki/Manuellatester)
 * [Enhetstester](https://github.com/ev-konsult/ledningssystem/wiki/Enhetstester)
 * [Integrationstester](https://github.com/ev-konsult/ledningssystem/wiki/Integrationstester)
+* [Användartester](https://github.com/ev-konsult/ledningssystem/wiki/Användartester)  
 
 # Testrutiner
 
