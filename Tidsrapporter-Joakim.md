@@ -119,3 +119,14 @@
 |Möte|Kundmöte|Klart|1 h|-||
 |**Sammanlagt**|||**20 h**|**19.5 h**||
 |…|…|…|…|…|…|
+
+#Iteration 7 v. 10
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Klart|1 h|0.5 h||
+|Test|Heuristisk utvärdering|Ej påbörjad|2 h|-||
+|Front-end|Styling: Admins vy för användare|Påbörjat|2 h|2.5 h||
+|Github|Issues: Försökte lösa en merge conflict|Påbörjat|-|1.5 h||
+|Möte|Kundmöte|Klart|1 h|-||
+|**Sammanlagt**|||**20 h**|**19.5 h**||
+|…|…|…|…|…|…|
