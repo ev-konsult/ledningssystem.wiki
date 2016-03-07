@@ -21,7 +21,7 @@ För att köra tester för en enskild del av arkitekturen, t.ex. enbart controll
 ## Testrutin för ledningssystemet
 Stor vikt läggs på enhetstester i projektet för att kunna säkerställa kraven. Genom att ha enhetstester för varje model och controller-klass så ser vi vad som har gått sönder i kodbasen vid ändring av kod.
 
-### Automatiska tester
+### Automatiska enhetstester
 Repositoriet har integrerats med Travis CI för automatiserade tester vid varje merge mot master-branchen. På så sätt är utvecklarna säkra på att det som tidigare fungerat inte förstörs. Detta är applikationens "build-process" som säkerställer att kraven är uppnådda. Inga pull-requests bör mergas med master innan Travis har kört alla tester och ger grönt ljus.
 
 ### Manuella tester
