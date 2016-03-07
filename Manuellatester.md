@@ -1,5 +1,7 @@
 # Manuella tester
 
+### [Test-rutiner](https://github.com/ev-konsult/ledningssystem/wiki/Testrutin)
+
 ## XSS-test
 
 ##### Krav
