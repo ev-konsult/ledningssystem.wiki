@@ -1,3 +1,11 @@
+# Testdokumentation
+
+* [Manuellatester](https://github.com/ev-konsult/ledningssystem/wiki/Manuellatester)
+* [Enhetstester](https://github.com/ev-konsult/ledningssystem/wiki/Enhetstester)
+* [Integrationstester](https://github.com/ev-konsult/ledningssystem/wiki/Integrationstester)
+
+# Testrutiner
+
 ## Hur man kör testerna
 För att köra alla tester
 ```shell
@@ -23,4 +31,3 @@ Tester körs alltid efter ny funktionalitet har lagts till och tester har skrivi
 * Funktionella tester. För varje controller-klass finns en tillhörande test-fil där det testas att t.ex går att spara, hämta, uppdatera och ta bort data ur databasen.
 * Integrations-tester. Blablabla
 * Användar-tester. Folk utanför projektet bjuds in för att testa applikationen. På så sätt kan buggar hittas som utvecklare är blinda för p.g.a. mycket kod-tittande.
-
