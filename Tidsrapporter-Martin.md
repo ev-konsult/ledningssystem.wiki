@@ -114,10 +114,10 @@ Denna veckan är tanken att jobba vidare med implementation utav dashbord...
 ##_Iterationer 7_ _Vecka 10_
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Möte|Handledning|Klart|1 h| - ||
+|Möte|Handledning|Klart|1 h| 1 h ||
 |Möte|Kundmöte|Ej klart|1 h| - ||
-|Möte|Gruppmöte|Ej klart|3 h| - ||
-|Front-End|Styling utav dashboard|Ej klart|3 h| - | |
+|Möte|Gruppmöte|Ej klart|3 h| 2 h ||
+|Användartest|Manuellt test i grupp|Klart|2 h| 4 h | |
 |Användartest|Test med utomstående|Ej klart| 3 h| - ||
 |Användartest|Dokumentation|Ej klart|5 h| - ||
 |Dokumentation|Egen tidsrapport V.10|Klart |1 h| - ||
