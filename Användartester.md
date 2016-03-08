@@ -22,8 +22,6 @@ _Layouten?_<br/>
 Knappen "tillbaka" satt på vissa ställen för långt ner på sidan. 
 Menyn till vänster tyckte a hade bra färger men tyckte inte om det lila. 
 
-**Gjord av: Martin**
-
 ### Test av att lägga till nyheter
 
 **Vem tester?**<br/>
@@ -54,3 +52,4 @@ Menyn till vänster tyckte a hade bra färger men tyckte inte om det lila.
 
 **Hur upplevde användaren testet?**<br/>
 
+**Dessa tester är gjorda utav: Martin**
