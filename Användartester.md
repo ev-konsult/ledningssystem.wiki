@@ -1,5 +1,24 @@
 #Användartester
 
+### Allmänt test utav design, layout och funktionalitet
+
+**Vem testar?**<br/>
+Gruppen
+
+**Vad testas?**<br/>
+Funktionalitet men även layout/design. 
+
+**Hypotes om hur det borde vara?**<br/>
+Slutleveransen till kund närmar sig och vi måste "knyta ihop säcken" så att applikationen är så komplett som möjligt inför leveransen. Vid denna tidpunkt bör det mesta vara implementerat och bara mindre saker vara kvar att göra. 
+
+**Hur upplevde användaren applikationen?**<br/>
+Efter att vi gått igenom applikationen upptäckte vi följande saker som var mindre bra: 
+<br/>
+TODO: Fylla på....<br/>
+<br/>
+och följande som var bra:<br/>
+TODO: Fylla på...
+
 ### Allmänt test utav navigation och layout
 
 **Vem tester?**<br/>
