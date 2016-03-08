@@ -146,5 +146,5 @@ Denna veckan har inte blivit lika många timmar på grund utav att jag var i Sk�
 ||Bug i prioritering|Ej påbörjat|↑Rester| h||
 |Dokumentation|Uppdatera test-dokumentation|Påbörjat| 2h| 1h||
 |Dokumentation|Planera v11 (Iterationsplan, tidsrapporter)|Ej påbörjat|2h| h||
-|**Sammanlagt**|||**20 h**|** 3h**|
+|**Sammanlagt**|||**20 h**|**4h**|
 
