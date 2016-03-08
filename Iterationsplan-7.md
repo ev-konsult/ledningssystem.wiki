@@ -15,19 +15,19 @@ Då applikationen kommer användas som prototyp är utseendet viktigt för vår 
 ||Uppgift|Krav|
 | -------------| ------------|-------|
 | Rebecca | Dokumentation (Mall för manuella tester)||
-||Se nedanstående lista||
-|Alex|Se nedanstående lista||
+||Restlista||
+|Alex|Restlista||
 ||Manuella tester med datum||
-|Kristoffer|Se nedanstående lista||
+|Kristoffer|Restlista||
 ||Uppdatera diagram||
-|Mattias|Se nedanstående lista||
+|Mattias|Restlista||
 ||Användartester||
 |Joakim|Navigering|[3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 ||Admin user tools|[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Martin|Användartester||
 ||Dokumentera tester||
 
-
+#####Restlista
 * Bocka av issues
 * Uppdatera seeds
 * Knappar för att lägga till uppgifter
