@@ -132,5 +132,5 @@
 |Fix|Bugg där sök, sortering och paginering slutade fungera|Påbörjat|-|0.5 h||
 |Test|Manuella tester i grupp|Klart|2 h|4 h||
 |Möte|Kundmöte|Klart|1 h|-||
-|**Sammanlagt**|||**20 h**|**5 h**||
+|**Sammanlagt**|||**20 h**|**12,5 h**||
 |…|…|…|…|…|…|
