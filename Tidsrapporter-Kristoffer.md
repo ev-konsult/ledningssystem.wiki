@@ -155,5 +155,6 @@ Kundmötet ställdes in, på grund av att vi inte hade något speciellt att disk
 ||Länkar till lägga till uppgifter|Ej påbörjat|↑Rester| h||
 ||Uppdatera seeds|Ej påbörjat|↑Rester|1 timme||
 ||Date-picker i tasks|Ej påbörjat|↑Rester| h||
+|Heroku|Problem med PostgreSQL|Klart|||1 timme|
 |1.7 - Uppgifts-CMS|Bug i prioritering|Klart|↑Rester| 0.5 timmar|0.5 timmar|
 |1.3 - Administrationsverktyg|Ajax-formulär för användare|Klart|↑Rester|1 timme|3.5 timmar|
