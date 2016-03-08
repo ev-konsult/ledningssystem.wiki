@@ -1,5 +1,7 @@
 #Användartester
 
+### Allmänt test utav navigation och layout
+
 **Vem tester?**<br/>
 Emelie, en utomstående oberoende testperson
 
@@ -21,3 +23,34 @@ Knappen "tillbaka" satt på vissa ställen för långt ner på sidan.
 Menyn till vänster tyckte a hade bra färger men tyckte inte om det lila. 
 
 **Gjord av: Martin**
+
+### Test av att lägga till nyheter
+
+**Vem tester?**<br/>
+
+**Vad testas?**<br/>
+
+**Hypotes om hur det borde vara?**<br/>
+
+**Hur upplevde användaren testet?**<br/>
+
+### Test av att lägga till användare
+
+**Vem tester?**<br/>
+
+**Vad testas?**<br/>
+
+**Hypotes om hur det borde vara?**<br/>
+
+**Hur upplevde användaren testet?**<br/>
+
+### Test av att lägga till arbetsuppgift
+
+**Vem tester?**<br/>
+
+**Vad testas?**<br/>
+
+**Hypotes om hur det borde vara?**<br/>
+
+**Hur upplevde användaren testet?**<br/>
+
