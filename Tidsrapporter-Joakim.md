@@ -128,7 +128,9 @@
 |Test|Heuristisk utvärdering|Ej påbörjad|2 h|-||
 |Front-end|Styling: Admins vy för användare|Påbörjat|2 h|2.5 h||
 |Github|Löste en merge conflict|Påbörjat|-|1.5 h||
+|Front-end|Feature: Dynamiska breadcrumbs|Påbörjat|2 h|3.5 h||
 |Fix|Bugg där sök, sortering och paginering slutade fungera|Påbörjat|-|0.5 h||
+|Test|Manuella tester i grupp|Klart|2 h|4 h||
 |Möte|Kundmöte|Klart|1 h|-||
 |**Sammanlagt**|||**20 h**|**5 h**||
 |…|…|…|…|…|…|
