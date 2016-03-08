@@ -138,15 +138,15 @@ Denna veckan har inte blivit lika många timmar på grund utav att jag var i Sk�
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1h| 1.5h||
 |Möte|Kundmöte|Ej påbörjat|1h| h||
-|Implementation|Rester|Påbörjat|12h| 3h|[Se rest-lista](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-7)|
+|Implementation|Rester|Påbörjat|12h| 3,5h|[Se rest-lista](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-7)|
 ||Länkar till statistik|Påbörjat|↑Rester| 1h||
 ||Länkar till lägga till uppgifter|Ej påbörjat|↑Rester| h||
 ||Uppdatera seeds|Ej påbörjat|↑Rester| h||
 ||Date-picker i tasks|Påbörjat|↑Rester| 0.5h||
 ||Bug i prioritering|Ej påbörjat|↑Rester| h||
-||Issues|Påbörjat|↑Rester| 1,5h|[#237](https://github.com/ev-konsult/ledningssystem/issues/237), [#252](https://github.com/ev-konsult/ledningssystem/issues/252), [#249](https://github.com/ev-konsult/ledningssystem/issues/249), [#246](https://github.com/ev-konsult/ledningssystem/issues/246), [#245](https://github.com/ev-konsult/ledningssystem/issues/245)|
+||Issues|Påbörjat|↑Rester| 2h|[#237](https://github.com/ev-konsult/ledningssystem/issues/237), [#252](https://github.com/ev-konsult/ledningssystem/issues/252), [#249](https://github.com/ev-konsult/ledningssystem/issues/249), [#246](https://github.com/ev-konsult/ledningssystem/issues/246), [#245](https://github.com/ev-konsult/ledningssystem/issues/245)|
 |Tester|Manuella terster i grupp|Påbörjat|2h|4h||
 |Dokumentation|Uppdatera test-dokumentation|Påbörjat| 2h| 1h||
 |Dokumentation|Planera v11 (Iterationsplan, tidsrapporter)|Ej påbörjat|2h| h||
-|**Sammanlagt**|||**20 h**|**9.5h**|
+|**Sammanlagt**|||**20 h**|**10h**|
 
