@@ -153,7 +153,7 @@ Kundmötet ställdes in, på grund av att vi inte hade något speciellt att disk
 |Implementation|Rester|Ej påbörjat|14h| h|[Se rest-lista](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-7)|
 ||Länkar till statistik|Ej påbörjat|↑Rester| h||
 ||Länkar till lägga till uppgifter|Ej påbörjat|↑Rester| h||
-||Uppdatera seeds|Ej påbörjat|↑Rester|1 timme||
+||Uppdatera seeds|Klart|↑Rester|1 timme|1 timme|
 ||Date-picker i tasks|Ej påbörjat|↑Rester| h||
 |Heroku|Problem med PostgreSQL|Klart|||1 timme|
 ||Manuellt systemtest med gruppen|Klart|||3 timmar|
