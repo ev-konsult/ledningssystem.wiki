@@ -151,12 +151,14 @@ Kundmötet ställdes in, på grund av att vi inte hade något speciellt att disk
 |------|----|-------|------|----------:|----------:|
 |-|Möte|Handledning|Klar|0.5 timmar|0.5 timmar|
 |Implementation|Rester|Ej påbörjat|14h| h|[Se rest-lista](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-7)|
-||Länkar till statistik|Ej påbörjat|↑Rester| h||
-||Länkar till lägga till uppgifter|Ej påbörjat|↑Rester| h||
+||Länkar till statistik|Klart (inte gjort av mig)|↑Rester| h|-|
+||Länkar till lägga till uppgifter|Klart (inte gjort av mig)|↑Rester| h|-|
 ||Uppdatera seeds|Klart|↑Rester|1 timme|1 timme|
 ||Date-picker i tasks|Ej påbörjat|↑Rester| h||
 |Heroku|Problem med PostgreSQL|Klart|||1 timme|
 ||Manuellt systemtest med gruppen|Klart|||4 timmar|
+||Fix med kommentarer i kod|Klart|||0.5 timmar|
 |1.7 - Uppgifts-CMS|Bug i prioritering|Klart|↑Rester| 0.5 timmar|0.5 timmar|
 |1.3 - Administrationsverktyg|Ajax-formulär för användare|Klart|↑Rester|1 timme|3.5 timmar|
 |1.3 - Administrationsverktyg|Fix för DOM-uppdatering vid ajax-formuläret|Klart|↑Rester|Spontant|1 timme|
+|1.3 - Administrationsverktyg|Buggfix för ajax-sökning av email|Klart|↑Rester|Spontant|1.5 timme|
