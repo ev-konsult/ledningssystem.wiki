@@ -6,28 +6,42 @@
 Gruppen
 
 **Vad testas?**<br/>
-Funktionalitet men även layout/design. 
+Funktionalitet, layout/design. 
 
 **Hypotes om hur det borde vara?**<br/>
 Slutleveransen till kund närmar sig och vi måste "knyta ihop säcken" så att applikationen är så komplett som möjligt inför leveransen. Vid denna tidpunkt bör det mesta vara implementerat och bara mindre saker vara kvar att göra. 
 
 **Hur upplevde användaren applikationen?**<br/>
-Efter att vi gått igenom applikationen upptäckte vi följande saker som bör ändras: 
+Efter att vi gått igenom applikationen så kom vi fram till följande reflektioner: 
 <br/>
-På dashbord läggs det till värden som beskriver antalet användare, nyheter, uppgifter m.m. som finns att läsa sen senast.
-Knapparna som återfinns längst ner på "första sidan" stylas om. Det diskuteras om att lägga till en knapp som ska fungera som en genväg för ex. tilläggning utav användare för admin.
-För att vissa funktioner ska fungera behövs https avaktiveras.
-Vi testar olika webbläsare, bla Chrome och det verkar funka överlag.
-En användare ska kunna ändra sina egna uppgifter (tasks)
-Startdatum och slutdatum på en uppgift ska kunna vara samma dag.
-Sorteringen utav uppgifter ska ändras
-Informations ikonen ska vara klickbar för mobilversionens skull, nu kan man bara dra musen över för att få fram info.
-Ska ändra till en fast bredd på menyn
-"Visa applikation"-knappen tas bort
-Ändra hur sökningen sker, så att man kan söka på flera variabler, ex namn, senast anställd och e-post samt stigande eller fallande ordning.
-Ändra antalet sökningarna per sida.
-Mer lila färg, se över färgvalen överhuvudtaget 
-Tillbaka-knappar tas bort, ersätts med mer diskreta
+* På dashbord läggs det till värden som beskriver antalet användare, nyheter, uppgifter m.m. som finns att läsa sen senast.<br/>
+* Knapparna som återfinns längst ner på "första sidan" stylas om. 
+<br/>
+* Det diskuteras om att lägga till en knapp som ska fungera som en genväg för ex. tilläggning utav användare för admin.
+<br/>
+* För att vissa funktioner ska fungera behövs https avaktiveras.
+<br/>
+* Vi testar olika webbläsare, bla Chrome och det verkar funka överlag.
+<br/>
+* En användare ska kunna ändra sina egna uppgifter (tasks)
+<br/>
+* Startdatum och slutdatum på en uppgift ska kunna vara samma dag.
+<br/>
+* Sorteringen utav uppgifter ska ändras
+<br/>
+* Informations ikonen ska vara klickbar för mobilversionens skull, nu kan man bara dra musen över för att få fram info.
+<br/>
+* Ska ändra till en fast bredd på menyn
+<br/>
+* "Visa applikation"-knappen tas bort
+<br/>
+* Ändra hur sökningen sker, så att man kan söka på flera variabler, ex namn, senast anställd och e-post samt stigande eller fallande ordning.
+<br/>
+* Ändra antalet sökningarna per sida.
+<br/>
+* Mer lila färg, se över färgvalen överhuvudtaget 
+<br/>
+* Tillbaka-knappar tas bort, ersätts med mer diskreta
 
 
 ### Allmänt test utav navigation och layout
@@ -55,8 +69,10 @@ Menyn till vänster tyckte a hade bra färger men tyckte inte om det lila.
 ### Test av att lägga till nyheter
 
 **Vem tester?**<br/>
+Emelie, en utomstående oberoende testperson
 
 **Vad testas?**<br/>
+Att lägga till nyheter och ändra nyheter
 
 **Hypotes om hur det borde vara?**<br/>
 
@@ -65,8 +81,10 @@ Menyn till vänster tyckte a hade bra färger men tyckte inte om det lila.
 ### Test av att lägga till användare
 
 **Vem tester?**<br/>
+Emelie, en utomstående oberoende testperson
 
 **Vad testas?**<br/>
+Att lägga till användare och ändra användare
 
 **Hypotes om hur det borde vara?**<br/>
 
@@ -75,8 +93,10 @@ Menyn till vänster tyckte a hade bra färger men tyckte inte om det lila.
 ### Test av att lägga till arbetsuppgift
 
 **Vem tester?**<br/>
+Emelie, en utomstående oberoende testperson
 
 **Vad testas?**<br/>
+Att lägga till arbetsuppgift och ändra arbetsuppgift
 
 **Hypotes om hur det borde vara?**<br/>
 
