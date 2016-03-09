@@ -12,12 +12,23 @@ Funktionalitet men även layout/design.
 Slutleveransen till kund närmar sig och vi måste "knyta ihop säcken" så att applikationen är så komplett som möjligt inför leveransen. Vid denna tidpunkt bör det mesta vara implementerat och bara mindre saker vara kvar att göra. 
 
 **Hur upplevde användaren applikationen?**<br/>
-Efter att vi gått igenom applikationen upptäckte vi följande saker som var mindre bra: 
+Efter att vi gått igenom applikationen upptäckte vi följande saker som bör ändras: 
 <br/>
-TODO: Fylla på....<br/>
-<br/>
-och följande som var bra:<br/>
-TODO: Fylla på...
+På dashbord läggs det till värden som beskriver antalet användare, nyheter, uppgifter m.m. som finns att läsa sen senast.
+Knapparna som återfinns längst ner på "första sidan" stylas om. Det diskuteras om att lägga till en knapp som ska fungera som en genväg för ex. tilläggning utav användare för admin.
+För att vissa funktioner ska fungera behövs https avaktiveras.
+Vi testar olika webbläsare, bla Chrome och det verkar funka överlag.
+En användare ska kunna ändra sina egna uppgifter (tasks)
+Startdatum och slutdatum på en uppgift ska kunna vara samma dag.
+Sorteringen utav uppgifter ska ändras
+Informations ikonen ska vara klickbar för mobilversionens skull, nu kan man bara dra musen över för att få fram info.
+Ska ändra till en fast bredd på menyn
+"Visa applikation"-knappen tas bort
+Ändra hur sökningen sker, så att man kan söka på flera variabler, ex namn, senast anställd och e-post samt stigande eller fallande ordning.
+Ändra antalet sökningarna per sida.
+Mer lila färg, se över färgvalen överhuvudtaget 
+Tillbaka-knappar tas bort, ersätts med mer diskreta
+
 
 ### Allmänt test utav navigation och layout
 
