@@ -133,6 +133,7 @@
 |Front-end|Feature: Dynamiska breadcrumbs|Påbörjat|2 h|3.5 h||
 |Front-end|Breadcrumbs i responsiv vy|Påbörjat|-|1 h||
 |Front-end|Admin user list responsiv vy|Påbörjat|-|3.5 h||
+|Front-end|Styling of user education form|Påbörjat|-|1 h||
 |Möte|Kundmöte|Klart|1 h|-||
-|**Sammanlagt**|||**20 h**|**17 h**||
+|**Sammanlagt**|||**20 h**|**18 h**||
 |…|…|…|…|…|…|
