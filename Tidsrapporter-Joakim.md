@@ -131,9 +131,10 @@
 |Fix|Bugg där sök, sortering och paginering slutade fungera|Påbörjat|-|0.5 h||
 |Test|Manuella tester i grupp|Klart|2 h|4 h||
 |Front-end|Feature: Dynamiska breadcrumbs|Påbörjat|2 h|3.5 h||
-|Front-end|Breadcrumbs i responsiv vy|Påbörjat|-|1 h||
-|Front-end|Admin user list responsiv vy|Påbörjat|-|3.5 h||
-|Front-end|Styling of user education form|Påbörjat|-|1 h||
+|Front-end|Styling: Breadcrumbs i responsiv vy|Påbörjat|-|1 h||
+|Front-end|Styling: Admin user list responsiv vy|Påbörjat|-|3.5 h||
+|Front-end|Styling: user education form|Påbörjat|-|1 h||
+|Front-end|Styling: user form radio button and more|Påbörjat|-|1.5 h||
 |Möte|Kundmöte|Klart|1 h|-||
-|**Sammanlagt**|||**20 h**|**18 h**||
+|**Sammanlagt**|||**20 h**|**19.5 h**||
 |…|…|…|…|…|…|
