@@ -7,7 +7,7 @@
 |1.2|Lösenordshantering|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|1.1|
 |1.3|Administrations verktyg|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|1.1|
 |1.4|Nyhets-cms|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|Inga beroenden|
-|1.5|Statistik-cms|Ej påbörjat|Ej påbörjat|Låg|1.1|
+|1.5|Statistik-cms|Påbörjat|Ej påbörjat|Låg|1.1|
 |1.6|Skapa ny Statistik|Ej påbörjat|Ej påbörjat|Låg|1.7|
 |1.7|Uppgifts-cms|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|1.1|
 |1.8|Ge uppgifter|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|1.1, 1.7, 1.9|
@@ -34,7 +34,7 @@
 |----|-------|---------|----------|----|----------:|
 |3.1|Design för inloggningssida|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Anv%C3%A4ndartester)|Baskrav|Hög|1.1|
 |3.2|Design för administrationssida|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Anv%C3%A4ndartester)|Baskrav|Hög|1.3|
-|3.3|Bekräftelse vid tex borttagning|Ej påbörjat|x-krav|Hög|1.3|
+|3.3|Bekräftelse vid tex borttagning|Klart|x-krav|Hög|1.3|
 |3.4|Design för startsida|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Anv%C3%A4ndartester)|Baskrav|Hög|1.5, 1.7, 1.9|
 |3.5|Design för nyheter|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Anv%C3%A4ndartester)|Baskrav|Hög|1.4|
 |3.6|Design för arkivsida|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Anv%C3%A4ndartester)|Baskrav|Medel|2.2|
@@ -54,4 +54,4 @@
 ### 5. Icke-funktionella krav
 |ID|Krav|Status|Ref.|Testbart|Prio.|Beroenden|
 |----|-------|---------|----------|----------|----|----------:|
-|5.1|Roller har skriv möjligheter|Ej påbörjat|x-krav|Ej påbörjat|Hög||
+|5.1|Roller har skriv möjligheter|Klart|x-krav|Klart|Hög||
