@@ -138,6 +138,7 @@
 |Front-end|Styling: Admin task list responsiv vy|Klart|-|2.5 h||
 |Möte|Grupp: Issue crunch|Klart|-|1 h||
 |Front-end|Styling: Admin article list|Klart|-|1.5 h||
+|Front-end|Fix/Styling: Many minor tweaks|Klart|-|2 h||
 |Möte|Kundmöte|Klart|1 h|-||
-|**Sammanlagt**|||**20 h**|**24.5 h**||
+|**Sammanlagt**|||**20 h**|**26.5 h**||
 |…|…|…|…|…|…|
