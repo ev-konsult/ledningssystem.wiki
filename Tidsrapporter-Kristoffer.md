@@ -157,6 +157,7 @@ Kundmötet ställdes in, på grund av att vi inte hade något speciellt att disk
 ||Date-picker i tasks|Ej påbörjat|↑Rester| h||
 |Heroku|Problem med PostgreSQL|Klart|||1 timme|
 |Heroku|Fixat mindre issues|Klart|||1 timme|
+||Migrationsfix|Klart|||1 timme|
 ||Manuellt systemtest med gruppen|Klart|||4 timmar|
 ||Fix med kommentarer i kod|Klart|||0.5 timmar|
 |1.1 - Inloggning/användarsystem|Referentiell integritet när man tar bort användare|Klart|||2 timmar|
