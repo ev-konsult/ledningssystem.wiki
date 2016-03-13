@@ -124,5 +124,5 @@ Denna veckan är tanken att jobba vidare med implementation utav dashbord...
 |Dokumentation|Egen tidsrapport V.10|Klart |1 h| 1 h ||
 |**Sammanlagt**|||**17 h**|**18 h**||
 |…|…|…|…|…|…|
-Denna veckan är tanken att jobba med implementation utav design på dashbord...
-För utom det ska jag göra en del användartester.
+Denna veckan har jag jobbat med att implementation lite rester på design på dashbord... T.ex. felsidor.
+Har även gjort en del användartester samt test med gruppen där vi gick igenom applikationen noggrant.  
