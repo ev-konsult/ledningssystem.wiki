@@ -3,6 +3,7 @@
 |Uppgift|Status|
 | -------------:|:-------|
 | Handledningsmöte |Klart|
+| Kundmöte |Klart|
 
 
 ###Fokus
