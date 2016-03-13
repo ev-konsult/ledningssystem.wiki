@@ -115,13 +115,14 @@ Denna veckan är tanken att jobba vidare med implementation utav dashbord...
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h| 1 h ||
-|Möte|Kundmöte|Ej klart|1 h| - ||
-|Möte|Gruppmöte|Ej klart|3 h| 2 h ||
+|Möte|Kundmöte|Inställt|1 h| - ||
+|Möte|Gruppmöte|Klart|3 h| 3 h ||
 |Användartest|Manuellt test i grupp|Klart|2 h| 4 h | |
-|Användartest|Test med utomstående|Ej klart| 3 h| - ||
-|Användartest|Dokumentation|Ej klart|5 h| - ||
-|Dokumentation|Egen tidsrapport V.10|Klart |1 h| - ||
-|**Sammanlagt**|||**17 h**|**-**||
+|Användartest|Test med utomstående|Klart| 3 h| 2 h ||
+|Användartest|Dokumentation|Klart|5 h| 5 h ||
+|Implementation|Rester|Klart|1 h| 2 h ||
+|Dokumentation|Egen tidsrapport V.10|Klart |1 h| 1 h ||
+|**Sammanlagt**|||**17 h**|**18 h**||
 |…|…|…|…|…|…|
 Denna veckan är tanken att jobba med implementation utav design på dashbord...
 För utom det ska jag göra en del användartester.
