@@ -167,3 +167,11 @@ Kundmötet ställdes in, på grund av att vi inte hade något speciellt att disk
 |1.3 - Administrationsverktyg|Fix|Buggfix för ajax-sökning av email|Klart|Spontant|2 timmar|
 |2.7 - Utbildningar|Test|Controllertest av utbildningar|Klart|1.5 timmar|2 timmar|
 |**Sammanlagt**||||**20 timmar**|**23 timmar**|
+
+Denna vecka har mycket av min tid lagts på buggfixar och ändringar som har uppkommit under arbetet. Frontend (Joakim) ville att formuläret för inläggning skulle flyttas in i admins dashboard och göras med AJAX istället. Det tog en hel del tid att fixa men det blev en snygg lösning till slut. 
+
+Senare i veckan hade vi ett systemtest med gruppen, där vi satt ned och noggrant gick igenom systemets funktionella baskrav. Under den sessionen hittades många ytterligare saker som skulle fixas och ändras. 
+
+I samband med veckans deployment till heroku hittades också problem som jag behövde fixa. Det var problem med migrationer som fungerade lokalt med SQLite men inte med PostgreSQL på Heroku. Det visade sig vara en kolumn som inte kunde ändras direkt från sträng till integer i PostgreSQL, så jag löste det med lite migrationsfix.
+
+Därför har denna veckan varit lite stökig och oorganiserad. Slutresultatet blev iallafall bra och systemet börjar kännas färdigt för leverans. Under kommande vecka ska vi finslipa och testa ordentligt så att allting är så bra som möjligt.
