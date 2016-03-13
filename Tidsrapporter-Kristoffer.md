@@ -7,7 +7,8 @@
 |4 (v.7)|20 timmar| 19.5 timmar|
 |5 (v.8)|20 timmar| 19.5 timmar|
 |6 (v.9)|20 timmar| 20.5 timmar|
-|Sammanlagt||**120 timmar**|
+|7 (v.10)|20 timmar| 21 timmar|
+|Sammanlagt||**141 timmar**|
 
 Jag delar ansvar över tekniken på backend med Alex. Det innebär att jag huvudsakligen jobbar med Ruby och skriver kod på serversidan. Jag har också ansvar över testerna. Det innebär att jag ser till så att arbetsflödet med tester fungerar så smidigt som möjligt, och håller ett extra öga på applikationens testsvit.
 
@@ -164,3 +165,4 @@ Kundmötet ställdes in, på grund av att vi inte hade något speciellt att disk
 |1.3 - Administrationsverktyg|Ajax-formulär för användare|Klart|↑Rester|1 timme|3.5 timmar|
 |1.3 - Administrationsverktyg|Fix för DOM-uppdatering vid ajax-formuläret|Klart|↑Rester|Spontant|1 timme|
 |1.3 - Administrationsverktyg|Buggfix för ajax-sökning av email|Klart|↑Rester|Spontant|2 timmar|
+|**Sammanlagt**||||**20 timmar**|**21 timmar**|
