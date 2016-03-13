@@ -166,4 +166,4 @@ Kundmötet ställdes in, på grund av att vi inte hade något speciellt att disk
 |1.3 - Administrationsverktyg|Fix|Fix för DOM-uppdatering vid ajax-formuläret|Klart|Spontant|1 timme|
 |1.3 - Administrationsverktyg|Fix|Buggfix för ajax-sökning av email|Klart|Spontant|2 timmar|
 |2.7 - Utbildningar|Test|Controllertest av utbildningar|Klart|1.5 timmar|2 timmar|
-|**Sammanlagt**||||**20 timmar**|**23**|
+|**Sammanlagt**||||**20 timmar**|**23 timmar**|
