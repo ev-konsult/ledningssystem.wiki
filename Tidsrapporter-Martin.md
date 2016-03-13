@@ -7,8 +7,8 @@
 |4 (v.7)|20 h|17,5 h|
 |5 (v.8)|20 h|16 h|
 |6 (v.9)|20 h|10 h|
-|7 (v.10)|20 h| - |
-|Sammanlagt||**104 h**|
+|7 (v.10)|17 h| 18 h |
+|Sammanlagt||**122 h**|
 
 ##_Iteration 1_ _Vecka 4_
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
