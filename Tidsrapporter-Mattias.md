@@ -107,7 +107,7 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||         |       | **Totalt**  |20 timmar| 15 timmar|
 
 # Vecka 10
-|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|Krav|Uppgift|Detaljer|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
 |Implementation|Rester|Klart|10h| 9h|[Se rest-lista](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-7)|
 ||Länkar till statistik|Påbörjat|↑Rester| 1h||
