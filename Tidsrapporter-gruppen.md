@@ -2,15 +2,15 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 # Sammanlagd tid för hela gruppen
 |Vecka|Rebecca|Kristoffer|Alex|Mattias|Joakim|Martin|
 |---|-------------:| ------------:|-------:|-------------:| ------------:|-------:|
-|4|20h|20.5h|11h|11.5h|15h|20.5|
-|5|21.5h|19.5h|20h|26h|19h|20|
-|6|19h|20.5h|18h|23h|20h|20|
+|4|20h|20.5h|11h|11.5h|22h|20.5|
+|5|21.5h|19.5h|20h|26h|22h|20|
+|6|19h|20.5h|18h|23h|23h|20|
 |7|19h|19.5h|13h|17.5h|13h|17.5h|
 |8|17h|19.5h|8h|14.5h|20.5h|16h|
-|9|14h|20.5h|h|h|19.5h|h|
-|Sammanlagt /person|97h|99.5h|70.5|92.25|74.5h|94h|
-|...|...|Guldstjärna|Effektivast|...|...|...|
-|Sammanlagt|för|hela|gruppen|...|...|**527.75**|
+|9|15h|20.5h|18.5h|?h|19.5h|10h|
+|10|20h|h|h|h|26.5h|h|
+|Sammanlagt /person|131,5h|h|h|h|146.5h|h|
+|Sammanlagt|för|hela|gruppen|...|...|**h**|
 |...|...|...|...|...|...|...|
 
 # Iteration 0 (uppstart) v. 3
@@ -79,6 +79,15 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 # Iteration 7 v. 10
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |----|-------|------|----------:|----------:|
+|Möte|Handledning|Klart|1 h| 1.5h|
+|Möte|Kundmöte|Klart|2 h| 1h|
+|Sammanlagt|||3 timmar| 2.5 timmar|
+
+# Iteration 8 v. 11
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|----|-------|------|----------:|----------:|
 |Möte|Handledning|Ej påbörjat|1 h| h|
 |Möte|Kundmöte|Ej påbörjat|2 h| h|
-|Sammanlagt|||3 timmar| timmar|
+|Dokumentation|Slutrapport|Ej påbörjat|8 h| h|
+|Presenation|Slutpresentation|Ej påbörjat|4 h| h|
+|Sammanlagt|||16 timmar| timmar|
