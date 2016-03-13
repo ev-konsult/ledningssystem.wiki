@@ -153,9 +153,9 @@ Kundmötet ställdes in, på grund av att vi inte hade något speciellt att disk
 ||Länkar till statistik|Klart (inte gjort av mig)|↑Rester| h|-|
 ||Länkar till lägga till uppgifter|Klart (inte gjort av mig)|↑Rester| h|-|
 ||Uppdatera seeds|Klart|↑Rester|1 timme|2 timmar|
-||Date-picker i tasks|Ersatt med regex|↑Rester| h|2 timmar|
+|1.7 - Uppgifts-CMS|Date-picker i tasks|Ersatt med regex|↑Rester| h|2 timmar|
 |Heroku|Problem med PostgreSQL|Klart|||1 timme|
-|Heroku|Fixat mindre issues|Klart|||1 timme|
+|[#224](https://github.com/ev-konsult/ledningssystem/issues/224), [250](https://github.com/ev-konsult/ledningssystem/issues/250)|Fixat mindre issues|Klart|||1 timme|
 ||Migrationsfix|Klart|||1 timme|
 ||Manuellt systemtest med gruppen|Klart|||4 timmar|
 ||Fix med kommentarer i kod|Klart|||0.5 timmar|
