@@ -98,20 +98,21 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |----|-------|--------|------|----------:|----------:|
 ||Möte |Handledning|Klart|1 timme|1 timme|
-||Möte|Kundmöte|Ej påbörjat|2 timmar||
-||Dokumentation|Egen tidsrapport|Påbörjat|1 timme||
-||Dokumentation|Uppdatera mjukvaruarkitekturen|Påbörjat|1.5 timme||
-||Implementation|Dokument hantering|Påbörjat|3 timmar||
-||Implementation|Rättigheter|påbörjat|4 timmar|4 timmar|
-||Implementation|Tooltips för välja roll|4 timmar|2 timmar|
-||         |       | **Totalt**  |20 timmar| ? timmar|
+||Möte|Kundmöte|Klart|2 timmar|2 timmar|
+||Dokumentation|Egen tidsrapport|Klart|1.5 timme||
+||Dokumentation|Uppdatera mjukvaruarkitekturen|Klart|1.5 timme||
+||Implementation|Dokument hantering|Klart|3 timmar||
+||Implementation|Rättigheter|Klart|4 timmar|4 timmar|
+||Implementation|Tooltips för välja roll|Klart|4 timmar|2 timmar|
+||         |       | **Totalt**  |20 timmar| 15 timmar|
 
 # Vecka 10
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
-|Implementation|Rester|Ej påbörjat|14h| h|[Se rest-lista](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-7)|
-||Länkar till statistik|Ej påbörjat|↑Rester| 1h||
-||Länkar till lägga till uppgifter|Ej påbörjat|↑Rester| h||
-||Uppdatera seeds|Ej påbörjat|↑Rester| h||
-||Date-picker i tasks|Ej påbörjat|↑Rester| 1h||
-||Bug i prioritering|Ej påbörjat|↑Rester| h||
+|Implementation|Rester|Klart|10h| 9h|[Se rest-lista](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-7)|
+||Länkar till statistik|Påbörjat|↑Rester| 1h||
+||Länkar till lägga till uppgifter|Ej påbörjat|↑Rester| 0.5h||
+||Date-picker i tasks|Klart|↑Rester| 0.5h||
+||Issues|Påbörjat|↑Rester| 7h|[#237](https://github.com/ev-konsult/ledningssystem/issues/237), [#252](https://github.com/ev-konsult/ledningssystem/issues/252), [#249](https://github.com/ev-konsult/ledningssystem/issues/249), [#246](https://github.com/ev-konsult/ledningssystem/issues/246), [#245](https://github.com/ev-konsult/ledningssystem/issues/245), [#301](https://github.com/ev-konsult/ledningssystem/issues/301), [#300](https://github.com/ev-konsult/ledningssystem/issues/300), [#299](https://github.com/ev-konsult/ledningssystem/issues/299)|
+|Tester|Manuella tester i grupp|Klart|2h|4h||
+|Dokumentation|Uppdatera test-dokumentation|Påbörjat| 2h| 1,5h||
