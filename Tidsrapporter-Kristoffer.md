@@ -7,8 +7,8 @@
 |4 (v.7)|20 timmar| 19.5 timmar|
 |5 (v.8)|20 timmar| 19.5 timmar|
 |6 (v.9)|20 timmar| 20.5 timmar|
-|7 (v.10)|20 timmar| 21 timmar|
-|Sammanlagt||**141 timmar**|
+|7 (v.10)|20 timmar|  timmar|
+|Sammanlagt||**120 timmar**|
 
 Jag delar ansvar över tekniken på backend med Alex. Det innebär att jag huvudsakligen jobbar med Ruby och skriver kod på serversidan. Jag har också ansvar över testerna. Det innebär att jag ser till så att arbetsflödet med tester fungerar så smidigt som möjligt, och håller ett extra öga på applikationens testsvit.
 
@@ -151,18 +151,19 @@ Kundmötet ställdes in, på grund av att vi inte hade något speciellt att disk
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
 |-|Möte|Handledning|Klar|0.5 timmar|0.5 timmar|
-||Länkar till statistik|Klart (inte gjort av mig)|↑Rester| h|-|
-||Länkar till lägga till uppgifter|Klart (inte gjort av mig)|↑Rester| h|-|
-||Uppdatera seeds|Klart|↑Rester|1 timme|2 timmar|
-|1.7 - Uppgifts-CMS|Date-picker i tasks|Ersatt med regex|↑Rester|2 timmar|2 timmar|
-|Heroku|Problem med PostgreSQL|Klart|||1 timme|
-|[#224](https://github.com/ev-konsult/ledningssystem/issues/224), [250](https://github.com/ev-konsult/ledningssystem/issues/250)|Fixat mindre issues|Klart|||1 timme|
-||Migrationsfix|Klart|||1 timme|
-||Manuellt systemtest med gruppen|Klart|||4 timmar|
-||Fix med kommentarer i kod|Klart|||0.5 timmar|
-|1.1 - Inloggning/användarsystem|Referentiell integritet när man tar bort användare|Klart|||2 timmar|
-|1.7 - Uppgifts-CMS|Bug i prioritering|Klart|↑Rester| 0.5 timmar|0.5 timmar|
-|1.3 - Administrationsverktyg|Ajax-formulär för användare|Klart|↑Rester|1 timme|3.5 timmar|
-|1.3 - Administrationsverktyg|Fix för DOM-uppdatering vid ajax-formuläret|Klart|↑Rester|Spontant|1 timme|
-|1.3 - Administrationsverktyg|Buggfix för ajax-sökning av email|Klart|↑Rester|Spontant|2 timmar|
-|**Sammanlagt**||||**20 timmar**|**21 timmar**|
+|-|Implementation|Länkar till statistik|Klart (inte gjort av mig)|↑Rester| h|-|
+|-|Implementation|Länkar till lägga till uppgifter|Klart (inte gjort av mig)|↑Rester| h|-|
+|-|Databas|Uppdatera seeds|Klart|↑Rester|1 timme|2 timmar|
+|1.7 - Uppgifts-CMS|Implementation|Date-picker i tasks|Ersatt med regex|↑Rester|2 timmar|2 timmar|
+|Heroku|Deployment|Problem med PostgreSQL|Klart|||1 timme|
+|[#224](https://github.com/ev-konsult/ledningssystem/issues/224), [250](https://github.com/ev-konsult/ledningssystem/issues/250)|Fixar|Fixat mindre issues|Klart|||1 timme|
+|-|Databas|Migrationsfix|Klart|||1 timme|
+|Alla baskrav|Test|Manuellt systemtest med gruppen|Klart|||4 timmar|
+|-|Dokumentation|Fix med kommentarer i kod|Klart|||0.5 timmar|
+|1.1 - Inloggning/användarsystem|Implementation|Referentiell integritet när man tar bort användare|Klart|2 timmar|2 timmar|
+|1.7 - Uppgifts-CMS|Fix|Bug i prioritering|Klart| 0.5 timmar|0.5 timmar|
+|1.3 - Administrationsverktyg|Implementation|Ajax-formulär för användare|Klart|1 timme|3.5 timmar|
+|1.3 - Administrationsverktyg|Fix|Fix för DOM-uppdatering vid ajax-formuläret|Klart|Spontant|1 timme|
+|1.3 - Administrationsverktyg|Fix|Buggfix för ajax-sökning av email|Klart|Spontant|2 timmar|
+|2.7 - Utbildningar|Test|Controllertest av utbildningar|Påbörjat|1.5 timmar|timmar|
+|**Sammanlagt**||||**20 timmar**|**TBA timmar**|
