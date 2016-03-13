@@ -77,6 +77,11 @@ Att lägga till nyheter och ändra nyheter
 **Hypotes om hur det borde vara?**<br/>
 
 **Hur upplevde användaren testet?**<br/>
+Titel måste vara minst 10 tecken lång
+Det står "bodyn är fört kort (minimum är 20 tecken) när man skriver för lite tecken
+Ett p visas längst ner 
+När artikeln ska uppdateras så står det skapa, borde stå uppdatera eller liknande
+
 
 ### Test av att lägga till användare
 
@@ -89,6 +94,11 @@ Att lägga till användare och ändra användare
 **Hypotes om hur det borde vara?**<br/>
 
 **Hur upplevde användaren testet?**<br/>
+Lösenordet sparas om man gör något fel, ska det vara så
+Det är dumt att det inte går att skriva in 19 i pnr.nr
+När man skriver in fel e-post så valideras detta lustigt
+
+
 
 ### Test av att lägga till arbetsuppgift
 
@@ -101,5 +111,8 @@ Att lägga till arbetsuppgift och ändra arbetsuppgift
 **Hypotes om hur det borde vara?**<br/>
 
 **Hur upplevde användaren testet?**<br/>
+Startdatumet måste vara ett datum i framtiden på uppgifter
+När man lägger till en uppgift med en användare och sedan försöker uppdatera denna så får man felmeddelande
+Kan man inte radera uppgifter?
 
 **Dessa tester är gjorda utav: Martin**
