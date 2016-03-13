@@ -13,6 +13,8 @@
 * Peer review skall göras på grupp 3
 * Med feedback från peer review skall vi uppdatera vår dokumentation
 * Städa upp dokumentationen
+* Slutpresentation skall skapas och genomföras
 
 ###Uppdragstagande uppgifter
 Alla skall arbeta på slutrapporten
+De som kan vara med på tors skall hjälpa till och skapa slutpresentationen
