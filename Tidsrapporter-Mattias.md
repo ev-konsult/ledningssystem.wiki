@@ -102,9 +102,9 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Dokumentation|Egen tidsrapport|Klart|1.5 timme||
 ||Dokumentation|Uppdatera mjukvaruarkitekturen|Klart|1.5 timme||
 ||Implementation|Dokument hantering|Klart|3 timmar||
-||Implementation|Rättigheter|Klart|4 timmar|4 timmar|
+||Implementation|Rättigheter|Klart|4 timmar|5 timmar|
 ||Implementation|Tooltips för välja roll|Klart|4 timmar|2 timmar|
-||         |       | **Totalt**  |20 timmar| 15 timmar|
+||         |       | **Totalt**  |20 timmar| 16 timmar|
 
 # Vecka 10
 |Krav|Uppgift|Detaljer|Skattad tid|Verklig tid|
@@ -113,6 +113,6 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Länkar till statistik|Påbörjat|↑Rester| 1h||
 ||Länkar till lägga till uppgifter|Ej påbörjat|↑Rester| 0.5h||
 ||Date-picker i tasks|Klart|↑Rester| 0.5h||
-||Issues|Påbörjat|↑Rester| 7h|[#237](https://github.com/ev-konsult/ledningssystem/issues/237), [#252](https://github.com/ev-konsult/ledningssystem/issues/252), [#249](https://github.com/ev-konsult/ledningssystem/issues/249), [#246](https://github.com/ev-konsult/ledningssystem/issues/246), [#245](https://github.com/ev-konsult/ledningssystem/issues/245), [#301](https://github.com/ev-konsult/ledningssystem/issues/301), [#300](https://github.com/ev-konsult/ledningssystem/issues/300), [#299](https://github.com/ev-konsult/ledningssystem/issues/299)|
+||Issues|Klart|↑Rester| 7h|[#237](https://github.com/ev-konsult/ledningssystem/issues/237), [#252](https://github.com/ev-konsult/ledningssystem/issues/252), [#249](https://github.com/ev-konsult/ledningssystem/issues/249), [#246](https://github.com/ev-konsult/ledningssystem/issues/246), [#245](https://github.com/ev-konsult/ledningssystem/issues/245), [#301](https://github.com/ev-konsult/ledningssystem/issues/301), [#300](https://github.com/ev-konsult/ledningssystem/issues/300), [#299](https://github.com/ev-konsult/ledningssystem/issues/299)|
 |Tester|Manuella tester i grupp|Klart|2h|4h||
 |Dokumentation|Uppdatera test-dokumentation|Påbörjat| 2h| 1,5h||
