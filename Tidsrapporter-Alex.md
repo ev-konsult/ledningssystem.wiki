@@ -126,3 +126,12 @@ Eva tyckte på mötet att styrdokument skulle prioriteras den här veckan.
 ||Uppdatera seeds|Ej påbörjat|↑Rester| 1h| 1h|
 ||Bug i prioritering|Ej påbörjat|↑Rester|1 h|1 h|
 |Totalt| | | |20h | 21h |
+
+## Vecka 11 Transition
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|------|----|-------|------|----------:|----------:|
+|  |Möte| Handledning|Klart|1h|1 h|
+|  |Möte| Kundmöte|Ej påbörjat|1h ||
+|Implementation| Refaktorering, kommentering av kod etc|Påbörjat| 2h | 3h|
+|Dokumentation| Peer review |Klart |2h |1.5h|
+|Totalt| | | **20h** | **h**|
