@@ -132,6 +132,6 @@ Eva tyckte på mötet att styrdokument skulle prioriteras den här veckan.
 |------|----|-------|------|----------:|----------:|
 |  |Möte| Handledning|Klart|1h|1 h|
 |  |Möte| Kundmöte|Ej påbörjat|1h ||
-|Implementation| Refaktorering, kommentering av kod etc|Påbörjat| 2h | 3h|
-|Dokumentation| Peer review |Klart |2h |1.5h|
+||Implementation| Refaktorering, kommentering av kod etc|Påbörjat| 2h | 3h|
+||Dokumentation| Peer review |Klart |2h |1.5h|
 |Totalt| | | **20h** | **h**|
