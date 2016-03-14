@@ -144,7 +144,7 @@ Denna veckan har inte blivit lika många timmar på grund utav att jag var i Sk�
 ||Date-picker i tasks|Klart|↑Rester| 0.5h||
 ||Issues|Påbörjat|↑Rester| 7h|[#237](https://github.com/ev-konsult/ledningssystem/issues/237), [#252](https://github.com/ev-konsult/ledningssystem/issues/252), [#249](https://github.com/ev-konsult/ledningssystem/issues/249), [#246](https://github.com/ev-konsult/ledningssystem/issues/246), [#245](https://github.com/ev-konsult/ledningssystem/issues/245), [#301](https://github.com/ev-konsult/ledningssystem/issues/301), [#300](https://github.com/ev-konsult/ledningssystem/issues/300), [#299](https://github.com/ev-konsult/ledningssystem/issues/299)|
 |Tester|Manuella tester i grupp|Klart|2h|4h||
-|Dokumentation|Uppdatera test-dokumentation|Påbörjat| 2h| 1,5h||
+|Dokumentation|Uppdatera test-dokumentation|Påbörjat| 2h| 1.5h||
 |Dokumentation|Påbörja slutrapport|Påbörjat| 2h| 1h||
 |Dokumentation|Planera v11 (Iterationsplan, tidsrapporter)|Klart|2h| 2h||
 |**Sammanlagt**|||**20 h**|**20h**|
@@ -154,6 +154,7 @@ Denna veckan har inte blivit lika många timmar på grund utav att jag var i Sk�
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1h| 1h||
 |Möte|Kundmöte|Ej påbörjat|1h| h||
-|Implementation|Kommentera kod|Ej påbörjat|2h||
-
+|Implementation|Kommentera kod, fakturera om|Klart|2h|3|
+|Dokumentation|Peer review|Klart|2h|1.5h|
+|**Sammanlagt**|||**20 h**|****|
 
