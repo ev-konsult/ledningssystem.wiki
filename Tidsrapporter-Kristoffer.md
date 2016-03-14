@@ -175,3 +175,12 @@ Senare i veckan hade vi ett systemtest med gruppen, där vi satt ned och noggran
 I samband med veckans deployment till heroku hittades också problem som jag behövde fixa. Det var problem med migrationer som fungerade lokalt med SQLite men inte med PostgreSQL på Heroku. Det visade sig vara en kolumn som inte kunde ändras direkt från sträng till integer i PostgreSQL, så jag löste det med lite migrationsfix.
 
 Därför har denna veckan varit lite stökig och oorganiserad. Slutresultatet blev iallafall bra och systemet börjar kännas färdigt för leverans. Under kommande vecka ska vi finslipa och testa ordentligt så att allting är så bra som möjligt.
+
+# Vecka 11
+
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|------|----|-------|------|----------:|----------:|
+|-|Möte|Handledning|Klar|0.5 timmar|1 timme|
+|-|Dokumentation|Peer review construction|Klar|2 timmar|2 timmar|
+|1.9|Test|Integrationstest av användarprivilegier|Påbörjat|2 timmar|-|
+|**Sammanlagt**||||**20 timmar**|** timmar**|
