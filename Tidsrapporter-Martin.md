@@ -115,14 +115,14 @@ Denna veckan är tanken att jobba vidare med implementation utav dashbord...
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h| 1 h ||
-|Möte|Kundmöte|Inställt|1 h| - ||
+|Möte|Kundmöte|Klart|1 h| 1 h ||
 |Möte|Gruppmöte|Klart|3 h| 3 h ||
 |Användartest|Manuellt test i grupp|Klart|2 h| 4 h | |
 |Användartest|Test med utomstående|Klart| 3 h| 2 h ||
 |Användartest|Dokumentation|Klart|5 h| 5 h ||
 |Implementation|Rester|Klart|1 h| 2 h ||
 |Dokumentation|Egen tidsrapport V.10|Klart |1 h| 1 h ||
-|**Sammanlagt**|||**17 h**|**18 h**||
+|**Sammanlagt**|||**17 h**|**19 h**||
 |…|…|…|…|…|…|
 Denna veckan har jag jobbat med att implementation lite rester på design på dashbord... T.ex. felsidor.
 Har även gjort en del användartester samt test med gruppen där vi gick igenom applikationen noggrant.  
