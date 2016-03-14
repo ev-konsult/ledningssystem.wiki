@@ -149,3 +149,11 @@ Denna veckan har inte blivit lika många timmar på grund utav att jag var i Sk�
 |Dokumentation|Planera v11 (Iterationsplan, tidsrapporter)|Klart|2h| 2h||
 |**Sammanlagt**|||**20 h**|**20h**|
 
+#Iteration 8 v. 11 **Transition**
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Klart|1h| 1h||
+|Möte|Kundmöte|Ej påbörjat|1h| h||
+|Implementation|Kommentera kod|Ej påbörjat|2h||
+
+
