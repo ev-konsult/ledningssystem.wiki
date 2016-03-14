@@ -182,5 +182,5 @@ Därför har denna veckan varit lite stökig och oorganiserad. Slutresultatet bl
 |------|----|-------|------|----------:|----------:|
 |-|Möte|Handledning|Klar|0.5 timmar|1 timme|
 |-|Dokumentation|Peer review construction|Klar|2 timmar|2 timmar|
-|1.9|Test|Integrationstest av användarprivilegier|Påbörjat|2 timmar|-|
+|1.9|Test|Integrationstest av användarprivilegier|Påbörjat|2 timmar|2.5 timmar|
 |**Sammanlagt**||||**20 timmar**|** timmar**|
