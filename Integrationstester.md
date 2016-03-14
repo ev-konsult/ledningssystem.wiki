@@ -25,3 +25,11 @@
 - Testmetod: "admin creates task, assigns users to it and marks it as complete"
 - Sekvens: Admin loggar in -> skapar en uppgift -> ändrar vilka användare som är kopplade till uppgiften -> markerar uppgiften som klar
 - Status: :ok:
+
+##### user_privileges_test
+
+- Krav: 1.9 - Befattningar/roller i systemet
+- Finns i: test/integration/user_privileges_test.rb  
+- Testmetoder: "user privileges", "article privileges", "task privileges"   
+- Sekvens: Användare utan tillgång till en resurs loggar in -> försöker komma åt resursen -> blir omdirigerad till sitt konto. Admin och användare med tillgång till en rerurs loggar in -> försöker komma åt resursen -> blir omdirigerad till korrekt vy. Detta upprepas för alla tre resurser i respektive testmetod.
+- Status: :ok:
