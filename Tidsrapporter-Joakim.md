@@ -139,6 +139,16 @@
 |Möte|Grupp: Issue crunch|Klart|-|1 h||
 |Front-end|Styling: Admin article list|Klart|-|1.5 h||
 |Front-end|Fix/Styling: Many minor tweaks|Klart|-|2 h||
-|Möte|Kundmöte|Klart|1 h|-||
-|**Sammanlagt**|||**20 h**|**26.5 h**||
+|Möte|Kundmöte|Inställt|1 h|0.5 h||
+|**Sammanlagt**|||**20 h**|**27 h**||
+|…|…|…|…|…|…|
+
+#Iteration 8 v. 11
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Gruppmöte|Klart|0.5 h|0.5 h||
+|Möte|Handledning|Klart|1 h|0.5 h||
+|Möte|Grupp: Peer-review|Klart|1 h|1 h||
+
+|**Sammanlagt**|||**20 h**|**2 h**||
 |…|…|…|…|…|…|
