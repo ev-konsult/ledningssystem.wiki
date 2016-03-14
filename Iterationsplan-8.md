@@ -9,12 +9,17 @@
 ###Fokus
 * Då kundmötet förra veckan inte blev på grund utav sjukdom, skall slutprodukten lämnas och få ett godkännande utav kunden. 
 * Denna veckan skall också det sista finslipet på produkten göras, om vi hittar några småfel vi vill rätta till.
-* Slutrapporten skall göras klart denna veckan.
+* Slutrapporten skall påbörjas klart denna veckan.
 * Peer review skall göras på grupp 3
 * Med feedback från peer review skall vi uppdatera vår dokumentation
-* Städa upp dokumentationen
-* Slutpresentation skall skapas och genomföras
+* Städa upp/uppdatera dokumentationen(risklistan, kravspec, diagram)
+* Slutpresentation skall Göras och genomföras.
+* Kommentera kod
+* Tester innan slutleveransen
 
 ###Uppdragstagande uppgifter
-Alla skall arbeta på slutrapporten
-De som kan vara med på tors skall hjälpa till och skapa slutpresentationen
+||Uppgift|Krav|
+| -------------| ------------|-------|
+| Rebecca | Uppdatera dokumentation ||
+| | Påbörja slutrapporten ||
+
