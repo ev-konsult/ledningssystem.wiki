@@ -18,8 +18,5 @@
 * Tester innan slutleveransen
 
 ###Uppdragstagande uppgifter
-||Uppgift|Krav|
-| -------------| ------------|-------|
-| Rebecca | Uppdatera dokumentation ||
-| | Påbörja slutrapporten ||
+Arbeta på listan under **fokus**-rubriken.
 
