@@ -7,7 +7,8 @@
 |4 (v.7)|20 h|17,5 h|
 |5 (v.8)|20 h|16 h|
 |6 (v.9)|20 h|10 h|
-|7 (v.10)|17 h| 19 h |
+|7 (v.10)|20 h| 19 h |
+|8 (v.11)|20 h| 19 h |
 |Sammanlagt||**123 h**|
 
 ##_Iteration 1_ _Vecka 4_
@@ -126,3 +127,13 @@ Denna veckan är tanken att jobba vidare med implementation utav dashbord...
 |…|…|…|…|…|…|
 Denna veckan har jag jobbat med att implementation lite rester på design på dashbord... T.ex. felsidor.
 Har även gjort en del användartester samt test med gruppen där vi gick igenom applikationen noggrant.  
+
+##_Iterationer 8_ _Vecka 11_
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Klart|1 h| 1 h ||
+|Möte|Peer-Review|Klart|2 h| 2 h ||
+|Möte|Gruppmöte|Ej klart|3 h| - ||
+|Dokumentation|Egen tidsrapport V.11|Ej klart |1 h| - ||
+|**Sammanlagt**|||**20 h**|**-**||
+|…|…|…|…|…|…|
