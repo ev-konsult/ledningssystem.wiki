@@ -111,16 +111,17 @@ Eva tyckte på mötet att styrdokument skulle prioriteras den här veckan.
 # Vecka 10
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
-|Implementation|Rester|Ej påbörjat|14h| h|[Se rest-lista](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-7)|
-|Issues|Påbörjat|↑Rester| 2h|[#237](https://github.com/ev-konsult/ledningssystem/issues/237), [#252](https://github.com/ev-konsult/ledningssystem/issues/252), [#249](https://github.com/ev-konsult/ledningssystem/issues/249), [#246](https://github.com/ev-konsult/ledningssystem/issues/246), [#245](https://github.com/ev-konsult/ledningssystem/issues/245)|
+|  |Möte| Handledning|Klart|1h|1.5h|
+|  |Möte| Kundmöte|Klart|1h |1h |
+|[#237](https://github.com/ev-konsult/ledningssystem/issues/237), [#252](https://github.com/ev-konsult/ledningssystem/issues/252), [#249](https://github.com/ev-konsult/ledningssystem/issues/249), [#246](https://github.com/ev-konsult/ledningssystem/issues/246), [#245](https://github.com/ev-konsult/ledningssystem/issues/245)|Implementation|Rester|Ej påbörjat|7h| 5h|
 |Implementation|Access Control för statistik-sidan|Så man inte kommer åt statistik oinloggad|Klart|0.5h|0.5h|
 |Implementation|[#239](https://github.com/ev-konsult/ledningssystem/issues/239)|Namn sparas vid felaktig inlogg|Klart|1h|1h|
 |Implementation|[#223](https://github.com/ev-konsult/ledningssystem/issues/223)|Datepicked fix för andra browers|Klart|1h|1.5h|
 |Implementation|[#244](https://github.com/ev-konsult/ledningssystem/issues/244)|Paginerings-antal för admins vy av alla användare|Klart|1h|2h|
-|Tester|Manuella terster i grupp|Påbörjat|2h|4h||
-|Dokumentation|Uppdatera test-dokumentation|Påbörjat| 2h| 1h||
-||Länkar till statistik|Ej påbörjat|↑Rester| h||
-||Länkar till lägga till uppgifter|Ej påbörjat|↑Rester| h||
-||Uppdatera seeds|Ej påbörjat|↑Rester| h||
-||Date-picker i tasks|Ej påbörjat|↑Rester| h||
-||Bug i prioritering|Ej påbörjat|↑Rester| h||
+||Tester|Manuella tester i grupp|Klart|2h|4h|
+||Dokumentation|Uppdatera test-dokumentation|Påbörjat| 2h| 1h|
+||Länkar till statistik|Ej påbörjat|↑Rester|1 h|1h|
+||Länkar till lägga till uppgifter|Ej påbörjat|↑Rester| 0.5 h|0.5h|
+||Uppdatera seeds|Ej påbörjat|↑Rester| 1h| 1h|
+||Bug i prioritering|Ej påbörjat|↑Rester|1 h|1 h|
+|Totalt| | | |20h | 21h |
