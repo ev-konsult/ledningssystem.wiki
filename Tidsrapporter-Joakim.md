@@ -149,6 +149,6 @@
 |Möte|Gruppmöte|Klart|0.5 h|0.5 h||
 |Möte|Handledning|Klart|1 h|0.5 h||
 |Möte|Grupp: Peer-review|Klart|1 h|1 h||
-
-|**Sammanlagt**|||**20 h**|**2 h**||
+|Front-end|Design: Fixade sidor för att passa responsivt i XCode simulator tool|Klart|2 h|2 h||
+|**Sammanlagt**|||**20 h**|**4 h**||
 |…|…|…|…|…|…|
