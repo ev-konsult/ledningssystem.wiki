@@ -43,6 +43,7 @@ Enhetstester testas vid varje push till github.
 | 1.1 - Skapa inloggningssystem | ✓ | phone right format | Telefonnummer kan skapas med rätt format |
 | 4.1 - Hashade lösenord till användarna | ✓ | should hash password with bcrypt | Lösenord måste hashas med bcrypt |
 | 1.3 - Administrationsverktyg | ✓ | search should filter result | Admin kan söka på användares namn |
+| 1.3 - Administrationsverktyg | ✓ | sorting users | Admin kan sortera användare efter olika kriterium |
 
 
 ## Artikelmodellen
