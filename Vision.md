@@ -21,13 +21,13 @@ Det finns en del konkurrerande ledningssystem. Bland annat system gjorda utav AM
 Systemet skall skrivas i Ruby med ramverket On Rails. På frontend används bootstrap som css-ramverk och lite jQuery för att hjälpa till med animationerna
 
 ###Baskrav
-1. Hålla ner konstanden m.h.a att dela upp systemet.
+1. Hålla ner konstanden
 2. Responsiv design, mobilanpassad
 3. Användare kan:
     - logga in/ut
-    - läsa sina att-göra-uppgifter
+    - läsa sina att-göra-uppgifter, ändra status på dem (Inte påbörjad, Påbörjad, klar & avbruten)
     - läsa statistik och nyheter om företaget
 4. Administrationsrättigheter
-5. Skräddarsytt-system
+5. Roller i systemet
 
 Godkänt utav Eva Vinrot ![Signatur](blob:https//drive.google.com/7869b82c-69dc-4a42-841a-f31738103523)
