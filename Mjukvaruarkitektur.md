@@ -24,7 +24,7 @@ En ytterligare fördel är testning av applikationen. Det är lätt att skriva o
 
   
 Databasmodell
-![Databasemodel](https://github.com/ev-konsult/ledningssystem/blob/master/databasmodell.png)
+![Databasemodel](https://raw.githubusercontent.com/ev-konsult/ledningssystem/master/documentation/databasmodell.png)
 
 
 Här är en bild som visar hur arkitekturen ser ut i Ruby on Rails:
