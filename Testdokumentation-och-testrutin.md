@@ -30,5 +30,5 @@ Tester körs alltid efter ny funktionalitet har lagts till och tester har skrivi
 ### Typer av tester
 * Enhets-tester. För varje model-klass finns en tillhörande test-fil där t.ex validering testas.
 * Funktionella tester. För varje controller-klass finns en tillhörande test-fil där det testas att t.ex går att spara, hämta, uppdatera och ta bort data ur databasen.
-* Integrations-tester. Blablabla
+* Integrations-tester. 
 * Användar-tester. Folk utanför projektet bjuds in för att testa applikationen. På så sätt kan buggar hittas som utvecklare är blinda för p.g.a. mycket kod-tittande.
