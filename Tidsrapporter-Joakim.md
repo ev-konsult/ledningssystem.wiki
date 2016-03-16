@@ -149,6 +149,6 @@
 |Möte|Handledning|Klart|1 h|1 h||
 |Möte|Grupp: Peer-review|Klart|1 h|2 h||
 |Front-end|Design: Fixade sidor för att passa responsivt i XCode simulator tool|Klart|2 h|2 h||
-|Möte|Grupp: Skapa presentationsmaterial|Klart|2 h|2 h||
-|**Sammanlagt**|||**20 h**|**7,5 h**||
+|Möte|Grupp: Skapa presentationsmaterial|Klart|3 h|3 h||
+|**Sammanlagt**|||**20 h**|**8,5 h**||
 |…|…|…|…|…|…|
