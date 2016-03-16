@@ -110,7 +110,7 @@ Enhetstester testas vid varje push till github.
 | Krav | Resultat | Metodnamn | Testar |
 |----|-------|---------|-----|
 | 1.1 - Skapa inloggningssystem | ✓ | create user | Testar att användare skapas, att redirecten blir rätt, och att flashmeddelandet stämmer |
-|  1.9 - Befattningar/roller i systemet | ✓ | user get different rights | Testar att användare med olika roller har olika rättigheter till resurser|
+|  1.9 - Befattningar/roller i systemet, 5.1 - 	Roller har skriv möjligheter | ✓ | user get different rights | Testar att användare med olika roller har olika rättigheter till resurser|
 | 1.1 - Skapa inloggningssystem | ✓ | non admins should not be able to create users | Testar att ickeadmins inte kan skapa användare |
 | 1.3 - Administrationsverktyg | ✓ | destroy user | Testar att admins kan ta bort användare |
 | 1.3 - Administrationsverktyg | ✓ | non admins should not be able to destroy users | Testar att ickeadmins inte kan ta bort användare |
