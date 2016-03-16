@@ -7,8 +7,8 @@
 |1.2|Lösenordshantering|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|1.1|
 |1.3|Administrations verktyg|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|1.1|
 |1.4|Nyhets-cms|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|Inga beroenden|
-|1.5|Statistik-cms|Påbörjat|Ej påbörjat|Låg|1.1|
-|1.6|Skapa ny Statistik|Ej påbörjat|Ej påbörjat|Låg|1.7|
+|1.5|Statistik-cms|Klart|Ej påbörjat|Låg|1.1|
+|1.6|_Skapa ny Statistik_|Avbrutet(pga tidsbrist)|Ej påbörjat|Låg|1.7|
 |1.7|Uppgifts-cms|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|1.1|
 |1.8|Ge uppgifter|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|1.1, 1.7, 1.9|
 |1.9|Befattningar/roller i systemet|Påbörjat|[Påbörjat](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|Alla baskrav|
@@ -28,6 +28,7 @@
 |2.9|Användarens meddelanden|Ej påbörjat|Ej påbörjat|Hög|1.7|
 |2.10|Signera dokument|Ej påbörjat|Ej påbörjat|Medel|2.2|
 |2.11|Kontaktperson åt användare|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Medel|1.1|
+|2.12|Uppgiftstagare ändrar status på sina uppgifter|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Medel|1.1|
 
 ### 3. Användarvänlighet och designkrav
 |ID|Krav|Status|Referenser|Prio.|Beroenden|
@@ -39,8 +40,8 @@
 |3.5|Design för nyheter|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Anv%C3%A4ndartester)|Baskrav|Hög|1.4|
 |3.6|Design för arkivsida|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Anv%C3%A4ndartester)|Baskrav|Medel|2.2|
 |3.7|Design för lista med meddelanden|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Anv%C3%A4ndartester)|Baskrav|Hög|2.9|
-|3.8|Navigering|Ej påbörjat|Baskrav|Hög|Inga beroenden|
-|3.9|Översättning|Påbörjad|Baskrav|Hög|Inga beroenden|
+|3.8|Navigering|Klart|Baskrav|Hög|Inga beroenden|
+|3.9|Översättning|Klart|Baskrav|Hög|Inga beroenden|
 |3.10|Tillgänglighet|Ej påbörjad|Baskrav|Hög|Inga beroenden|
 
 ### 4. Säkerhets krav
