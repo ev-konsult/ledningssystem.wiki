@@ -8,8 +8,8 @@
 |4 (v.7)|20 h|13 h|
 |5 (v.8)|20 h|20,5 h|
 |6 (v.9)|20 h|19,5 h|
-|7 (v.9)|20 h|- h|
-|Sammanlagt||**100,5 h**|
+|7 (v.9)|20 h|27 h|
+|Sammanlagt||**147 h**|
 *Tid i parentes är tid inkluderat med studier*
 
 #Iteration 1 v. 4
