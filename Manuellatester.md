@@ -49,7 +49,7 @@ Det rekommenderade sättet att skydda sig mot detta är med hjälp av en [CSRF-t
 
 ##### Genomförande 
 
-Jag kommer använda [Postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop) för att skkicka denna POST-request mot https://intraev.herokuapp.com/articles.
+Jag kommer använda [Postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop) för att skicka denna POST-request mot https://intraev.herokuapp.com/articles.
 
 `{"article": {"title": "jag är en hacker", "body": "hacking away, hacky hacky hack im so evil"}}`
 
