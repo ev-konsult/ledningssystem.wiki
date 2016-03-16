@@ -160,7 +160,7 @@ Denna veckan har inte blivit lika många timmar på grund utav att jag var i Sk�
 |Dokumentation|Uppdatera risklista, kravspec|Påbörjat|1h|1h||
 |Dokumentation|Uppdatera dokumentation med hjälp utav feedback från peer review, skapa issues med vad som behöver fixas|Klart|2h|2h||
 |Dokumentation|Uppdatera visonen|Klart|1h|1h|[Issue #327](https://github.com/ev-konsult/ledningssystem/issues/327)|
-||övrigt|Ej påbörjat|2h|h||
 |Presentation|Kolla på presenationer|Ej påbörjat|3h|||
+|Dokumentation|Planera v12 (Iterationsplan, tidsrapporter)|Ej påbörjat|2h|h||
 |**Sammanlagt**|||**20 h**|**11,5h**|
 
