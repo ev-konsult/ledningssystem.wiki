@@ -11,7 +11,7 @@ _Här skrivs alla uppgifter Rebecca varit med på under iterationerna._
 |7 (v.10)|20 timmar|20 timmar|
 |Sammanlagt||**132 timmar**|
 
-Min främsta uppgift jag har är att planera veckans arbete utefter iterationerna, på så sätt kan jag fördela upp arbetetsuppgifter till mina arbetskamrater.
+Min främsta uppgift jag har är att planera veckans arbete utefter iterationerna, på så sätt kan jag fördela upp arbetsuppgifter till mina arbetskamrater.
 Ännu en viktig uppgift jag har är att se till att all dokumentation utförs korrekt. Jag är ansvarig för att se till att alla mina gruppmedlemmar utför deras till delade uppgifter och att dem försöker få in deras 20 timmars arbete i veckan. 
 Jag måste också se till att gruppen träffas vid flera tillfällen i veckan. Och så att alla i gruppen har kommit lika långt i projektet så att inte till exempel backend kommer för långt fram jämfört med frontend.
 Jag hoppar också in som extra hjälp om detta behövs vi någon specifik uppgift.
@@ -154,7 +154,11 @@ Denna veckan har inte blivit lika många timmar på grund utav att jag var i Sk�
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1h| 1h||
 |Möte|Kundmöte|Ej påbörjat|1h| h||
-|Implementation|Kommentera kod, fakturera om|Klart|2h|3|
+|Implementation|Kommentera kod, fakturera om|Klart|2h|3h|
 |Dokumentation|Peer review|Klart|2h|1.5h|
-|**Sammanlagt**|||**20 h**|****|
+|Presentation|Skapa Slutpresentation|Påbörjat|4h|2h|
+|Dokumentation|Uppdatera risklista, kravspec|Påbörjat|1h|1h|
+|Dokumentation|Uppdatera dokumentation med hjälp utav feedback från peer review, skapa issues med vad som behöver fixas|Klart|2h|2h|
+||övrigt|Ej påbörjat|7h|h|
+|**Sammanlagt**|||**20 h**|**10,5h**|
 
