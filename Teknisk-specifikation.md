@@ -28,4 +28,4 @@ RubyMine och Github Atom
 
 #### Frontendramverk
 
-Materialize ? Bootstrap ?
+Bootstrap
