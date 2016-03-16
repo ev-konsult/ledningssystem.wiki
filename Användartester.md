@@ -1,5 +1,7 @@
 #Användartester
 
+####[Test-rutiner](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation-och-testrutin)
+
 ### Allmänt test utav design, layout och funktionalitet
 
 **Vem testar?**<br/>
