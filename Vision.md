@@ -30,4 +30,4 @@ Systemet skall skrivas i Ruby med ramverket On Rails. På frontend används boot
 4. Administrationsrättigheter
 5. Roller i systemet
 
-Godkänt utav Eva Vinrot ![Signatur](blob:https//drive.google.com/7869b82c-69dc-4a42-841a-f31738103523)
+Godkänt utav Eva Vinrot ![Signatur](https://raw.githubusercontent.com/ev-konsult/ledningssystem/master/documentation/IMG_20160205_143347%20(1)%20(1).jpg)
