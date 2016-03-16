@@ -4,6 +4,8 @@
 
 ### Allmänt test utav design, layout och funktionalitet
 
+referea t usecase, krav eller flera krav, datum, person(ålder, kön, datorvana)
+
 **Vem testar?**<br/>
 Gruppen
 
