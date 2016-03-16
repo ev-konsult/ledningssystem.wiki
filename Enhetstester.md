@@ -2,7 +2,7 @@
 
 Enhetstester testas vid varje push till github.
 
-### [Test-rutiner](https://github.com/ev-konsult/ledningssystem/wiki/Testrutin)
+### [Test-rutiner](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation-och-testrutin)
 
 ## Kontaktpersonsmodellen
 
