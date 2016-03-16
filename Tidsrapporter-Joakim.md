@@ -10,7 +10,6 @@
 |6 (v.9)|20 h|19,5 h|
 |7 (v.9)|20 h|27 h|
 |Sammanlagt||**147 h**|
-*Tid i parentes är tid inkluderat med studier*
 
 #Iteration 1 v. 4
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
