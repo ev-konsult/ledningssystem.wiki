@@ -28,7 +28,7 @@
 
 ##[Domänmodell](https://drive.google.com/file/d/0B2OtudWg_NWrQjJadnB3UVM5cW8/view?usp=sharing)
 
-##[IntraEV Systems - länk till liveversion](https://live.uxpin.com/f9ddb2630d13cfb53e586d60c60adbb83753f30b#/pages/34821485)
+##[IntraEV Systems - länk till prototyp](https://live.uxpin.com/f9ddb2630d13cfb53e586d60c60adbb83753f30b#/pages/34821485)
 
 ##Tidsrapporter
 [Tidsrapporter för gruppen](https://github.com/ev-konsult/ledningssystem/wiki/Tidsrapporter-gruppen)  
