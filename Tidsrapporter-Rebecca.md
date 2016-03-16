@@ -157,12 +157,13 @@ Denna veckan har inte blivit lika många timmar på grund utav att jag var i Sk�
 |Möte|Handledning|Klart|1h| 1h||
 |Möte|Kundmöte|Ej påbörjat|1h| h||
 |Implementation|Kommentera kod, fakturera om|Klart|3h|3h||
+|Implementation|Paginering, bug vid förändring utav uppgifters statusar|Klart|1h|2h||
 |Dokumentation|Peer review|Klart|2h|1.5h||
-|Presentation|Skapa Slutpresentation|Påbörjat|4h|2h||
+|Presentation|Skapa Slutpresentation|Påbörjat|3h|2h||
 |Dokumentation|Uppdatera risklista, kravspec|Påbörjat|1h|1h||
 |Dokumentation|Uppdatera dokumentation med hjälp utav feedback från peer review, skapa issues med vad som behöver fixas|Klart|2h|2h||
 |Dokumentation|Uppdatera visonen|Klart|1h|1h|[Issue #327](https://github.com/ev-konsult/ledningssystem/issues/327)|
 |Presentation|Kolla på presenationer|Ej påbörjat|3h|||
 |Dokumentation|Planera v12 (Iterationsplan, tidsrapporter)|Ej påbörjat|2h|h||
-|**Sammanlagt**|||**20 h**|**11,5h**|
+|**Sammanlagt**|||**20 h**|**12,5h**|
 
