@@ -154,3 +154,12 @@ Enhetstester testas vid varje push till github.
 | 1.4 - Nyhets-cms | ✓ | unsuccessful edit | Testar att ogiltig ändring av nyhet inte genomförs |
 | 1.4 - Nyhets-cms | ✓ | make sure invalid article is not saved | Testar att ogiltig nyhet inte sparas |
 | 1.4 - Nyhets-cms | ✓ | make sure article is destroyed | Testar att nyhet kan tas bort |
+
+## Statistikcontrollern
+
+- Finns i filen test/controllers/statistics_controllers_test.rb  
+- Körs med "rake test:controllers" 
+
+| Krav | Resultat | Metodnamn | Testar |
+|----|-------|---------|-----|
+| 1.5 - Statistik-cms | ✓ | show statistics | Testar att statistik kan hämtas och visas i DIV-element |
