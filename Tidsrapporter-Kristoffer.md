@@ -190,4 +190,5 @@ Därför har denna veckan varit lite stökig och oorganiserad. Slutresultatet bl
 |1.7|Fix|Paginering, bug vid förändring utav uppgifters statusar|Klart|1 timme|2 timmar|
 |Issue [#329](https://github.com/ev-konsult/ledningssystem/issues/329)|Test|Färdigställa testdokumentation|Klart|1 timme|1.5 timmar|
 |4.3|Test|CSRF experiment/test|Klart|Spontant|1 timme|
+|3.4|Test|Test att admin/användare har olika sidebars|Ej påbörjat|1.5 timmar|-|
 |**Sammanlagt**||||**20 timmar**|** timmar**|
