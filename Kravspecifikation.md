@@ -7,7 +7,7 @@
 |1.2|Lösenordshantering|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|1.1|
 |1.3|Administrations verktyg|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|1.1|
 |1.4|Nyhets-cms|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|Inga beroenden|
-|1.5|Statistik-cms|Klart|Ej påbörjat|Låg|1.1|
+|1.5|Statistik-cms|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Låg|1.1|
 |1.6|_Skapa ny Statistik_|Avbrutet(pga tidsbrist)|Ej påbörjat|Låg|1.7|
 |1.7|Uppgifts-cms|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|1.1|
 |1.8|Ge uppgifter|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|1.1, 1.7, 1.9|
