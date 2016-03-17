@@ -40,3 +40,4 @@
 - Finns i: test/integration/admin_and_users_have_different_sidebars_test.rb
 - Testmetod: "admin sidebar should be different from user sidebar"
 - Sekvens: Admin loggar in -> det säkerställs att admins sidebar har rätt knappar -> användare loggar in -> det säkerställs att användarens sidebar har rätt knappar
+- Status: :ok:
