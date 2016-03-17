@@ -33,3 +33,10 @@
 - Testmetoder: "user privileges", "article privileges", "task privileges"   
 - Sekvens: Användare utan tillgång till en resurs loggar in -> försöker komma åt resursen -> blir omdirigerad till sitt konto. Admin och användare med tillgång till en rerurs loggar in -> försöker komma åt resursen -> blir omdirigerad till korrekt vy. Detta upprepas för alla tre resurser i respektive testmetod.
 - Status: :ok:
+
+##### admin_and_users_have_different_sidebars_test
+
+- Krav: 1.3 - Administrations verktyg
+- Finns i: test/integration/admin_and_users_have_different_sidebars_test.rb
+- Testmetod: "admin sidebar should be different from user sidebar"
+- Sekvens: Admin loggar in -> det säkerställs att admins sidebar har rätt knappar -> användare loggar in -> det säkerställs att användarens sidebar har rätt knappar
