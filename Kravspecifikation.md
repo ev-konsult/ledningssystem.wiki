@@ -31,18 +31,18 @@
 |2.12|Uppgiftstagare ändrar status på sina uppgifter|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Medel|1.1|
 
 ### 3. Användarvänlighet och designkrav
-|ID|Krav|Status|Referenser|Prio.|Beroenden|
-|----|-------|---------|----------|----|----------:|
-|3.1|Design för inloggningssida|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Anv%C3%A4ndartester)|Baskrav|Hög|1.1|
+|ID|Krav|Status|Referenser|Prio.|Beroenden|Användartest|
+|----|-------|---------|----------|----|----------|------:|
+|3.1|Design för inloggningssida|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Anv%C3%A4ndartester)|Baskrav|Hög|1.1| Nr: 2|
 |3.2|Design för administrationssida|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Anv%C3%A4ndartester)|Baskrav|Hög|1.3|
 |3.3|Bekräftelse vid tex borttagning|Klart|x-krav|Hög|1.3|
 |3.4|Design för startsida|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Anv%C3%A4ndartester)|Baskrav|Hög|1.5, 1.7, 1.9|
-|3.5|Design för nyheter|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Anv%C3%A4ndartester)|Baskrav|Hög|1.4|
+|3.5|Design för nyheter|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Anv%C3%A4ndartester)|Baskrav|Hög|1.4| Nr: 3|
 |3.6|Design för arkivsida|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Anv%C3%A4ndartester)|Baskrav|Medel|2.2|
 |3.7|Design för lista med meddelanden|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Anv%C3%A4ndartester)|Baskrav|Hög|2.9|
-|3.8|Navigering|Klart|Baskrav|Hög|Inga beroenden|
+|3.8|Navigering|Klart|Baskrav|Hög|Inga beroenden| Nr: 2|
 |3.9|Översättning|Klart|Baskrav|Hög|Inga beroenden|
-|3.10|Tillgänglighet|Ej påbörjad|Baskrav|Hög|Inga beroenden|
+|3.10|Tillgänglighet|Ej påbörjad|Baskrav|Hög|Inga beroenden| Nr: 6|
 
 ### 4. Säkerhets krav
 |ID|Krav|Status|Referenser|Testbart|Prio.|Beroenden|
