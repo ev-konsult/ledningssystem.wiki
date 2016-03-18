@@ -149,6 +149,7 @@ Enhetstester testas vid varje push till github.
 | Krav | Resultat | Metodnamn | Testar |
 |----|-------|---------|-----|
 | 1.4 - Nyhets-cms | ✓ | index | Testar att nyheter kan listas |
+| 1.4 - Nyhets-cms | ✓ | search index | Testar att nyheter kan listas med korrekt sökning |
 | 1.4 - Nyhets-cms | ✓ | make sure valid article is saved | Testar att giltig nyhet kan skapas |
 | 1.4 - Nyhets-cms | ✓ | successful edit | Testar att giltig ändring av nyhet genomförs |
 | 1.4 - Nyhets-cms | ✓ | unsuccessful edit | Testar att ogiltig ändring av nyhet inte genomförs |
