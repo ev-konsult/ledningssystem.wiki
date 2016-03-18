@@ -193,4 +193,5 @@ Därför har denna veckan varit lite stökig och oorganiserad. Slutresultatet bl
 |3.4|Test|Test att admin/användare har olika sidebars|Klart|1.5 timmar|2 timmar|
 |-|Dokumentation|Uppdatera teknisk specifikation|Klart|0.5 timmar|0.5 timmar|
 |Issue [#340](https://github.com/ev-konsult/ledningssystem/issues/340)|Fix|Fixa flash och översättning|Klart|1 timme|2 timmar|
+|1.4|Test|Testa sökning av nyheter|Klart|2 timmar|2.5 timmar|
 |**Sammanlagt**||||**20 timmar**|** timmar**|
