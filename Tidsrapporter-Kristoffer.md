@@ -191,5 +191,5 @@ Därför har denna veckan varit lite stökig och oorganiserad. Slutresultatet bl
 |Issue [#329](https://github.com/ev-konsult/ledningssystem/issues/329)|Test|Färdigställa testdokumentation|Klart|1 timme|1.5 timmar|
 |4.3|Test|CSRF experiment/test|Klart|Spontant|1 timme|
 |3.4|Test|Test att admin/användare har olika sidebars|Klart|1.5 timmar|2 timmar|
-|-|Dokumentation|Uppdatera integrationstestdokumentation|Ej påbörjat|Spontant|0.5 timmar|
+|-|Dokumentation|Fixa integrationstestdokumentation|Ej påbörjat|Spontant|0.5 timmar|
 |**Sammanlagt**||||**20 timmar**|** timmar**|
