@@ -145,10 +145,13 @@
 #Iteration 8 v. 11
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Möte|Gruppmöte|Klart|0.5 h|0.5 h||
+|Möte|Gruppmöte: Planering|Klart|1 h|0.5 h||
 |Möte|Handledning|Klart|1 h|1 h||
 |Möte|Grupp: Peer-review|Klart|1 h|2 h||
-|Front-end|Design: Fixade sidor för att passa responsivt i XCode simulator tool|Klart|2 h|2 h||
+|Front-end|Fix och trix|Klart|9 h|3 h||
+|↑|Design: Fixade sidor för att passa responsivt i XCode simulator tool|Klart||3 h||
 |Möte|Grupp: Skapa presentationsmaterial|Klart|3 h|3 h||
-|**Sammanlagt**|||**20 h**|**8,5 h**||
+|Möte|Presentation|Klart|3 h|3 h||
+|Möte|Kundmöte|Ej påbörjat|2 h|-||
+|**Sammanlagt**|||**20 h**|**12,5 h**||
 |…|…|…|…|…|…|
