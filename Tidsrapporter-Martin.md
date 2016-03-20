@@ -144,5 +144,7 @@ Har även gjort en del användartester samt test med gruppen där vi gick igenom
 ##_Iterationer 9_ _Vecka 12_
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
+|Dokumentation|Slutrapport|Ej klart |- h| - h ||
+|Dokumentation|Egen tidsrapport V.11|Ej klart |1 h| - h ||
 |**Sammanlagt**|||**20 h**|**- h**||
 |…|…|…|…|…|…|
