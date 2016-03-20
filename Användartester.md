@@ -1,10 +1,9 @@
 #Användartester
 
 ###[Test-rutiner](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation-och-testrutin)
-
-### Allmänt test utav design, layout och funktionalitet
-
 referea t usecase, krav eller flera krav, datum, person(ålder, kön, datorvana)
+
+### 1. Allmänt test utav design, layout och funktionalitet
 
 **Vem testar?**<br/>
 Gruppen
@@ -48,7 +47,7 @@ Efter att vi gått igenom applikationen så kom vi fram till följande reflektio
 * Tillbaka-knappar tas bort, ersätts med mer diskreta
 
 
-### Allmänt test utav navigation och layout
+### 2. Allmänt test utav navigation och layout
 
 **Vem tester?**<br/>
 Emelie, en utomstående oberoende testperson
@@ -70,7 +69,7 @@ _Layouten?_<br/>
 Knappen "tillbaka" satt på vissa ställen för långt ner på sidan. 
 Menyn till vänster tyckte a hade bra färger men tyckte inte om det lila. 
 
-### Test av att lägga till nyheter
+### 3. Test av att lägga till nyheter
 
 **Vem tester?**<br/>
 Emelie, en utomstående oberoende testperson
@@ -87,7 +86,7 @@ Ett p visas längst ner<br/>
 När artikeln ska uppdateras så står det "skapa", borde stå "uppdatera" eller liknande<br/>
 
 
-### Test av att lägga till användare
+### 4. Test av att lägga till användare
 
 **Vem tester?**<br/>
 Emelie, en utomstående oberoende testperson
@@ -104,7 +103,7 @@ När man skriver in fel e-post så valideras detta lustigt<br/>
 
 
 
-### Test av att lägga till arbetsuppgift
+### 5. Test av att lägga till arbetsuppgift
 
 **Vem tester?**<br/>
 Emelie, en utomstående oberoende testperson
@@ -118,5 +117,23 @@ Att lägga till arbetsuppgift och ändra arbetsuppgift
 Startdatumet måste vara ett datum i framtiden på uppgifter<br/>
 När man lägger till en uppgift med en användare och sedan försöker uppdatera denna så får man felmeddelande<br/>
 Kan man inte radera uppgifter?<br/>
+
+### 6. Test gällande tillgänglighet (färgblindhet)
+
+**Vem tester?**<br/>
+David (som har nästan o färgsyn gällande grönt och nedsatt gällande rött)
+
+**Vad testas?**<br/>
+Hur applikationen fungerar för färgblinda användare
+
+**Hypotes om hur det borde vara?**<br/>
+Applikationen bör vara tillgänglig även för den användaren som är färgblind
+
+**Hur upplevde användaren testet?**<br/>
+Applikationen är utformad på så sätt att färgblinda inte borde ha några problem att kunna använda applikationen.
+David beskriver att valideringsmeddelandena syns okej, då texten är mörkare än bakgrunden. 
+Han har klickat runt i alla vyer, och det är egentligen bara en sak som han har svårt att se och det är "hantera" och copyrighttexten på menyn till vänster.
+Det är bra att vi i vår Task vy förutom färger också använder text.
+Ni har gjort det bra, appen är godkänd, nästan utan anmärkningar avslutar David.
 
 **Dessa tester är gjorda utav: Martin**
