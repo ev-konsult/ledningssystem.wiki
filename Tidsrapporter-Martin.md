@@ -133,7 +133,10 @@ Har även gjort en del användartester samt test med gruppen där vi gick igenom
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h| 1 h ||
 |Möte|Peer-Review|Klart|2 h| 2 h ||
-|Möte|Gruppmöte|Ej klart|3 h| - ||
-|Dokumentation|Egen tidsrapport V.11|Ej klart |1 h| - ||
-|**Sammanlagt**|||**20 h**|**-**||
+|Möte|Gruppmöte|Ej klart|3 h| 2 h ||
+|Möte|Skapa slutpresentation|Klart|3 h| 2 h ||
+|Möte|Repetera inför redovisning|Klart|2 h| 1 h ||
+|Presentation|Kolla på presentationer|Klart|3 h| 3 h ||
+|Dokumentation|Egen tidsrapport V.11|Ej klart |1 h| 1 h ||
+|**Sammanlagt**|||**15 h**|**13 h**||
 |…|…|…|…|…|…|
