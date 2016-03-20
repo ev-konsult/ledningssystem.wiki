@@ -140,3 +140,9 @@ Har även gjort en del användartester samt test med gruppen där vi gick igenom
 |Dokumentation|Egen tidsrapport V.11|Ej klart |1 h| 1 h ||
 |**Sammanlagt**|||**15 h**|**13 h**||
 |…|…|…|…|…|…|
+
+##_Iterationer 9_ _Vecka 12_
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|**Sammanlagt**|||**20 h**|**- h**||
+|…|…|…|…|…|…|
