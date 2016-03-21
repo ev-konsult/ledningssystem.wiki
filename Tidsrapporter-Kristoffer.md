@@ -196,3 +196,10 @@ Därför har denna veckan varit lite stökig och oorganiserad. Slutresultatet bl
 |Issue [#340](https://github.com/ev-konsult/ledningssystem/issues/340)|Fix|Fixa flash och översättning|Klart|1 timme|2 timmar|
 |1.4|Test|Testa sökning av nyheter|Klart|2 timmar|2.5 timmar|
 |**Sammanlagt**||||**20 timmar**|**26  timmar**|
+
+# Vecka 12 (Avslutsvecka)
+
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|------|----|-------|------|----------:|----------:|
+|-|Dokumentation|Personlig reflektion|Klar|3 timmar|3 timmar|
+|**Sammanlagt**||||**20 timmar**|**timmar**|
