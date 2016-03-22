@@ -197,9 +197,15 @@ Därför har denna veckan varit lite stökig och oorganiserad. Slutresultatet bl
 |1.4|Test|Testa sökning av nyheter|Klart|2 timmar|2.5 timmar|
 |**Sammanlagt**||||**20 timmar**|**26  timmar**|
 
+Vecka 11 var den sista iterationen i projektet. Jag jobbade mycket med testning för att se till så att alla krav som vi hunnit med är testade. Slutpresentationen tog en del tid också.
+
+Det var meningen att vi skulle leverera under veckan. Kunden blev dock sjuk så det sköts till avslutsveckan.
+
 # Vecka 12 (Avslutsvecka)
 
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
 |-|Dokumentation|Personlig reflektion|Klar|3 timmar|3 timmar|
+|-|Dokumentation|Slutrapport|Påbörjad|4 timmar|2 timmar|
+|-|Kund|Slutleverans|Ej påbörjad|2 timmar|-|
 |**Sammanlagt**||||**20 timmar**|**timmar**|
