@@ -1,6 +1,6 @@
 # Kravspecifikation
 
-### 1. Funktionella **baskrav**
+### 1. Funktionella krav
 |ID|Krav|Status|Testbart|Prio.|Beroenden|
 |----|-------|----------|----------|----|----------:|
 |1.1|Skapa inloggningssystem|Klart|[Klart](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation)|Hög|Inga beroenden|
