@@ -86,7 +86,7 @@ Den här veckan hade vi tänkt påbörja ett CMS för statistik. Det fick dock l
 |1.7|Implementation|Färdigställning av editering av tasks|Klart|Spontan|1.5 timme|
 |   |Implementation|Fixa Issues|Ej påbörjat|14.5 timmar | 0 timmar|
 ||**Sammanlagt**|||**20**|**8 timmar**|
-Den här iterationen har fått lida lite, både planeringen och den verkliga tiden. Mycket av detta är på grund av den andra kursen samt externa orsaker. Väldigt dålig vecka, nästa får det bli skärpning!
+Den här iterationen har fått lida lite, både planeringen och den verkliga tiden. Detta på grund av sjukdom, därav kunde jag inte komma upp i de planerade timmarna..
 
 # Vecka 9
 
