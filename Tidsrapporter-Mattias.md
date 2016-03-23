@@ -111,7 +111,7 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Implementation|Dokumenthantering|Påbörjad|4 timmar|0.5 timme|
 ||Implementation|Enum för rollnamn istället för hårdkodade strängar|Klart|1 timme|2.5 timmar|
 ||Implementation|Tooltips för välja roll|Klart|4 timmar|2 timmar|
-||         |       | **Totalt**  |19 timmar| 18.5 timmar|
+||         |       | **Totalt**  |20 timmar| 18.5 timmar|
 
 # Vecka 10
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
