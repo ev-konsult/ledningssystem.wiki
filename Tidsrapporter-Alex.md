@@ -8,7 +8,8 @@
 |5 (v.8)|20 | 8 timmar |
 |6 (v.9)|20   |18.5 timmar |
 |7 (v.10)|20|21 timmar|
-|Sammanlagt||**110 timmar**|
+|8 (v.11)|20|14 timmar          |
+|Sammanlagt||**124 timmar**|
 
 ## Vecka 4
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
@@ -133,5 +134,9 @@ Eva tyckte på mötet att styrdokument skulle prioriteras den här veckan.
 |  |Möte| Handledning|Klart|1h|1 h|
 |  |Möte| Kundmöte|Ej påbörjat|1h ||
 ||Implementation| Refaktorering, kommentering av kod etc|Påbörjat| 2h | 3h|
-||Dokumentation| Peer review |Klart |2h |1.5h|
-|Totalt| | | **20h** | **h**|
+||Dokumentation| Peer review |Klart |2h |2h|
+||Presentation|Powerpoint till slutpresentation|Klart|3h|3h|
+||Presentation|Slutpresentation|Klart|3h|3h|
+|1.7|Fix|Paginering, bug vid förändring utav uppgifters statusar|Klart|1h|2h|
+
+|Totalt| | | **20h** | **14h**|
