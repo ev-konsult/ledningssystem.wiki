@@ -1,22 +1,22 @@
 ##Sammanlagd tid
 |Iteration(vecka)|Skattad tid|Verklig tid|
 |----|-------|------|
-|1 (v.4)|20 h|20,5 h|
-|2 (v.5)|20 h|20 h|
+|1 (v.4)|20 h|21 h|
+|2 (v.5)|20 h|18 h|
 |3 (v.6)|20 h|20 h|
-|4 (v.7)|20 h|17,5 h|
-|5 (v.8)|20 h|16 h|
-|6 (v.9)|20 h|10 h|
+|4 (v.7)|20 h|18 h|
+|5 (v.8)|20 h|18 h|
+|6 (v.9)|20 h|18 h|
 |7 (v.10)|20 h| 19 h |
 |8 (v.11)|20 h| 15 h |
-|Sammanlagt||**138 h**|
+|Sammanlagt|**160 h**|**147 h**|
 
 ##_Iteration 1_ _Vecka 4_
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h|1 h||
 |Möte|Gruppmöte|Klart|3 h|3 h||
-|Möte|Kundmöte|Klart|1 h|2,5 h||
+|Möte|Kundmöte|Klart|1 h|3 h||
 |Research|Ledningssystem|Klart|2 h|1 h||
 |Research|Behovsanalys|Klart|2 h|1 h||
 |Dokumentation|Mötesdokumentation|Klart|1 h|1 h||
@@ -27,7 +27,7 @@
 |Design|Skissning interaktion|Pågår|4 h| 2 h||
 |Dokument|Domänmodellering|Pågår|3 h| 3 h||
 |Dokumentation|Egen tidsrapport V.4|Klart|1 h| 1 h||
-|**Sammanlagt**|||**20 h**|**20,5 h**||
+|**Sammanlagt**|||**20 h**|**21 h**||
 |…|…|…|…|…|…|
 Första veckan var en aning rörig för min del då det blev förvirrat över rollfördelningen och vad som jag egentligen skulle göra i och med att jag ville arbeta med front-end. Dock blev det löst i slutet på veckan och jag och Joakim är överens om att vi delar på front-end ansvaret som blir min primära uppgift.
 För övrigt också kundansvarig och redovisningsansvarig "vid behov". 
