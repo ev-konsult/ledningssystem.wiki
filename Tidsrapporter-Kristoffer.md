@@ -9,8 +9,8 @@
 |6 (v.9)|20 timmar| 20.5 timmar|
 |7 (v.10)|20 timmar| 23 timmar|
 |8 (v.11)|20 timmar| 26 timmar|
-|Avslutsvecka (v.11)|13 timmar|10 timmar|
-|Sammanlagt||**179 timmar**|
+|Avslutsvecka (v.11)|13 timmar|9 timmar|
+|Sammanlagt||**178 timmar**|
 
 Jag delar ansvar över tekniken på backend med Alex. Det innebär att jag huvudsakligen jobbar med Ruby och skriver kod på serversidan. Jag har också ansvar över testerna. Det innebär att jag ser till så att arbetsflödet med tester fungerar så smidigt som möjligt, och håller ett extra öga på applikationens testsvit.
 
@@ -206,11 +206,11 @@ Det var meningen att vi skulle leverera under veckan. Kunden blev dock sjuk så 
 
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
-|-|Dokumentation|Personlig reflektion|Klar|3 timmar|4 timmar|
+|-|Dokumentation|Personlig reflektion|Klar|2 timmar|3 timmar|
 |-|Dokumentation|Slutrapport|Klar|4 timmar|4 timmar|
 |-|Dokumentation|Färdigställa dokumentation|Klar|2 timme|2 timmar|
-|-|Kund|Slutleverans + slutmöte|Ej påbörjad|1 timme|-|
-|**Sammanlagt**||||**13 timmar**|**10 timmar**|
+|-|Kund|Slutleverans + slutmöte|Ej påbörjad|2 timmar|-|
+|**Sammanlagt**||||**10 timmar**|**9 timmar**|
 
 Vi har förgäves försökt få tag på kunden via mail och telefon men när denna rapport färdigställs har hon inte velat prata med oss.
 
