@@ -155,7 +155,7 @@ Denna veckan har inte blivit lika många timmar på grund utav att jag var i Sk�
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1h| 1h||
-|Möte|Kundmöte|Ej påbörjat|1h| h||
+|Möte|Slutleverans|STRUKEN|1h| h||
 |Implementation|Kommentera kod, fakturera om|Klart|2h|3h||
 |Implementation|Paginering, bug vid förändring utav uppgifters statusar|Klart|1h|2h||
 |Dokumentation|Peer review|Klart|2h|1.5h||
@@ -168,10 +168,15 @@ Denna veckan har inte blivit lika många timmar på grund utav att jag var i Sk�
 |Dokumentation|Påbörja slutrapporten|Klart|1h|1.5h||
 |**Sammanlagt**|||**20 h**|**23h**|
 
-#Iteration 8 v. 11 **Transition**
+Då vår kund var sjuk så blev inte leveransmötet av. Vi har både mailat och ringt henne och hon skulle höra av sig när hon mådde bättre.
+
+#Vecka 12 **Avslut**
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Möte|Kundmöte|Ej påbörjat|2h|h||
+|Möte|Leveransmöte|Ej påbörjat|2h|h||
 |Dokumentation|Uppdatera dokumentationen|Påbörjat|6h|6h||
 |Dokumentation|Färdigställa slutrapporten|Påbörjat|12h|10h||
+|Dokumentation|Skriva tidsrapport (självständigt + gruppen)|Påbörjat|12h|10h||
 |**Sammanlagt**|||**20 h**|**18h**|
+
+Vi väntar fortfarande på svar från vår kund om ett leveransmöte. Vi har både mailat och ringet henne men hon ville höra sig till oss istället.
