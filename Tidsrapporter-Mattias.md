@@ -116,39 +116,40 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 # Vecka 10
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
-|  |Möte| Handledning|Klart|1h|1.5h|
-|  |Möte| Kundmöte|Klart|1h |1h |
-|[#237](https://github.com/ev-konsult/ledningssystem/issues/237), [#252](https://github.com/ev-konsult/ledningssystem/issues/252), [#249](https://github.com/ev-konsult/ledningssystem/issues/249), [#246](https://github.com/ev-konsult/ledningssystem/issues/246), [#245](https://github.com/ev-konsult/ledningssystem/issues/245)|Implementation|Rester|Ej påbörjat|8h| 5h|
-|Implementation|Access Control för statistik-sidan|Så man inte kommer åt statistik oinloggad|Klart|0.5h|0.5h|
-|Implementation|[#239](https://github.com/ev-konsult/ledningssystem/issues/239)|Namn sparas vid felaktig inlogg|Klart|1h|1h|
-|Implementation|[#223](https://github.com/ev-konsult/ledningssystem/issues/223)|Datepicked fix för andra browers|Klart|1h|1.5h|
-|Implementation|[#244](https://github.com/ev-konsult/ledningssystem/issues/244)|Paginerings-antal för admins vy av alla användare|Klart|1h|2h|
-||Tester|Manuella tester i grupp|Klart|2h|4h|
-||Dokumentation|Uppdatera test-dokumentation|Påbörjat| 2h| 1h|
-||Länkar till statistik|Ej påbörjat|↑Rester|1 h|1h|
-||Länkar till lägga till uppgifter|Ej påbörjat|↑Rester| 0.5 h|0.5h|
-||Uppdatera seeds|Ej påbörjat|↑Rester| 1h| 1h|
+|  |Möte| Handledning|Klart|1 timme|1.5 timmar|
+|  |Möte| Kundmöte|Klart|1 timme|1 timme|
+|[#237](https://github.com/ev-konsult/ledningssystem/issues/237), [#252](https://github.com/ev-konsult/ledningssystem/issues/252), [#249](https://github.com/ev-konsult/ledningssystem/issues/249), [#246](https://github.com/ev-konsult/ledningssystem/issues/246), [#245](https://github.com/ev-konsult/ledningssystem/issues/245)|Implementation|Rester|Klart |8 timmar| 5 timmar|
+|Implementation|Access Control för statistik-sidan|Så man inte kommer åt statistik oinloggad|Klart|0.5 timme|0.5 timme|
+|Implementation|[#239](https://github.com/ev-konsult/ledningssystem/issues/239)|Namn sparas vid felaktig inlogg|Klart|1 timme|1 timme|
+|Implementation|[#223](https://github.com/ev-konsult/ledningssystem/issues/223)|Datepicked fix för andra browers|Klart|1 timme|1.5 timmar|
+|Implementation|[#244](https://github.com/ev-konsult/ledningssystem/issues/244)|Paginerings-antal för admins vy av alla användare|Klart|1 timme|2 timmar|
+||Tester|Manuella tester i grupp|Klart|2 timmar|4 timmar|
+||Dokumentation|Uppdatera test-dokumentation|Påbörjat|2 timmar|1 timme|
+||Länkar till statistik|Ej påbörjat|↑Rester|1 timme|1 timme|
+||Länkar till lägga till uppgifter|Ej påbörjat|↑Rester| 0.5 timme|0.5 timme|
+||Uppdatera seeds|Ej påbörjat|↑Rester| 1 timme| 1 timme|
 ||         |       | **Totalt**  |20 timmar| 20 timmar|
 
 #Vecka 11
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid
 |----|-------|------|----------:|----------:|
-|Möte|Handledning|Klart|1h| 1h|
-|Möte|Kundmöte|Ej påbörjat|1h| 0h|
-|Implementation|Kommentera kod, fakturera om|Klart|4h|3h|
-|Implementation|Paginering, bug vid förändring utav uppgifters statusar|Klart|1h|2h|
-|Dokumentation|Peer review|Klart|2h|1.5h|
-|Presentation|Skapa Slutpresentation|Klart|4h|2h|
-|Dokumentation|Uppdatera risklista, kravspec|Klart|1h|1h||
-|Dokumentation|Uppdatera dokumentationen & issues|Klart|2h|2h||
-|Dokumentation|Uppdatera visonen|Klart|1h|1h|
-|Presentation|Kolla på presenationer|Klart|3h|3h|
+|Möte|Handledning|Klart|1 timme| 1 timme|
+|Möte|Kundmöte|Ej påbörjat|1 timme| 0 timmar|
+|Implementation|Kommentera kod, refaktorera|Klart|4 timmar|3 timmar|
+|Implementation|Paginering, bug vid förändring utav uppgifters statusar|Klart|1 timme|2 timmar|
+|Dokumentation|Peer review|Klart|2 timmar|1.5 timme|
+|Presentation|Skapa Slutpresentation|Klart|4 timmar|2 timmar|
+|Dokumentation|Uppdatera risklista, kravspec|Klart|1 timme|1 timme||
+|Dokumentation|Uppdatera dokumentationen & issues|Klart|2 timmar|2 timmar||
+|Dokumentation|Uppdatera visonen|Klart|1 timme|1 timme|
+|Presentation|Kolla på presenationer|Klart|3 timmar|3 timmar|
 ||         |       | **Totalt**  |20 timmar| 16.5 timmar|
 
 #Vecka 12
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid
 |----|-------|------|----------:|----------:|
 |Möte|Kundmöte|Ej påbörjat|2h| 0h|
-|Dokumentation|Slutrapport|Påbörjad|2h|1.5h|
-|Dokumentation|Uppdatera dokumentationen|Klart|2h|2h||
+||Dokumentation|Egen tidsrapport|Klart|2 timmar|? timmar|
+|Dokumentation|Slutrapport|Påbörjad|12 timmar|? timmar|
+|Dokumentation|Uppdatera dokumentationen|Påbörjad|6 timmar|? timmar||
 ||         |       | **Totalt**  |20 timmar|  timmar|
