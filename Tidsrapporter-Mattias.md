@@ -131,16 +131,24 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||         |       | **Totalt**  |20 timmar| 20 timmar|
 
 #Vecka 11
-|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
-|----|-------|------|----------:|----------:|---:|
-|Möte|Handledning|Klart|1h| 1h||
-|Möte|Kundmöte|Ej påbörjat|1h| h||
-|Implementation|Kommentera kod, fakturera om|Klart|4h|3h||
-|Implementation|Paginering, bug vid förändring utav uppgifters statusar|Klart|1h|2h||
-|Dokumentation|Peer review|Klart|2h|1.5h||
-|Presentation|Skapa Slutpresentation|Klart|4h|2h||
-|Dokumentation|Uppdatera risklista, kravspec|Påbörjat|1h|1h||
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid
+|----|-------|------|----------:|----------:|
+|Möte|Handledning|Klart|1h| 1h|
+|Möte|Kundmöte|Ej påbörjat|1h| 0h|
+|Implementation|Kommentera kod, fakturera om|Klart|4h|3h|
+|Implementation|Paginering, bug vid förändring utav uppgifters statusar|Klart|1h|2h|
+|Dokumentation|Peer review|Klart|2h|1.5h|
+|Presentation|Skapa Slutpresentation|Klart|4h|2h|
+|Dokumentation|Uppdatera risklista, kravspec|Klart|1h|1h||
 |Dokumentation|Uppdatera dokumentationen & issues|Klart|2h|2h||
 |Dokumentation|Uppdatera visonen|Klart|1h|1h|
 |Presentation|Kolla på presenationer|Klart|3h|3h|
 ||         |       | **Totalt**  |20 timmar| 16.5 timmar|
+
+#Vecka 12
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid
+|----|-------|------|----------:|----------:|
+|Möte|Kundmöte|Ej påbörjat|2h| 0h|
+|Dokumentation|Slutrapport|Påbörjad|2h|1.5h|
+|Dokumentation|Uppdatera dokumentationen|Klart|2h|2h||
+||         |       | **Totalt**  |20 timmar|  timmar|
