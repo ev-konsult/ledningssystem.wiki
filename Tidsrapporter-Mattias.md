@@ -99,21 +99,31 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 |----|-------|--------|------|----------:|----------:|
 ||Möte |Handledning|Klart|1 timme|1 timme|
 ||Möte|Kundmöte|Klart|2 timmar|2 timmar|
-||Dokumentation|Egen tidsrapport|Klart|1.5 timme||
-||Dokumentation|Uppdatera mjukvaruarkitekturen|Klart|1.5 timme||
-||Implementation|Dokument hantering|Klart|3 timmar||
-||Implementation|Rättigheter|Klart|4 timmar|5 timmar|
+||Dokumentation|Egen tidsrapport|Klart|1 timme|1 timme|
+||Dokumentation|Uppdatera mjukvaruarkitekturen|Klart|1.5 timme|1.5 timme|
+||Implementation|Modeller och migrationer för roller|Klart|1.5 timme|2 timmar|
+||Implementation|Ändringar i vy och controller för roller|Klart|1 timme|2 timmar|
+||Fix|Fixa buggar och testfel som uppstod med rollerna|Klart|1 timme|2 timmar|
+||Test|Test av rollers privilegier|Klart|1 timme|1 timme|
+||Implementation|Checkbox för roller|Klart|1 timme|1 timme|
+||Implementation|Dokumenthantering|Påbörjad|3 timmar|0.5 timme|
+||Implementation|Enum för rollnamn istället för hårdkodade strängar|Klart|1 timme|2.5 timmar|
 ||Implementation|Tooltips för välja roll|Klart|4 timmar|2 timmar|
-||         |       | **Totalt**  |20 timmar| 16 timmar|
+||         |       | **Totalt**  |19 timmar| 18.5 timmar|
 
 # Vecka 10
-|Krav|Uppgift|Detaljer|Skattad tid|Verklig tid|
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |------|----|-------|------|----------:|----------:|
-|Implementation|Rester|Klart|10h| 10h|[Se rest-lista](https://github.com/ev-konsult/ledningssystem/wiki/Iterationsplan-7)|
-||Länkar till statistik|Påbörjat|↑Rester| 1h||
-||Länkar till lägga till uppgifter|Ej påbörjat|↑Rester| 0.5h||
-||Date-picker i tasks|Klart|↑Rester| 1.5h||
-||Issues|Klart|↑Rester| 7h|[#237](https://github.com/ev-konsult/ledningssystem/issues/237), [#252](https://github.com/ev-konsult/ledningssystem/issues/252), [#249](https://github.com/ev-konsult/ledningssystem/issues/249), [#246](https://github.com/ev-konsult/ledningssystem/issues/246), [#245](https://github.com/ev-konsult/ledningssystem/issues/245), [#301](https://github.com/ev-konsult/ledningssystem/issues/301), [#300](https://github.com/ev-konsult/ledningssystem/issues/300), [#299](https://github.com/ev-konsult/ledningssystem/issues/299)|
-|Tester|Manuella tester i grupp|Klart|2h|4h||
-|Dokumentation|Uppdatera test-dokumentation|Påbörjat| 2h| 1,5h||
-||         |       | **Totalt**  |20 timmar| 15,5 timmar|
+|  |Möte| Handledning|Klart|1h|1.5h|
+|  |Möte| Kundmöte|Klart|1h |1h |
+|[#237](https://github.com/ev-konsult/ledningssystem/issues/237), [#252](https://github.com/ev-konsult/ledningssystem/issues/252), [#249](https://github.com/ev-konsult/ledningssystem/issues/249), [#246](https://github.com/ev-konsult/ledningssystem/issues/246), [#245](https://github.com/ev-konsult/ledningssystem/issues/245)|Implementation|Rester|Ej påbörjat|7h| 5h|
+|Implementation|Access Control för statistik-sidan|Så man inte kommer åt statistik oinloggad|Klart|0.5h|0.5h|
+|Implementation|[#239](https://github.com/ev-konsult/ledningssystem/issues/239)|Namn sparas vid felaktig inlogg|Klart|1h|1h|
+|Implementation|[#223](https://github.com/ev-konsult/ledningssystem/issues/223)|Datepicked fix för andra browers|Klart|1h|1.5h|
+|Implementation|[#244](https://github.com/ev-konsult/ledningssystem/issues/244)|Paginerings-antal för admins vy av alla användare|Klart|1h|2h|
+||Tester|Manuella tester i grupp|Klart|2h|4h|
+||Dokumentation|Uppdatera test-dokumentation|Påbörjat| 2h| 1h|
+||Länkar till statistik|Ej påbörjat|↑Rester|1 h|1h|
+||Länkar till lägga till uppgifter|Ej påbörjat|↑Rester| 0.5 h|0.5h|
+||Uppdatera seeds|Ej påbörjat|↑Rester| 1h| 1h|
+|Totalt| | | |19h | 20h |
