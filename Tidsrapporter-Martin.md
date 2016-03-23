@@ -73,13 +73,13 @@ Jag hade mycket problem med GitHub och det tog många timmar innan det var löst
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h| 1 h||
-|Möte|Kundmöte|Klart|1 h| 0,5 h||
+|Möte|Kundmöte|Klart|1 h| 1 h||
 |Möte|Gruppmöte|Klart|2 h| 3 h||
 |Studera|[Ruby Tutorial](https://www.railstutorial.org/book)|Löpande|2 h| 2 h||
 |Studera|SASS|Löpande|2 h| 2 h ||
 |Implementation|Styling utav dashboard|Ej klart|12 h| 8 h|[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation), [3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Dokumentation|Egen tidsrapport V.7|Ej klart |1 h| 1 h ||
-|**Sammanlagt**|||**20 h**|**17,5 h**||
+|**Sammanlagt**|||**20 h**|**18 h**||
 |…|…|…|…|…|…|
 Under fjärde veckan har jag implementerat css och JavaScript och även fortsatt kolla på olika klipp om Ruby och SASS för att få bättre förståelse. Vi hade även ett kundmöte.   
 
@@ -90,13 +90,13 @@ Under fjärde veckan har jag implementerat css och JavaScript och även fortsatt
 |Möte|Kundmöte|Klart|1 h|1 h||
 |Möte|Gruppmöte|Klart|3 h| 3 h||
 |Möte|Peer-Review|Klart|3 h| 2 h ||
-|Implementation|Styling utav dashboard|Pågår|3 h| 1 h |[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation), [3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
+|Implementation|Styling utav dashboard|Klart|3 h| 3 h |[3.2](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation), [3.8](https://github.com/ev-konsult/ledningssystem/wiki/Kravspecifikation)|
 |Användartest|Läsa på om heuristisk utvärdering|Klart|2 h| 2 h ||
 |Användartest|Läsa på om användartestning|Klart|2 h| 2 h ||
 |Användartest|Test med utomstående|Klart|2 h| 1 h ||
 |Användartest|Dokumentation|Klart|2 h| 2 h||
 |Dokumentation|Egen tidsrapport V.8|Klart |1 h| 1 h ||
-|**Sammanlagt**|||**20 h**|**16 h**||
+|**Sammanlagt**|||**20 h**|**18 h**||
 |…|…|…|…|…|…|
 Denna veckan började vi med att göra en Peer-review på grupp 3. Jag har tänkt att fortsätta med implementationen utav baskrav nummer 3.2 och 3.8 **men** prioritering för mig denna veckan ligger på att ordna med användartest och även titta på det som kallas heuristisk test för att få en bättre inblick i hur det fungerar.
 
@@ -106,9 +106,9 @@ Denna veckan började vi med att göra en Peer-review på grupp 3. Jag har tänk
 |Möte|Handledning|Klart|1 h| 1 h ||
 |Möte|Kundmöte|Klart|1 h| 1 h ||
 |Möte|Gruppmöte|Klart|4 h| 3 h ||
-|Front-End|Styling utav dashboard|Klart|10 h| 5 h | |
+|Front-End|Styling utav dashboard|Klart|13 h| 12 h | |
 |Dokumentation|Egen tidsrapport V.9|Klart |1 h| 1 h ||
-|**Sammanlagt**|||**20 h**|**10 h**||
+|**Sammanlagt**|||**20 h**|**18 h**||
 |…|…|…|…|…|…|
 Denna veckan är tanken att jobba vidare med implementation utav dashbord...
 
@@ -123,7 +123,7 @@ Denna veckan är tanken att jobba vidare med implementation utav dashbord...
 |Användartest|Dokumentation|Klart|5 h| 5 h ||
 |Implementation|Rester|Klart|1 h| 2 h ||
 |Dokumentation|Egen tidsrapport V.10|Klart |1 h| 1 h ||
-|**Sammanlagt**|||**17 h**|**19 h**||
+|**Sammanlagt**|||**20 h**|**19 h**||
 |…|…|…|…|…|…|
 Denna veckan har jag jobbat med att implementation lite rester på design på dashbord... T.ex. felsidor.
 Har även gjort en del användartester samt test med gruppen där vi gick igenom applikationen noggrant.  
@@ -137,9 +137,9 @@ Har även gjort en del användartester samt test med gruppen där vi gick igenom
 |Möte|Skapa slutpresentation|Klart|3 h| 2 h ||
 |Möte|Repetera inför redovisning|Klart|2 h| 1 h ||
 |Presentation|Kolla på presentationer|Klart|3 h| 3 h ||
-|Dokumentation|Skriva användartester|Klart|3 h| 2 h ||
+|Dokumentation|Skriva användartester|Klart|3 h| 3 h ||
 |Dokumentation|Egen tidsrapport V.11|Klart |1 h| 1 h ||
-|**Sammanlagt**|||**15 h**|**15 h**||
+|**Sammanlagt**|||**20 h**|**15 h**||
 |…|…|…|…|…|…|
 
 ##_Iterationer 9_ _Vecka 12_
@@ -148,5 +148,5 @@ Har även gjort en del användartester samt test med gruppen där vi gick igenom
 |Möte|Gruppmöte för att skriva slutrapport|Ej klart |6 h| - h ||
 |Dokumentation|Egen tidsrapport V.12|Ej klart |1 h| - h ||
 |Dokumentation|Skriva användartester|Ej klart|3 h| 2 h ||
-|**Sammanlagt**|||**10 h**|**- h**||
+|**Sammanlagt**|||**20 h**|**- h**||
 |…|…|…|…|…|…|
