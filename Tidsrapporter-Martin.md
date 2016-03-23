@@ -6,10 +6,10 @@
 |3 (v.6)|20 h|20 h|
 |4 (v.7)|20 h|17,5 h|
 |5 (v.8)|20 h|16 h|
-|6 (v.9)|11 h|10 h|
-|7 (v.10)|17 h| 19 h |
-|8 (v.11)|20 h| 19 h |
-|Sammanlagt||**123 h**|
+|6 (v.9)|20 h|10 h|
+|7 (v.10)|20 h| 19 h |
+|8 (v.11)|20 h| 15 h |
+|Sammanlagt||**138 h**|
 
 ##_Iteration 1_ _Vecka 4_
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
@@ -104,11 +104,11 @@ Denna veckan började vi med att göra en Peer-review på grupp 3. Jag har tänk
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h| 1 h ||
-|Möte|Kundmöte|Inställt|1 h| - ||
-|Möte|Gruppmöte|Klart|3 h| 3 h ||
-|Front-End|Styling utav dashboard|Pågår|5 h| 5 h | |
+|Möte|Kundmöte|Klart|1 h| 1 h ||
+|Möte|Gruppmöte|Klart|4 h| 3 h ||
+|Front-End|Styling utav dashboard|Klart|10 h| 5 h | |
 |Dokumentation|Egen tidsrapport V.9|Klart |1 h| 1 h ||
-|**Sammanlagt**|||**11 h**|**10 h**||
+|**Sammanlagt**|||**20 h**|**10 h**||
 |…|…|…|…|…|…|
 Denna veckan är tanken att jobba vidare med implementation utav dashbord...
 
@@ -133,18 +133,20 @@ Har även gjort en del användartester samt test med gruppen där vi gick igenom
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h| 1 h ||
 |Möte|Peer-Review|Klart|2 h| 2 h ||
-|Möte|Gruppmöte|Ej klart|3 h| 2 h ||
+|Möte|Gruppmöte|Klart|3 h| 2 h ||
 |Möte|Skapa slutpresentation|Klart|3 h| 2 h ||
 |Möte|Repetera inför redovisning|Klart|2 h| 1 h ||
 |Presentation|Kolla på presentationer|Klart|3 h| 3 h ||
-|Dokumentation|Egen tidsrapport V.11|Ej klart |1 h| 1 h ||
-|**Sammanlagt**|||**15 h**|**13 h**||
+|Dokumentation|Skriva användartester|Klart|3 h| 2 h ||
+|Dokumentation|Egen tidsrapport V.11|Klart |1 h| 1 h ||
+|**Sammanlagt**|||**15 h**|**15 h**||
 |…|…|…|…|…|…|
 
 ##_Iterationer 9_ _Vecka 12_
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Dokumentation|Slutrapport|Ej klart |- h| - h ||
-|Dokumentation|Egen tidsrapport V.11|Ej klart |1 h| - h ||
-|**Sammanlagt**|||**20 h**|**- h**||
+|Möte|Gruppmöte för att skriva slutrapport|Ej klart |6 h| - h ||
+|Dokumentation|Egen tidsrapport V.12|Ej klart |1 h| - h ||
+|Dokumentation|Skriva användartester|Ej klart|3 h| 2 h ||
+|**Sammanlagt**|||**10 h**|**- h**||
 |…|…|…|…|…|…|
