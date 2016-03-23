@@ -126,4 +126,32 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Länkar till statistik|Ej påbörjat|↑Rester|1 h|1h|
 ||Länkar till lägga till uppgifter|Ej påbörjat|↑Rester| 0.5 h|0.5h|
 ||Uppdatera seeds|Ej påbörjat|↑Rester| 1h| 1h|
-|Totalt| | | |19h | 20h |
+||         |       | **Totalt**  |19 timmar| 20 timmar|
+
+## Vecka 11 Transition
+|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|------|----|-------|------|----------:|----------:|
+|  |Möte| Handledning|Klart|1h|1 h|
+|  |Möte| Kundmöte|Ej påbörjat|1h ||
+||Implementation| Refaktorering, kommentering av kod etc|Påbörjat| 2h | 3h|
+||Dokumentation| Peer review |Klart |2h |2h|
+||Presentation|Powerpoint till slutpresentation|Klart|3h|3h|
+||Presentation|Slutpresentation|Klart|3h|3h|
+|1.7|Fix|Paginering, bug vid förändring utav uppgifters statusar|Klart|1h|2h|
+
+|Totalt| | | **20h** | **14h**|
+
+#Iteration 8 v. 11 **Transition**
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Handledning|Klart|1h| 1h||
+|Möte|Kundmöte|Ej påbörjat|1h| h||
+|Implementation|Kommentera kod, fakturera om|Klart|3h|3h||
+|Implementation|Paginering, bug vid förändring utav uppgifters statusar|Klart|1h|2h||
+|Dokumentation|Peer review|Klart|2h|1.5h||
+|Presentation|Skapa Slutpresentation|Klart|3h|2h||
+|Dokumentation|Uppdatera risklista, kravspec|Påbörjat|1h|1h||
+|Dokumentation|Uppdatera dokumentationen & issues|Klart|2h|2h||
+|Dokumentation|Uppdatera visonen|Klart|1h|1h|
+|Presentation|Kolla på presenationer|Klart|3h|3h|
+|**Sammanlagt**|||**18 h**|**16,5h**|
