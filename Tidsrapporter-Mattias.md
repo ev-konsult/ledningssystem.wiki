@@ -148,8 +148,8 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 #Vecka 12
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid
 |----|-------|------|----------:|----------:|
-|Möte|Kundmöte|Ej påbörjat|2h| 0h|
-||Dokumentation|Egen tidsrapport|Klart|2 timmar|? timmar|
+|Möte|Kundmöte|Ej påbörjat|2 timmar| ? timmar|
+|Dokumentation|Egen tidsrapport|Klart|2 timmar|? timmar|
 |Dokumentation|Slutrapport|Påbörjad|12 timmar|? timmar|
 |Dokumentation|Uppdatera dokumentationen|Påbörjad|6 timmar|? timmar||
 ||         |       | **Totalt**  |20 timmar|  timmar|
