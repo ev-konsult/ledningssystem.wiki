@@ -9,9 +9,9 @@ _Här skrivs alla uppgifter Rebecca varit med på under iterationerna._
 |5 (v.8)|20 timmar|17 timmar|
 |6 (v.9)|20 timmar|15 timmar|
 |7 (v.10)|20 timmar|20 timmar|
-|8 (v.11)|20 timmar| timmar|
+|8 (v.11)|20 timmar|23 timmar|
 |9 (v.12)|20 timmar| timmar|
-|Sammanlagt||**132 timmar**|
+|Sammanlagt||**155 timmar**|
 
 Min främsta uppgift jag har är att planera veckans arbete utefter iterationerna, på så sätt kan jag fördela upp arbetsuppgifter till mina arbetskamrater.
 Ännu en viktig uppgift jag har är att se till att all dokumentation utförs korrekt. Jag är ansvarig för att se till att alla mina gruppmedlemmar utför deras till delade uppgifter och att dem försöker få in deras 20 timmars arbete i veckan. 
@@ -156,14 +156,22 @@ Denna veckan har inte blivit lika många timmar på grund utav att jag var i Sk�
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1h| 1h||
 |Möte|Kundmöte|Ej påbörjat|1h| h||
-|Implementation|Kommentera kod, fakturera om|Klart|3h|3h||
+|Implementation|Kommentera kod, fakturera om|Klart|2h|3h||
 |Implementation|Paginering, bug vid förändring utav uppgifters statusar|Klart|1h|2h||
 |Dokumentation|Peer review|Klart|2h|1.5h||
-|Presentation|Skapa Slutpresentation|Påbörjat|3h|2h||
-|Dokumentation|Uppdatera risklista, kravspec|Påbörjat|1h|1h||
+|Presentation|Skapa Slutpresentation|Klart|3h|4h||
+|Dokumentation|Uppdatera risklista, kravspec|Klart|1h|2h||
 |Dokumentation|Uppdatera dokumentation med hjälp utav feedback från peer review, skapa issues med vad som behöver fixas|Klart|2h|2h||
 |Dokumentation|Uppdatera visonen|Klart|1h|1h|[Issue #327](https://github.com/ev-konsult/ledningssystem/issues/327)|
-|Presentation|Kolla på presenationer|Ej påbörjat|3h|||
-|Dokumentation|Planera v12 (Iterationsplan, tidsrapporter)|Ej påbörjat|2h|h||
-|**Sammanlagt**|||**20 h**|**12,5h**|
+|Presentation|Kolla på presenationer|Klart|3h|3h||
+|Dokumentation|Planera v12 (Iterationsplan, tidsrapporter)|Klart|2h|3h||
+|Dokumentation|Påbörja slutrapporten|Klart|1h|1.5h||
+|**Sammanlagt**|||**20 h**|**23h**|
 
+#Iteration 8 v. 11 **Transition**
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Möte|Kundmöte|Ej påbörjat|2h|h||
+|Dokumentation|Uppdatera dokumentationen|Påbörjat|6h|6h||
+|Dokumentation|Färdigställa slutrapporten|Påbörjat|12h|10h||
+|**Sammanlagt**|||**20 h**|**18h**|
