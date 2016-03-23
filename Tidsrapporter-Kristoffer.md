@@ -197,7 +197,7 @@ Därför har denna veckan varit lite stökig och oorganiserad. Slutresultatet bl
 |1.4|Test|Testa sökning av nyheter|Klart|2 timmar|2.5 timmar|
 |**Sammanlagt**||||**20 timmar**|**26  timmar**|
 
-Vecka 11 var den sista iterationen i projektet. Jag jobbade mycket med testning för att se till så att alla krav som vi hunnit med är testade. Slutpresentationen tog en del tid också.
+Vecka 11 var den sista iterationen i projektet. Nästa vecka ska vi enbart fixa till den sista dokumentationen. Jag jobbade mycket med testning för att se till så att alla krav som vi hunnit med är testade. Slutpresentationen tog en del tid också.
 
 Det var meningen att vi skulle leverera under veckan. Kunden blev dock sjuk så det sköts till avslutsveckan.
 
