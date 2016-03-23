@@ -6,7 +6,9 @@
 |3 (v.6)|20 timmar|23 timmar|
 |4 (v.7)|20 timmar|17,5 timmar|
 |5 (v.8)|20 timmar|14,5 timmar|
-|6 (v.9)|20 timmar|? timmar|
+|6 (v.9)|20 timmar|18.5 timmar|
+|7 (v.10)|20 timmar|20 timmar|
+|8 (v.11)|20 timmar|20 timmar|
 |Sammanlagt||**92,15 timmar**|
 
 ## Vecka 4
@@ -106,7 +108,7 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Fix|Fixa buggar och testfel som uppstod med rollerna|Klart|1 timme|2 timmar|
 ||Test|Test av rollers privilegier|Klart|1 timme|1 timme|
 ||Implementation|Checkbox för roller|Klart|1 timme|1 timme|
-||Implementation|Dokumenthantering|Påbörjad|3 timmar|0.5 timme|
+||Implementation|Dokumenthantering|Påbörjad|4 timmar|0.5 timme|
 ||Implementation|Enum för rollnamn istället för hårdkodade strängar|Klart|1 timme|2.5 timmar|
 ||Implementation|Tooltips för välja roll|Klart|4 timmar|2 timmar|
 ||         |       | **Totalt**  |19 timmar| 18.5 timmar|
@@ -116,7 +118,7 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 |------|----|-------|------|----------:|----------:|
 |  |Möte| Handledning|Klart|1h|1.5h|
 |  |Möte| Kundmöte|Klart|1h |1h |
-|[#237](https://github.com/ev-konsult/ledningssystem/issues/237), [#252](https://github.com/ev-konsult/ledningssystem/issues/252), [#249](https://github.com/ev-konsult/ledningssystem/issues/249), [#246](https://github.com/ev-konsult/ledningssystem/issues/246), [#245](https://github.com/ev-konsult/ledningssystem/issues/245)|Implementation|Rester|Ej påbörjat|7h| 5h|
+|[#237](https://github.com/ev-konsult/ledningssystem/issues/237), [#252](https://github.com/ev-konsult/ledningssystem/issues/252), [#249](https://github.com/ev-konsult/ledningssystem/issues/249), [#246](https://github.com/ev-konsult/ledningssystem/issues/246), [#245](https://github.com/ev-konsult/ledningssystem/issues/245)|Implementation|Rester|Ej påbörjat|8h| 5h|
 |Implementation|Access Control för statistik-sidan|Så man inte kommer åt statistik oinloggad|Klart|0.5h|0.5h|
 |Implementation|[#239](https://github.com/ev-konsult/ledningssystem/issues/239)|Namn sparas vid felaktig inlogg|Klart|1h|1h|
 |Implementation|[#223](https://github.com/ev-konsult/ledningssystem/issues/223)|Datepicked fix för andra browers|Klart|1h|1.5h|
@@ -126,32 +128,19 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 ||Länkar till statistik|Ej påbörjat|↑Rester|1 h|1h|
 ||Länkar till lägga till uppgifter|Ej påbörjat|↑Rester| 0.5 h|0.5h|
 ||Uppdatera seeds|Ej påbörjat|↑Rester| 1h| 1h|
-||         |       | **Totalt**  |19 timmar| 20 timmar|
+||         |       | **Totalt**  |20 timmar| 20 timmar|
 
-## Vecka 11 Transition
-|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
-|------|----|-------|------|----------:|----------:|
-|  |Möte| Handledning|Klart|1h|1 h|
-|  |Möte| Kundmöte|Ej påbörjat|1h ||
-||Implementation| Refaktorering, kommentering av kod etc|Påbörjat| 2h | 3h|
-||Dokumentation| Peer review |Klart |2h |2h|
-||Presentation|Powerpoint till slutpresentation|Klart|3h|3h|
-||Presentation|Slutpresentation|Klart|3h|3h|
-|1.7|Fix|Paginering, bug vid förändring utav uppgifters statusar|Klart|1h|2h|
-
-|Totalt| | | **20h** | **14h**|
-
-#Iteration 8 v. 11 **Transition**
+#Vecka 11
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1h| 1h||
 |Möte|Kundmöte|Ej påbörjat|1h| h||
-|Implementation|Kommentera kod, fakturera om|Klart|3h|3h||
+|Implementation|Kommentera kod, fakturera om|Klart|4h|3h||
 |Implementation|Paginering, bug vid förändring utav uppgifters statusar|Klart|1h|2h||
 |Dokumentation|Peer review|Klart|2h|1.5h||
-|Presentation|Skapa Slutpresentation|Klart|3h|2h||
+|Presentation|Skapa Slutpresentation|Klart|4h|2h||
 |Dokumentation|Uppdatera risklista, kravspec|Påbörjat|1h|1h||
 |Dokumentation|Uppdatera dokumentationen & issues|Klart|2h|2h||
 |Dokumentation|Uppdatera visonen|Klart|1h|1h|
 |Presentation|Kolla på presenationer|Klart|3h|3h|
-|**Sammanlagt**|||**18 h**|**16,5h**|
+||         |       | **Totalt**  |20 timmar| 16.5 timmar|
