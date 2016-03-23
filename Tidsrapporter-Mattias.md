@@ -22,7 +22,7 @@
 ||Dokumentation|Egen tidsrapport|Klart|0.5 timme|0.5 timme|
 ||Dokumentation|Vision och risklista| Klart|3 timmar|2.5 timmar|
 ||Dokumentation|Kravlista| Klart| 1 timme| 1 timme |
-||Implementation| Genomgång av kod| Klart| 1 timmar |45 minuter|
+||Implementation| Genomgång av kod| Klart| 1 timme |1 timme|
 ||         |       | **Totalt**  |20 timmar |11.15 timmar  |
 
 Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. Får jobba ifatt detta kommande vecka.
