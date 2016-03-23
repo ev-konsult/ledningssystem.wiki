@@ -8,7 +8,7 @@
 |5 (v.8)|20 timmar|14,5 timmar|
 |6 (v.9)|20 timmar|18.5 timmar|
 |7 (v.10)|20 timmar|20 timmar|
-|8 (v.11)|20 timmar|20 timmar|
+|8 (v.11)|20 timmar|16.5 timmar|
 |Sammanlagt||**92,15 timmar**|
 
 ## Vecka 4
