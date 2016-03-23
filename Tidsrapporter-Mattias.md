@@ -9,7 +9,7 @@
 |6 (v.9)|20 timmar|18.5 timmar|
 |7 (v.10)|20 timmar|20 timmar|
 |8 (v.11)|20 timmar|16.5 timmar|
-|Sammanlagt||**147,15 timmar**|
+|Sammanlagt||**147,5 timmar**|
 
 ## Vecka 4
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
@@ -23,7 +23,7 @@
 ||Dokumentation|Vision och risklista| Klart|3 timmar|2.5 timmar|
 ||Dokumentation|Kravlista| Klart| 1 timme| 1 timme |
 ||Implementation| Genomgång av kod| Klart| 1 timme |1 timme|
-||         |       | **Totalt**  |20 timmar |11.15 timmar  |
+||         |       | **Totalt**  |20 timmar |11.5 timmar  |
 
 Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. Får jobba ifatt detta kommande vecka.
 
