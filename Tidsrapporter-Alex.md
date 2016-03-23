@@ -145,7 +145,7 @@ Eva tyckte på mötet att styrdokument skulle prioriteras den här veckan.
 |Totalt| | | **20h** | **18.5h**|
 
 #Vecka 12
-|Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid
+||Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid
 ||----|-------|------|----------:|----------:|
 ||Möte|Kundmöte|Ej påbörjat|2 timmar| ? timmar|
 ||Dokumentation|Egen tidsrapport|Klart|2 timmar|? timmar|
