@@ -150,6 +150,6 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 |----|-------|------|----------:|----------:|
 |Möte|Kundmöte|Ej påbörjat|2 timmar| ? timmar|
 |Dokumentation|Egen tidsrapport|Klart|2 timmar|? timmar|
-|Dokumentation|Slutrapport|Påbörjad|12 timmar|? timmar|
-|Dokumentation|Uppdatera dokumentationen|Påbörjad|6 timmar|? timmar||
+|Dokumentation|Slutrapport|Påbörjad|11 timmar|? timmar|
+|Dokumentation|Uppdatera dokumentationen|Påbörjad|5 timmar|? timmar||
 ||         |       | **Totalt**  |20 timmar|  timmar|
