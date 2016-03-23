@@ -2,15 +2,15 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 # Sammanlagd tid för hela gruppen
 |Vecka|Rebecca|Kristoffer|Alex|Mattias|Joakim|Martin|
 |---|-------------:| ------------:|-------:|-------------:| ------------:|-------:|
-|4|20h|20.5h|11h|11.5h|22h|20.5|
-|5|21.5h|19.5h|20h|26h|22h|20|
-|6|19h|20.5h|18h|23h|23h|20|
-|7|19h|19.5h|13h|17.5h|13h|17.5h|
-|8|17h|19.5h|8h|14.5h|20.5h|16h|
-|9|15h|20.5h|18.5h|18.5h|19.5h|10h|
+|4|20h|20.5h|11h|11.5h|22h|21h|
+|5|21.5h|19.5h|20h|26h|22h|18h|
+|6|19h|20.5h|18h|23h|23h|20h|
+|7|19h|19.5h|13h|17.5h|13h|18h|
+|8|17h|19.5h|8h|14.5h|20.5h|18h|
+|9|15h|20.5h|18.5h|18.5h|19.5h|18h|
 |10|20h|23h|21h|20h|26.5h|19h|
-|11|?h|?h|?h|16.5h|?h|?h|
-|Sammanlagt /person|131,5h|143h|110h|147.5h|146.5h|123h|
+|11|?h|?h|?h|16.5h|?h|15h|
+|Sammanlagt /person|131,5h|143h|110h|147.5h|146.5h|147h|
 |Sammanlagt|för|hela|gruppen|...|...|**h**|
 |...|...|...|...|...|...|...|
 
