@@ -209,7 +209,7 @@ Det var meningen att vi skulle leverera under veckan. Kunden blev dock sjuk så 
 |-|Dokumentation|Personlig reflektion|Klar|3 timmar|4 timmar|
 |-|Dokumentation|Slutrapport|Klar|4 timmar|4 timmar|
 |-|Dokumentation|Färdigställa dokumentation|Klar|2 timme|2 timmar|
-|-|Kund|Slutleverans + slutmöte|Ej påbörjad|4 timmar|-|
+|-|Kund|Slutleverans + slutmöte|Ej påbörjad|1 timme|-|
 |**Sammanlagt**||||**13 timmar**|**10 timmar**|
 
 Vi har förgäves försökt få tag på kunden via mail och telefon men när denna rapport färdigställs har hon inte velat prata med oss.
