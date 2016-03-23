@@ -10,7 +10,7 @@
 |7 (v.10)|20 timmar| 23 timmar|
 |8 (v.11)|20 timmar| 26 timmar|
 |Avslutsvecka (v.11)|13 timmar|10 timmar|
-|Sammanlagt||**176 timmar**|
+|Sammanlagt||**179 timmar**|
 
 Jag delar ansvar över tekniken på backend med Alex. Det innebär att jag huvudsakligen jobbar med Ruby och skriver kod på serversidan. Jag har också ansvar över testerna. Det innebär att jag ser till så att arbetsflödet med tester fungerar så smidigt som möjligt, och håller ett extra öga på applikationens testsvit.
 
