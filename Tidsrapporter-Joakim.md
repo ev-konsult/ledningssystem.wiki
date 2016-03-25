@@ -10,7 +10,8 @@
 |6 (v.9)|20 h|19,5 h|
 |7 (v.9)|20 h|27 h|
 |8 (v.10)|20 h|12,5 h|
-|Sammanlagt||**159,5 h**|
+|9 (v.11)|20 h|8 h|
+|Sammanlagt||**167,5 h**|
 
 #Iteration 1 v. 4
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
@@ -155,4 +156,13 @@
 |Möte|Presentation|Klart|3 h|3 h||
 |Möte|Kundmöte|Ej påbörjat|2 h|-||
 |**Sammanlagt**|||**20 h**|**12,5 h**||
+|…|…|…|…|…|…|
+
+#Iteration 9 v. 12
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
+|----|-------|------|----------:|----------:|---:|
+|Dokumentation|Grupp: Slutrapport|Klart|16 h|6 h||
+|Dokumentation|Personlig reflektion|Klart|2 timmar|2 timmar|
+|Möte|Kundmöte|Utebliven|2 h|-||
+|**Sammanlagt**|||**20 h**|**8 h**||
 |…|…|…|…|…|…|
