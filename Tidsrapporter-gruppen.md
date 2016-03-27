@@ -88,8 +88,14 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 # Iteration 8 v. 11
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
 |----|-------|------|----------:|----------:|
-|Möte|Handledning|Ej påbörjat|1 h| h|
+|Möte|Handledning|Klart|1 h|1 h|
 |Möte|Kundmöte|Ej påbörjat|2 h| h|
-|Dokumentation|Slutrapport|Ej påbörjat|8 h| h|
-|Presenation|Slutpresentation|Ej påbörjat|4 h| h|
-|Sammanlagt|||16 timmar| timmar|
+|Presenation|Slutpresentation|Klart|4 h| 4h|
+|Sammanlagt|||7 timmar|5 timmar|
+
+# Avslut v. 12
+|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
+|----|-------|------|----------:|----------:|
+|Möte|Kundmöte|Ej påbörjat|2 h| h|
+|Dokumentation|Slutrapport|Klart|10 h| h|
+|Sammanlagt|||12 timmar| 10 timmar|
