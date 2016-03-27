@@ -10,8 +10,8 @@ _Här skrivs alla uppgifter Rebecca varit med på under iterationerna._
 |6 (v.9)|20 timmar|15 timmar|
 |7 (v.10)|20 timmar|20 timmar|
 |8 (v.11)|20 timmar|23 timmar|
-|9 (v.12)|20 timmar| timmar|
-|Sammanlagt||**155 timmar**|
+|9 (v.12)|20 timmar|18 timmar|
+|Sammanlagt||**173 timmar**|
 
 Min främsta uppgift jag har är att planera veckans arbete utefter iterationerna, på så sätt kan jag fördela upp arbetsuppgifter till mina arbetskamrater.
 Ännu en viktig uppgift jag har är att se till att all dokumentation utförs korrekt. Jag är ansvarig för att se till att alla mina gruppmedlemmar utför deras till delade uppgifter och att dem försöker få in deras 20 timmars arbete i veckan. 
@@ -175,8 +175,8 @@ Då vår kund var sjuk så blev inte leveransmötet av. Vi har både mailat och 
 |----|-------|------|----------:|----------:|---:|
 |Möte|Leveransmöte|Ej påbörjat|2h|h||
 |Dokumentation|Uppdatera dokumentationen|Påbörjat|6h|6h||
-|Dokumentation|Färdigställa slutrapporten|Påbörjat|12h|10h||
-|Dokumentation|Skriva tidsrapport (självständigt + gruppen)|Påbörjat|12h|10h||
+|Dokumentation|Färdigställa slutrapporten|Påbörjat|11h|10h||
+|Dokumentation|Skriva tidsrapport (självständigt + gruppen)|Påbörjat|1h|2h||
 |**Sammanlagt**|||**20 h**|**18h**|
 
 Vi väntar fortfarande på svar från vår kund om ett leveransmöte. Vi har både mailat och ringet henne men hon ville höra sig till oss istället.
