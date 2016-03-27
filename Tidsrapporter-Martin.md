@@ -146,9 +146,8 @@ Har även gjort en del användartester samt test med gruppen där vi gick igenom
 ##_Iterationer 9_ _Vecka 12_
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
-|Möte|Kundmöte|Klart|1 h| 0 h ||
-|Möte|Gruppmöte för att skriva slutrapport|Ej klart |15 h| - h ||
-|Möte|Gruppmöte för att reflektion|Ej klart|5 h| - h ||
-|Dokumentation|Egen tidsrapport V.12|Ej klart |1 h| - h ||
-|**Sammanlagt**|||**20 h**|**- h**||
+|Möte|Kundmöte|Utebliven|2 h| - h ||
+|Möte|Gruppmöte för att skriva slutrapport|Klart |15 h| 6 h ||
+|Möte|Personlig reflektion|Klart|3 h| 2 h ||
+|**Sammanlagt**|||**20 h**|**8 h**||
 |…|…|…|…|…|…|
