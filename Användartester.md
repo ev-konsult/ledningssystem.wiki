@@ -1,7 +1,6 @@
 #Användartester
 
 ###[Test-rutiner](https://github.com/ev-konsult/ledningssystem/wiki/Testdokumentation-och-testrutin)
-referea t usecase, krav eller flera krav, datum, person(ålder, kön, datorvana)
 
 ### 1. Allmänt test utav design, layout och funktionalitet
 
