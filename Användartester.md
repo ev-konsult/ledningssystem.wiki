@@ -6,7 +6,7 @@ referea t usecase, krav eller flera krav, datum, person(ålder, kön, datorvana)
 ### 1. Allmänt test utav design, layout och funktionalitet
 
 **Vem testar?**<br/>
-Gruppen
+Gruppen, 2016-03-08
 
 **Vad testas?**<br/>
 Funktionalitet, layout/design. 
@@ -50,7 +50,7 @@ Efter att vi gått igenom applikationen så kom vi fram till följande reflektio
 ### 2. Allmänt test utav navigation och layout
 
 **Vem tester?**<br/>
-Emelie, en utomstående oberoende testperson
+Emelie, en utomstående oberoende testperson, 2016-02-05
 
 **Vad testas?**<br/>
 Navigation, layout
@@ -72,7 +72,7 @@ Menyn till vänster tyckte a hade bra färger men tyckte inte om det lila.
 ### 3. Test av att lägga till nyheter
 
 **Vem tester?**<br/>
-Emelie, en utomstående oberoende testperson
+Emelie, en utomstående oberoende testperson, 2016-03-10
 
 **Vad testas?**<br/>
 Att lägga till nyheter och ändra nyheter
@@ -89,7 +89,7 @@ När artikeln ska uppdateras så står det "skapa", borde stå "uppdatera" eller
 ### 4. Test av att lägga till användare
 
 **Vem tester?**<br/>
-Emelie, en utomstående oberoende testperson
+Emelie, en utomstående oberoende testperson, 2016-03-10
 
 **Vad testas?**<br/>
 Att lägga till användare och ändra användare
@@ -106,7 +106,7 @@ När man skriver in fel e-post så valideras detta lustigt<br/>
 ### 5. Test av att lägga till arbetsuppgift
 
 **Vem tester?**<br/>
-Emelie, en utomstående oberoende testperson
+Emelie, en utomstående oberoende testperson, 2016-03-10
 
 **Vad testas?**<br/>
 Att lägga till arbetsuppgift och ändra arbetsuppgift
@@ -121,7 +121,7 @@ Kan man inte radera uppgifter?<br/>
 ### 6. Test gällande tillgänglighet (färgblindhet)
 
 **Vem tester?**<br/>
-David (som har nästan o färgsyn gällande grönt och nedsatt gällande rött)
+David Grenmyr (som har nästan o färgsyn gällande grönt och nedsatt gällande rött) 2016-03-18
 
 **Vad testas?**<br/>
 Hur applikationen fungerar för färgblinda användare
