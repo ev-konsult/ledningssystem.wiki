@@ -9,7 +9,8 @@
 |6 (v.9)|20 h|18 h|
 |7 (v.10)|20 h| 19 h |
 |8 (v.11)|20 h| 15 h |
-|Sammanlagt|**160 h**|**147 h**|
+|9 (v.12)|20 h| 8 h |
+|Sammanlagt|**180 h**|**155 h**|
 
 ##_Iteration 1_ _Vecka 4_
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
@@ -142,6 +143,7 @@ Har även gjort en del användartester samt test med gruppen där vi gick igenom
 |Dokumentation|Egen tidsrapport V.11|Klart |1 h| 1 h ||
 |**Sammanlagt**|||**20 h**|**15 h**||
 |…|…|…|…|…|…|
+Denna veckan ägnas åt slutjusteringar på allt, slutpresentation samt göra peer-review. 
 
 ##_Iterationer 9_ _Vecka 12_
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
@@ -151,3 +153,5 @@ Har även gjort en del användartester samt test med gruppen där vi gick igenom
 |Möte|Personlig reflektion|Klart|3 h| 2 h ||
 |**Sammanlagt**|||**20 h**|**8 h**||
 |…|…|…|…|…|…|
+Denna veckan ägnades åt att skriva slutrapporten och den personliga reflektionen.
+Det blev inget kundmöte då kund inte hört av sig fast hon skulle det.
