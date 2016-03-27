@@ -132,6 +132,7 @@ Har även gjort en del användartester samt test med gruppen där vi gick igenom
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
 |Möte|Handledning|Klart|1 h| 1 h ||
+|Möte|Kundmöte|Klart|1 h| 0 h ||
 |Möte|Peer-Review|Klart|2 h| 2 h ||
 |Möte|Gruppmöte|Klart|3 h| 2 h ||
 |Möte|Skapa slutpresentation|Klart|3 h| 2 h ||
@@ -145,6 +146,7 @@ Har även gjort en del användartester samt test med gruppen där vi gick igenom
 ##_Iterationer 9_ _Vecka 12_
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid|Krav|
 |----|-------|------|----------:|----------:|---:|
+|Möte|Kundmöte|Klart|1 h| 0 h ||
 |Möte|Gruppmöte för att skriva slutrapport|Ej klart |15 h| - h ||
 |Möte|Gruppmöte för att reflektion|Ej klart|5 h| - h ||
 |Dokumentation|Egen tidsrapport V.12|Ej klart |1 h| - h ||
