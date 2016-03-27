@@ -24,6 +24,8 @@ Stor vikt läggs på enhetstester i projektet för att kunna säkerställa krave
 ### Automatiska enhetstester
 Repositoriet har integrerats med Travis CI för automatiserade tester vid varje merge mot master-branchen. På så sätt är utvecklarna säkra på att det som tidigare fungerat inte förstörs. Detta är applikationens "build-process" som säkerställer att kraven är uppnådda. Inga pull-requests bör mergas med master innan Travis har kört alla tester och ger grönt ljus.
 
+Detta innebär att testerna körs kontinuerligt. Vid varje mergad pull-request (som kan följas via våra commits) har hela vår testsvit körts. Därför står inga specifika datum på de automatiska testerna, då dessa har körts de flesta dagar under projektets gång.
+
 ### Manuella tester
 Tester körs alltid efter ny funktionalitet har lagts till och tester har skrivits. Om ändringar sker i redan befintlig kod körs tester också för att säkerställa att funktionalitet inte har gått sönder och buggar inte smugit sig in i systemet.
 
