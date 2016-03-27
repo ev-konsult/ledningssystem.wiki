@@ -34,7 +34,7 @@ Vi har valt att använda oss utav programmeringsspråket Ruby och ramverket On R
 För att publicera vår applikation skall vi använda oss utav hostning-tjänsten Heroku.
 All dokumentation kommer skrivas här på github.
 
-Då systemet är skrivet med ramverket On Rails så blir antalet rader kod avsevärt mindre. Men i Rails kan man istället ränka antalet moduler med hjälp utav de kontrollrar som finns i systemet. 
+Då systemet är skrivet med ramverket On Rails så blir antalet rader kod avsevärt mindre. Men i Rails kan man istället räkna antalet funktionaliteter med hjälp utav de kontrollerar som finns i systemet. 
 [Användningsfall](https://github.com/ev-konsult/ledningssystem/wiki/Use-Cases)
 
 ###Tidsplan, kommunicationsplan
