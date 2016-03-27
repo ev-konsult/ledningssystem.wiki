@@ -120,7 +120,7 @@ Kan man inte radera uppgifter?<br/>
 ### 6. Test gällande tillgänglighet (färgblindhet)
 
 **Vem tester?**<br/>
-David Grenmyr (som har nästan o färgsyn gällande grönt och nedsatt gällande rött) 2016-03-18
+David Grenmyr (som har nästan o färgsyn gällande grönt och nedsatt gällande rött), 2016-03-18
 
 **Vad testas?**<br/>
 Hur applikationen fungerar för färgblinda användare
