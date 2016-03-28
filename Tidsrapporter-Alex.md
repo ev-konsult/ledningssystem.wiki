@@ -9,7 +9,8 @@
 |6 (v.9)|20   |18.5 timmar |
 |7 (v.10)|20|21 timmar|
 |8 (v.11)|20|18.5 timmar          |
-|Sammanlagt||**128.5 timmar**|
+|9 (v.12)|20|17 timmar|
+|Sammanlagt||**145.5 timmar**|
 
 ## Vecka 4
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
