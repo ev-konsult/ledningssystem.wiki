@@ -10,8 +10,8 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 |9|15h|20.5h|18.5h|18.5h|19.5h|18h|
 |10|20h|23h|21h|20h|26.5h|19h|
 |11|23h|26h|18.5h|16.5h|8h|15h|
-|12|18h|9h|?h|?h|?h|8h|
-|Sammanlagt /person|173h|178h|h|h|h|155h|
+|12|18h|9h|17h|?h|?h|8h|
+|Sammanlagt /person|173h|178h|145.5h|h|h|155h|
 |Sammanlagt|för|hela|gruppen|...|...|**h**|
 |...|...|...|...|...|...|...|
 
