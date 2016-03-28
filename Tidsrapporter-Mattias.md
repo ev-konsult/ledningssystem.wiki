@@ -9,7 +9,8 @@
 |6 (v.9)|20 timmar|18.5 timmar|
 |7 (v.10)|20 timmar|20 timmar|
 |8 (v.11)|20 timmar|16.5 timmar|
-|Sammanlagt||**147,5 timmar**|
+|9 (v.12)|20 timmar|18 timmar|
+|Sammanlagt||**165,5 timmar**|
 
 ## Vecka 4
 |Krav|Uppgift|Detaljer|Status|Skattad tid|Verklig tid|
@@ -148,8 +149,8 @@ Varit sjuk i början av veckan. Påverkat tiden väldigt mycket denna veckan. F�
 #Vecka 12
 |Uppgift|Detaljer|Status|Skattad tid|Verklig tid
 |----|-------|------|----------:|----------:|
-|Möte|Kundmöte|Ej påbörjat|2 timmar| ? timmar|
-|Dokumentation|Egen tidsrapport|Klart|2 timmar|? timmar|
-|Dokumentation|Slutrapport|Påbörjad|11 timmar|? timmar|
-|Dokumentation|Uppdatera dokumentationen|Påbörjad|5 timmar|? timmar||
-||         |       | **Totalt**  |20 timmar|  timmar|
+|Möte|Kundmöte|Ej påbörjat|2 timmar|  timmar|
+|Dokumentation|Egen tidsrapport|Klart|2 timmar|2 timmar|
+|Dokumentation|Slutrapport|Påbörjad|11 timmar|10 timmar|
+|Dokumentation|Uppdatera dokumentationen|Påbörjad|5 timmar|6 timmar||
+||         |       | **Totalt**  |20 timmar| 18 timmar|
