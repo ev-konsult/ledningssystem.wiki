@@ -10,9 +10,9 @@ Här samlas rapporter över arbetad tid för hela gruppen per iteration.
 |9|15h|20.5h|18.5h|18.5h|19.5h|18h|
 |10|20h|23h|21h|20h|26.5h|19h|
 |11|23h|26h|18.5h|16.5h|8h|15h|
-|12|23h|9h|17h|18h|?h|8h|
-|Sammanlagt /person|178h|178h|145.5h|165.5h|h|155h|
-|Sammanlagt|för|hela|gruppen|...|...|**822h (exklusive joakim)**|
+|12|23h|9h|17h|18h|8h|8h|
+|Sammanlagt /person|178h|178h|145.5h|165.5h|167.5h|155h|
+|Sammanlagt|för|hela|gruppen|...|...|**989.5h**|
 |...|...|...|...|...|...|...|
 
 # Iteration 0 (uppstart) v. 3
