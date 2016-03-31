@@ -40,7 +40,7 @@ Då systemet är skrivet med ramverket On Rails så blir antalet rader kod avsev
 ###Tidsplan, kommunicationsplan
 |Vecka|3|4|5|6|7|8|9|10|11|12|
 |----:|:-------|------|----------|------|----------|-------|------|----------|------|----------|
-||Uppstart|Inception|Inception|Elaboration|Elaboration|Construction|Construction|Construction|Transistion|Avsut|
+||Uppstart|Inception|Inception|Elaboration|Elaboration|Construction|Construction|Construction|Transistion|Avslut|
 
 Varje vecka kommer en release utav applikationen ut på Heroku för att kunna visa kunden på nästa möte. 
 I slutet utav arbetsveckan tilldelar Rebecca resten utav gruppen arbetsuppgifter bestående utav olika krav till nästa vecka. Dessa uppgifter skall alla i gruppen bryta ner i mindre, detaljerade uppgifter till sin tidsrapport. Alla i gruppen skriver sedan sina tidsrapporter med uppskattad tid för varje uppgift till nästa iteration.
